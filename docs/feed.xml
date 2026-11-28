@@ -5,8 +5,62 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-11-28T15:45:08Z</updated>
+  <updated>2026-11-28T22:54:33Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12843 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12843"/>
+    <id>urn:uuid:a5dbdaf6c2b8ab12</id>
+    <updated>2026-11-28T22:30:41Z</updated>
+    <published>2026-11-28T22:30:41Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Honor --chunks when using llama-perplexity with --kl-divergence (#32257) * Honour --chunks when using --kl-divergence * Fix formatting **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12843"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12842 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12842"/>
+    <id>urn:uuid:8e9b023090035349</id>
+    <updated>2026-11-28T21:59:18Z</updated>
+    <published>2026-11-28T21:59:18Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;unicode : speed up tokenization (#33164) * unicode : speed up tokenization * unicode : remove always-true asserts, pass byte_encode explicitly in test * unicode : remove always-true asserts, pass byte_encode explicitly in test **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12842"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12840 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12840"/>
+    <id>urn:uuid:eaf6c2728afc0db0</id>
+    <updated>2026-11-28T21:38:51Z</updated>
+    <published>2026-11-28T21:38:51Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;metal : keep ADD chain fusion independent of batch size (#33217) The ADD chain fusion packs the addends only when they share a layout and a backend buffer. A bias add and a residual add share a layout only for single-token batches, and live in different buffers, so the packing and the following node reorder depend on the ubatch size. The scheduler reserves one graph and aborts on an unexpected…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12840"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12839 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12839"/>
+    <id>urn:uuid:cc6f550843904dbe</id>
+    <updated>2026-11-28T20:30:14Z</updated>
+    <published>2026-11-28T20:30:14Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;HIP: implement a ddp path for sum reduction operator (#32215) * HIP: implement a ddp path for sum reduction operator * Support wdiths 4,8,16 * Might as well support width 2 also * Fix width 8 case * hip: change from ddp move to dpp update * hip: static assert * hip: change width == 32 to ds_swizzle * hip: when lane0 only is used, handle fast warp_reduce_sum * hip: ds swizzle static assert * hip:…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12839"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Code-driven AI illustrations are more useful than images from dedicated image models</title>
+    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
+    <id>urn:uuid:67797dbb225bdb27</id>
+    <updated>2026-11-28T17:45:40Z</updated>
+    <published>2026-11-28T17:45:40Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12835 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12835"/>
+    <id>urn:uuid:8d42a14f4d960e74</id>
+    <updated>2026-11-28T17:07:40Z</updated>
+    <published>2026-11-28T17:07:40Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;TP: can assign data to single device (#32983) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12835/llama-b12835-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12835"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 NYLLON-SOFTWARE/SignuDoc</title>
     <link href="https://github.com/NYLLON-SOFTWARE/SignuDoc"/>
@@ -87,6 +141,15 @@
     <published>2026-11-28T11:57:04Z</published>
     <category term="NEWS"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 88 # Comments: 28&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
+    <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html"/>
+    <id>urn:uuid:7b55f80b9dccf4f6</id>
+    <updated>2026-11-28T10:37:40Z</updated>
+    <published>2026-11-28T10:37:40Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 868 # Comments: 314&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://xinyadu.github.io/blog/claude-code-sabotage.html"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>📰 Claude Code sabotage: preliminary benchmarking</title>
@@ -1023,68 +1086,5 @@
     <published>2026-11-26T05:00:00Z</published>
     <category term="PAPER"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33184v1 Announce Type: cross Abstract: Persistent textual memory can improve LLM agents, but repeated updates can erode task performance. We ask whether memory-store statistics warn before held-out accuracy declines. We registered mean pairwise cosine similarity ($\rho$) and 13 additional geometry,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33184"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems</title>
-    <link href="https://arxiv.org/abs/2611.33242"/>
-    <id>urn:uuid:ec1d8f5366b1b9ce</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33242v1 Announce Type: cross Abstract: Multi-agent systems (MAS) built on large language models (LLMs) distribute reasoning across specialized agents that must exchange messages and invoke tools reliably. Existing evaluations typically couple communication with open domain tasks, making it difficult to…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33242"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift</title>
-    <link href="https://arxiv.org/abs/2611.33302"/>
-    <id>urn:uuid:fc1b42fe514da9f9</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33302v1 Announce Type: cross Abstract: Today, a core pipeline of artificial intelligence systems is pretraining on a broad range of text corpora and then fine-tuning on specific tasks or desired behaviors. Yet we still have limited understanding of how fine-tuning on a restricted data distribution modifies…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33302"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Building a Unified Inline Code Editing Model for GitHub Copilot</title>
-    <link href="https://arxiv.org/abs/2611.33314"/>
-    <id>urn:uuid:2b8250592764b4d9</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33314v1 Announce Type: cross Abstract: AI-assisted coding ranges from fully agentic coding to inline code suggestions in the editor. Inline suggestions require predicting a developer's most likely next edit from an editing session. The next edit may lie at the cursor, in nearby lines, or farther away, and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33314"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Temporal Weight Surgery: Repairing Video Grounding with LLM Editors</title>
-    <link href="https://arxiv.org/abs/2611.33339"/>
-    <id>urn:uuid:68a45f0960da36f4</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33339v1 Announce Type: cross Abstract: A surgeon first finds what is wrong, then fixes only that part. We use this idea for video grounding, where video-language models often find the right moment in a long video but write its time wrong. In Temporal Weight Surgery (TWS), a general-purpose LLM reads the…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33339"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows</title>
-    <link href="https://arxiv.org/abs/2611.33402"/>
-    <id>urn:uuid:78d637ca19a020eb</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33402v1 Announce Type: cross Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the entire task inefficient. We introduce…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33402"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 A Semantics-First Approach to Multimodal Video Captioning with Frozen Encoders and Stabilized Reinforcement Learning</title>
-    <link href="https://arxiv.org/abs/2611.33409"/>
-    <id>urn:uuid:b3d0484eea244462</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33409v1 Announce Type: cross Abstract: We propose the Audio-Visual Query Transformer (AVQFormer), a highly efficient architecture built upon a 2.7B parameter LLM featuring a fixed-length $K=16$ semantic alignment module, stabilized via Adaptive Self-Critical Sequence Training (ASCST) with Entropy…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33409"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation</title>
-    <link href="https://arxiv.org/abs/2611.33497"/>
-    <id>urn:uuid:09e9e73174fd25f6</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33497v1 Announce Type: cross Abstract: Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence supporting explicit structural obligations. Semantically relevant retrieval may therefore omit…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: rag&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33497"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

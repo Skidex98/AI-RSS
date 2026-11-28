@@ -1,5 +1,11 @@
 {
  "seen": [
+  "a5dbdaf6c2b8ab12",
+  "8e9b023090035349",
+  "eaf6c2728afc0db0",
+  "cc6f550843904dbe",
+  "67797dbb225bdb27",
+  "8d42a14f4d960e74",
   "83b7197f831a5973",
   "5352791a6654b655",
   "d01cba343359342e",
@@ -9,6 +15,7 @@
   "e0263eb51b94f43b",
   "73670d8889c549ce",
   "e71257f5651d8e18",
+  "7b55f80b9dccf4f6",
   "65ebc7fadf6295ff",
   "bf063c7d389a1ec0",
   "aa36578bd35a6eda",
@@ -112,16 +119,81 @@
   "71aa884f74571e52",
   "ca87b9f25dabbf99",
   "e222114a3c90a710",
-  "f20f356c32971642",
-  "ec1d8f5366b1b9ce",
-  "fc1b42fe514da9f9",
-  "2b8250592764b4d9",
-  "68a45f0960da36f4",
-  "78d637ca19a020eb",
-  "b3d0484eea244462",
-  "09e9e73174fd25f6"
+  "f20f356c32971642"
  ],
  "items": [
+  {
+   "uid": "a5dbdaf6c2b8ab12",
+   "title": "ggml-org/llama.cpp b12843 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-28T22:30:41+00:00",
+   "summary": "Honor --chunks when using llama-perplexity with --kl-divergence (#32257) * Honour --chunks when using --kl-divergence * Fix formatting **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8e9b023090035349",
+   "title": "ggml-org/llama.cpp b12842 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-28T21:59:18+00:00",
+   "summary": "unicode : speed up tokenization (#33164) * unicode : speed up tokenization * unicode : remove always-true asserts, pass byte_encode explicitly in test * unicode : remove always-true asserts, pass byte_encode explicitly in test **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "eaf6c2728afc0db0",
+   "title": "ggml-org/llama.cpp b12840 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-28T21:38:51+00:00",
+   "summary": "metal : keep ADD chain fusion independent of batch size (#33217) The ADD chain fusion packs the addends only when they share a layout and a backend buffer. A bias add and a residual add share a layout only for single-token batches, and live in different buffers, so the packing and the following node reorder depend on the ubatch size. The scheduler reserves one graph and aborts on an unexpected…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "cc6f550843904dbe",
+   "title": "ggml-org/llama.cpp b12839 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-28T20:30:14+00:00",
+   "summary": "HIP: implement a ddp path for sum reduction operator (#32215) * HIP: implement a ddp path for sum reduction operator * Support wdiths 4,8,16 * Might as well support width 2 also * Fix width 8 case * hip: change from ddp move to dpp update * hip: static assert * hip: change width == 32 to ds_swizzle * hip: when lane0 only is used, handle fast warp_reduce_sum * hip: ds swizzle static assert * hip:…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "67797dbb225bdb27",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-11-28T17:45:40+00:00",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8d42a14f4d960e74",
+   "title": "ggml-org/llama.cpp b12835 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-28T17:07:40+00:00",
+   "summary": "TP: can assign data to single device (#32983) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12835/llama-b12835-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "83b7197f831a5973",
    "title": "NYLLON-SOFTWARE/SignuDoc",
@@ -230,6 +302,19 @@
    "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 88 # Comments: 28",
    "matched": [
     "llm"
+   ]
+  },
+  {
+   "uid": "7b55f80b9dccf4f6",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-11-28T10:37:40+00:00",
+   "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 868 # Comments: 314",
+   "matched": [
+    "claude",
+    "claude code"
    ]
   },
   {
@@ -1509,91 +1594,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "ec1d8f5366b1b9ce",
-   "title": "CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2611.33242",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33242v1 Announce Type: cross Abstract: Multi-agent systems (MAS) built on large language models (LLMs) distribute reasoning across specialized agents that must exchange messages and invoke tools reliably. Existing evaluations typically couple communication with open domain tasks, making it difficult to…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "fc1b42fe514da9f9",
-   "title": "Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift",
-   "url": "https://arxiv.org/abs/2611.33302",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33302v1 Announce Type: cross Abstract: Today, a core pipeline of artificial intelligence systems is pretraining on a broad range of text corpora and then fine-tuning on specific tasks or desired behaviors. Yet we still have limited understanding of how fine-tuning on a restricted data distribution modifies…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "2b8250592764b4d9",
-   "title": "Building a Unified Inline Code Editing Model for GitHub Copilot",
-   "url": "https://arxiv.org/abs/2611.33314",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33314v1 Announce Type: cross Abstract: AI-assisted coding ranges from fully agentic coding to inline code suggestions in the editor. Inline suggestions require predicting a developer's most likely next edit from an editing session. The next edit may lie at the cursor, in nearby lines, or farther away, and…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "68a45f0960da36f4",
-   "title": "Temporal Weight Surgery: Repairing Video Grounding with LLM Editors",
-   "url": "https://arxiv.org/abs/2611.33339",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33339v1 Announce Type: cross Abstract: A surgeon first finds what is wrong, then fixes only that part. We use this idea for video grounding, where video-language models often find the right moment in a long video but write its time wrong. In Temporal Weight Surgery (TWS), a general-purpose LLM reads the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "78d637ca19a020eb",
-   "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-   "url": "https://arxiv.org/abs/2611.33402",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33402v1 Announce Type: cross Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the entire task inefficient. We introduce…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "b3d0484eea244462",
-   "title": "A Semantics-First Approach to Multimodal Video Captioning with Frozen Encoders and Stabilized Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.33409",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33409v1 Announce Type: cross Abstract: We propose the Audio-Visual Query Transformer (AVQFormer), a highly efficient architecture built upon a 2.7B parameter LLM featuring a fixed-length $K=16$ semantic alignment module, stabilized via Adaptive Self-Critical Sequence Training (ASCST) with Entropy…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "09e9e73174fd25f6",
-   "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
-   "url": "https://arxiv.org/abs/2611.33497",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33497v1 Announce Type: cross Abstract: Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence supporting explicit structural obligations. Semantically relevant retrieval may therefore omit…",
-   "matched": [
-    "rag"
-   ]
   }
  ],
- "last_run": "2026-11-28T15:45:08.326023+00:00"
+ "last_run": "2026-11-28T22:54:33.636027+00:00"
 }
