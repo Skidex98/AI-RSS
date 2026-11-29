@@ -1,5 +1,12 @@
 {
  "seen": [
+  "2998ad883fd2a970",
+  "1ab7ffb15ae0cf29",
+  "624866e156afd14a",
+  "6a3024576201440d",
+  "1ecc4065f00db01f",
+  "742d52d9ed2931f7",
+  "d20adcc387a8d11b",
   "ffdf4a1232d4396f",
   "3c55fe0afae6f374",
   "aa2a8a1a6fccba59",
@@ -22,6 +29,7 @@
   "7b55f80b9dccf4f6",
   "65ebc7fadf6295ff",
   "aab6f9eeaa278560",
+  "bf15849a0858e376",
   "bf063c7d389a1ec0",
   "aa36578bd35a6eda",
   "0747243d53cbb3aa",
@@ -111,17 +119,95 @@
   "61d79d6f62b84f36",
   "35399f11ec9b9241",
   "41490cfa26efc886",
-  "b6b8f944670a0cbf",
-  "c253a9383995135c",
-  "686aacfd908203d3",
-  "a55c9ff317177177",
-  "eb9e2894486e2904",
-  "383558d091cb19d5",
-  "0c1d288688a9ee5c",
-  "26a3073744678d64",
-  "b8c836b73e41c453"
+  "b6b8f944670a0cbf"
  ],
  "items": [
+  {
+   "uid": "2998ad883fd2a970",
+   "title": "sqlite-utils 4.2.2",
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-11-29T22:28:22+00:00",
+   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1ab7ffb15ae0cf29",
+   "title": "ultralytics/ultralytics v8.4.222 — v8.4.222 - Cap OpenVINO CPU threads only when a cgroup quota is tighter than the plugin's own pool (#27378)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.222",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T22:19:47+00:00",
+   "summary": "## 🌟 Summary Improved OpenVINO CPU inference in Linux containers by respecting tighter CPU quotas, with a small documentation update for repository coverage reports. ## 📊 Key Changes - 🧵 **OpenVINO thread limits:** For Linux CPU inference, the backend now checks the plugin’s thread pool against the available CPU limit. If a cgroup v2 quota—such as a Docker or Kubernetes CPU limit—is tighter, it…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "624866e156afd14a",
+   "title": "ggml-org/llama.cpp b12849 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T21:08:10+00:00",
+   "summary": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM (#33227) * hip: fix CU_CHECK macro shadowing causing infinite loop with VMM * hip: fix CU_CHECK macro to prevent infinite loop **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12849/llama-b12849-bin-macos-arm64.tar.gz) - macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6a3024576201440d",
+   "title": "ultralytics/ultralytics v8.4.221 — v8.4.221 - Return every dense-scene detection from OBB exports with nms=True (#27422)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.221",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T19:05:37+00:00",
+   "summary": "## 🌟 Summary This release improves **oriented-box detection in dense scenes**, fixes several inference and tracking edge cases, and makes CPU-limited runs and CI more reliable. ## 📊 Key Changes - **More complete OBB export detections:** The main change removes a candidate limit in ONNX and TensorFlow SavedModel exports when `nms=True`. Dense images can now retain detections that were previously…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1ecc4065f00db01f",
+   "title": "ggml-org/llama.cpp b12847 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T18:11:59+00:00",
+   "summary": "models : add MiniCPM5 MoE support (#32644) * models: add MiniCPM5 MoE support Assisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4) * docs: clarify MiniCPM5 MoE DSpark startup options Assisted-by: Codex * models: preserve MiniCPM5 MoE HF BOS setting * convert: use the released MiniCPM5 MoE tokenizer settings Assisted-by: Codex * tests: remove MiniCPM5 MoE…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "742d52d9ed2931f7",
+   "title": "⭐ 874 · erkamyaman/safe-anything (Rust)",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-11-29T18:08:01+00:00",
+   "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+   "matched": [
+    "claude",
+    "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "d20adcc387a8d11b",
+   "title": "ggml-org/llama.cpp b12846 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T17:16:13+00:00",
+   "summary": "webgpu: speed up prefill for flash_attn (#33192) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12846/llama-b12846-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "ffdf4a1232d4396f",
    "title": "⭐ 211 · Ndarrr07/pro-llm-api-hub (HTML)",
@@ -387,6 +473,18 @@
    "category": "news",
    "published": "2026-11-28T06:28:23+00:00",
    "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "bf15849a0858e376",
+   "title": "datasette-charts 0.5a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-11-28T02:50:55+00:00",
+   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and…",
    "matched": [
     "*"
    ]
@@ -1498,103 +1596,7 @@
    "matched": [
     "*"
    ]
-  },
-  {
-   "uid": "c253a9383995135c",
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "source": "Simon Willison",
-   "category": "news",
-   "published": "2026-11-26T06:08:25+00:00",
-   "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "686aacfd908203d3",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "source": "Simon Willison",
-   "category": "news",
-   "published": "2026-11-26T05:08:46+00:00",
-   "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "a55c9ff317177177",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "source": "Hugging Face Blog",
-   "category": "news",
-   "published": "2026-11-26T05:05:36+00:00",
-   "summary": "",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "eb9e2894486e2904",
-   "title": "OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation",
-   "url": "https://arxiv.org/abs/2611.32185",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.32185v2 Announce Type: replace-cross Abstract: Recovering articulated robot state from video supports metric spatial sensing for manipulation, scene reconstruction, and action planning. Yet the problem is ill-posed: different intrinsics, camera-to-robot poses, and joint angles can explain similar…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "383558d091cb19d5",
-   "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
-   "url": "https://arxiv.org/abs/2611.33174",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33174v1 Announce Type: new Abstract: Long-horizon Large Language Model (LLM) agents need persistent memory that surfaces the right past interaction at the right time across thousands of turns. Many systems index by invoking generative LLMs to rewrite history into summaries, facts, or knowledge graphs--a…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "0c1d288688a9ee5c",
-   "title": "Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings",
-   "url": "https://arxiv.org/abs/2611.33250",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33250v1 Announce Type: new Abstract: Text embedding models can conflate surface-form similarity with factual identity. Given an altered near-copy with one corrupted fact and a differently worded fact-preserving rewrite, the base model prefers the altered near-copy. We test whether hard-negative contrastive…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "26a3073744678d64",
-   "title": "Rethinking Knowledge Distillation for Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2611.33670",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33670v1 Announce Type: new Abstract: Knowledge distillation has recently proven highly effective for improving autoregressive models, but its applicability to DLMs remains poorly understood. We present the first systematic study of KD for DLMs and uncover two non-intuitive failures of classical forward-KL…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "b8c836b73e41c453",
-   "title": "NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment",
-   "url": "https://arxiv.org/abs/2611.33726",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33726v1 Announce Type: new Abstract: Cultural alignment requires large language models (LLMs) to infer often-implicit social norms from a scenario and its cultural context. Existing approaches typically adapt individual models or supply external cultural knowledge, while learning norm inference…",
-   "matched": [
-    "inference"
-   ]
   }
  ],
- "last_run": "2026-11-29T15:46:53.289752+00:00"
+ "last_run": "2026-11-29T23:16:30.577396+00:00"
 }

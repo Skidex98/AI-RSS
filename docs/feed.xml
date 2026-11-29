@@ -5,8 +5,71 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-11-29T15:46:53Z</updated>
+  <updated>2026-11-29T23:16:30Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>📰 sqlite-utils 4.2.2</title>
+    <link href="https://simonwillison.net/2026/Nov/29/sqlite-utils/"/>
+    <id>urn:uuid:2998ad883fd2a970</id>
+    <updated>2026-11-29T22:28:22Z</updated>
+    <published>2026-11-29T22:28:22Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.222 — v8.4.222 - Cap OpenVINO CPU threads only when a cgroup quota is tighter than the plugin's own pool (#27378)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.222"/>
+    <id>urn:uuid:1ab7ffb15ae0cf29</id>
+    <updated>2026-11-29T22:19:47Z</updated>
+    <published>2026-11-29T22:19:47Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary Improved OpenVINO CPU inference in Linux containers by respecting tighter CPU quotas, with a small documentation update for repository coverage reports. ## 📊 Key Changes - 🧵 **OpenVINO thread limits:** For Linux CPU inference, the backend now checks the plugin’s thread pool against the available CPU limit. If a cgroup v2 quota—such as a Docker or Kubernetes CPU limit—is tighter, it…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.222"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12849 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12849"/>
+    <id>urn:uuid:624866e156afd14a</id>
+    <updated>2026-11-29T21:08:10Z</updated>
+    <published>2026-11-29T21:08:10Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;hip: fix CU_CHECK macro shadowing causing infinite loop with VMM (#33227) * hip: fix CU_CHECK macro shadowing causing infinite loop with VMM * hip: fix CU_CHECK macro to prevent infinite loop **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12849/llama-b12849-bin-macos-arm64.tar.gz) - macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12849"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.221 — v8.4.221 - Return every dense-scene detection from OBB exports with nms=True (#27422)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.221"/>
+    <id>urn:uuid:6a3024576201440d</id>
+    <updated>2026-11-29T19:05:37Z</updated>
+    <published>2026-11-29T19:05:37Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary This release improves **oriented-box detection in dense scenes**, fixes several inference and tracking edge cases, and makes CPU-limited runs and CI more reliable. ## 📊 Key Changes - **More complete OBB export detections:** The main change removes a candidate limit in ONNX and TensorFlow SavedModel exports when `nms=True`. Dense images can now retain detections that were previously…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.221"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12847 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12847"/>
+    <id>urn:uuid:1ecc4065f00db01f</id>
+    <updated>2026-11-29T18:11:59Z</updated>
+    <published>2026-11-29T18:11:59Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;models : add MiniCPM5 MoE support (#32644) * models: add MiniCPM5 MoE support Assisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4) * docs: clarify MiniCPM5 MoE DSpark startup options Assisted-by: Codex * models: preserve MiniCPM5 MoE HF BOS setting * convert: use the released MiniCPM5 MoE tokenizer settings Assisted-by: Codex * tests: remove MiniCPM5 MoE…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12847"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 874 · erkamyaman/safe-anything (Rust)</title>
+    <link href="https://github.com/erkamyaman/safe-anything"/>
+    <id>urn:uuid:742d52d9ed2931f7</id>
+    <updated>2026-11-29T18:08:01Z</updated>
+    <published>2026-11-29T18:08:01Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, mcp, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/erkamyaman/safe-anything"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b12846 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b12846"/>
+    <id>urn:uuid:d20adcc387a8d11b</id>
+    <updated>2026-11-29T17:16:13Z</updated>
+    <published>2026-11-29T17:16:13Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;webgpu: speed up prefill for flash_attn (#33192) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12846/llama-b12846-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12846"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 ⭐ 211 · Ndarrr07/pro-llm-api-hub (HTML)</title>
     <link href="https://github.com/Ndarrr07/pro-llm-api-hub"/>
@@ -204,6 +267,15 @@
     <published>2026-11-28T06:28:23Z</published>
     <category term="NEWS"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 datasette-charts 0.5a0</title>
+    <link href="https://simonwillison.net/2026/Nov/28/datasette-charts/"/>
+    <id>urn:uuid:bf15849a0858e376</id>
+    <updated>2026-11-28T02:50:55Z</updated>
+    <published>2026-11-28T02:50:55Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Nov/28/datasette-charts/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>🚀 ggml-org/llama.cpp b12819 (pre)</title>
@@ -1014,77 +1086,5 @@
     <published>2026-11-26T09:16:47Z</published>
     <category term="RELEASE"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## Overview llama.cpp v1.1.0 adds the Inkling 2 family (base, Mini and DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash, splits DFlash speculative decoding into separate draft methods, and deprecates the old `llama_batch` API in favour of `llama_batch_ext`. It brings a large set of TTS and audio models (Kokoro, Zonos3-Mini, tiny-voca, VoxCPM2, MiniMax-Music3, YuE2, Fish S2, Higgs…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 sqlite3_rsync: Database Remote-Copy Tool For SQLite</title>
-    <link href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"/>
-    <id>urn:uuid:c253a9383995135c</id>
-    <updated>2026-11-26T06:08:25Z</updated>
-    <published>2026-11-26T06:08:25Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as "experimental" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 The New York Times warns photographers not to update Photoshop over AI features</title>
-    <link href="https://simonwillison.net/2026/Nov/26/hn-50651685/"/>
-    <id>urn:uuid:686aacfd908203d3</id>
-    <updated>2026-11-26T05:08:46Z</updated>
-    <published>2026-11-26T05:08:46Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;My comment on The New York Times warns photographers not to update Photoshop over AI features Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Nov/26/hn-50651685/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-    <link href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"/>
-    <id>urn:uuid:a55c9ff317177177</id>
-    <updated>2026-11-26T05:05:36Z</updated>
-    <published>2026-11-26T05:05:36Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hugging Face Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation</title>
-    <link href="https://arxiv.org/abs/2611.32185"/>
-    <id>urn:uuid:eb9e2894486e2904</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2611.32185v2 Announce Type: replace-cross Abstract: Recovering articulated robot state from video supports metric spatial sensing for manipulation, scene reconstruction, and action planning. Yet the problem is ill-posed: different intrinsics, camera-to-robot poses, and joint angles can explain similar…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32185"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory</title>
-    <link href="https://arxiv.org/abs/2611.33174"/>
-    <id>urn:uuid:383558d091cb19d5</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33174v1 Announce Type: new Abstract: Long-horizon Large Language Model (LLM) agents need persistent memory that surfaces the right past interaction at the right time across thousands of turns. Many systems index by invoking generative LLMs to rewrite history into summaries, facts, or knowledge graphs--a…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33174"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings</title>
-    <link href="https://arxiv.org/abs/2611.33250"/>
-    <id>urn:uuid:0c1d288688a9ee5c</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33250v1 Announce Type: new Abstract: Text embedding models can conflate surface-form similarity with factual identity. Given an altered near-copy with one corrupted fact and a differently worded fact-preserving rewrite, the base model prefers the altered near-copy. We test whether hard-negative contrastive…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33250"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Rethinking Knowledge Distillation for Diffusion Language Models</title>
-    <link href="https://arxiv.org/abs/2611.33670"/>
-    <id>urn:uuid:26a3073744678d64</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33670v1 Announce Type: new Abstract: Knowledge distillation has recently proven highly effective for improving autoregressive models, but its applicability to DLMs remains poorly understood. We present the first systematic study of KD for DLMs and uncover two non-intuitive failures of classical forward-KL…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33670"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment</title>
-    <link href="https://arxiv.org/abs/2611.33726"/>
-    <id>urn:uuid:b8c836b73e41c453</id>
-    <updated>2026-11-26T05:00:00Z</updated>
-    <published>2026-11-26T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2611.33726v1 Announce Type: new Abstract: Cultural alignment requires large language models (LLMs) to infer often-implicit social norms from a scenario and its cultural context. Existing approaches typically adapt individual models or supply external cultural knowledge, while learning norm inference…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33726"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
