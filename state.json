@@ -1,5 +1,9 @@
 {
  "seen": [
+  "ffdf4a1232d4396f",
+  "3c55fe0afae6f374",
+  "aa2a8a1a6fccba59",
+  "3a5e3dcba0c181b8",
   "a5dbdaf6c2b8ab12",
   "8e9b023090035349",
   "eaf6c2728afc0db0",
@@ -17,6 +21,7 @@
   "e71257f5651d8e18",
   "7b55f80b9dccf4f6",
   "65ebc7fadf6295ff",
+  "aab6f9eeaa278560",
   "bf063c7d389a1ec0",
   "aa36578bd35a6eda",
   "0747243d53cbb3aa",
@@ -58,6 +63,7 @@
   "4fcada467f9003d2",
   "c532bcabbe8e95f5",
   "cb20663495018205",
+  "34e2caba942a29f6",
   "d4d7434ec434c586",
   "a5da3fd404727b88",
   "9a97d93fe16bbd28",
@@ -113,15 +119,58 @@
   "383558d091cb19d5",
   "0c1d288688a9ee5c",
   "26a3073744678d64",
-  "b8c836b73e41c453",
-  "0f7fd6ad570a8b31",
-  "75337fc8c787f457",
-  "71aa884f74571e52",
-  "ca87b9f25dabbf99",
-  "e222114a3c90a710",
-  "f20f356c32971642"
+  "b8c836b73e41c453"
  ],
  "items": [
+  {
+   "uid": "ffdf4a1232d4396f",
+   "title": "⭐ 211 · Ndarrr07/pro-llm-api-hub (HTML)",
+   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-11-29T14:57:46+00:00",
+   "summary": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "3c55fe0afae6f374",
+   "title": "ggml-org/llama.cpp b12845 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T13:30:00+00:00",
+   "summary": "webgpu: apply the weight scale of MUL_MAT and MUL_MAT_ID (#33266) * webgpu : apply the weight scale of MUL_MAT and MUL_MAT_ID Since #28898 a MUL_MAT or MUL_MAT_ID that carries a weight scale is rejected by supports_op, so scaled weights (NVFP4 experts, the Q8_0 experts of Gemma 4) are placed in host memory and run on the CPU. Apply the scale after the product with a small epilogue kernel, as the…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "aa2a8a1a6fccba59",
+   "title": "⭐ 163 · duzhenxun/pop-agent (TypeScript)",
+   "url": "https://github.com/duzhenxun/pop-agent",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-11-29T13:25:01+00:00",
+   "summary": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "3a5e3dcba0c181b8",
+   "title": "ggml-org/llama.cpp b12844 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12844",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-29T10:02:53+00:00",
+   "summary": "gemma4 : fix 12B model size label (#33275) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12844/llama-b12844-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "a5dbdaf6c2b8ab12",
    "title": "ggml-org/llama.cpp b12843 (pre)",
@@ -328,6 +377,18 @@
    "matched": [
     "claude",
     "claude code"
+   ]
+  },
+  {
+   "uid": "aab6f9eeaa278560",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-11-28T06:28:23+00:00",
+   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts…",
+   "matched": [
+    "*"
    ]
   },
   {
@@ -827,6 +888,18 @@
    "summary": "Article URL: https://herecomesthemoon.net/2026/11/whats-claudes-fursona/ Comments URL: https://news.ycombinator.com/item?id=50662933 Points: 104 # Comments: 81",
    "matched": [
     "claude"
+   ]
+  },
+  {
+   "uid": "34e2caba942a29f6",
+   "title": "⭐ 198 · w1ccc/sap-data-mcp (Python)",
+   "url": "https://github.com/w1ccc/sap-data-mcp",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-11-27T03:52:33+00:00",
+   "summary": "Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credentials stay local.",
+   "matched": [
+    "mcp"
    ]
   },
   {
@@ -1521,80 +1594,7 @@
    "matched": [
     "inference"
    ]
-  },
-  {
-   "uid": "0f7fd6ad570a8b31",
-   "title": "Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf",
-   "url": "https://arxiv.org/abs/2611.33747",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33747v1 Announce Type: new Abstract: Social-deduction games give models opposing objectives, but they also give roles different information and speaking obligations. We analyze 5,404 public utterances from 150 Chinese Werewolf games played by 12 models, comparing ordinary wolves with ordinary villagers so…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "75337fc8c787f457",
-   "title": "When Rerankers Work Together: Better and Faster Reranking without Joint Training",
-   "url": "https://arxiv.org/abs/2611.33844",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33844v1 Announce Type: new Abstract: Standalone reranker quality does not determine its value in a multistage RAG pipeline. We systematically study heterogeneous rerankers composed without joint training, spanning lexical, single-vector, late-interaction, and joint query-context scoring. Two lightweight…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "71aa884f74571e52",
-   "title": "Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder",
-   "url": "https://arxiv.org/abs/2611.33972",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33972v1 Announce Type: new Abstract: Can a classifier computed in closed form on a frozen encoder match gradient fine-tuning? We present closed-form weight-space programming (WSP): a large language model (LLM), used as a design assistant, writes programs that read a frozen masked language model through…",
-   "matched": [
-    "llm",
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "ca87b9f25dabbf99",
-   "title": "Auto-Features: An LLM-Assisted Corpus for Contextual Recognition of Standard and Optional Car Features",
-   "url": "https://arxiv.org/abs/2611.33974",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33974v1 Announce Type: new Abstract: We present Auto-Features, a corpus for detecting a car's standard and optional features in advertisement text, given the feature catalogue of that exact vehicle. Sellers name the same feature in many ways. We therefore cast the task as feature-conditioned, or contextual,…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e222114a3c90a710",
-   "title": "JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan",
-   "url": "https://arxiv.org/abs/2611.34024",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.34024v1 Announce Type: new Abstract: Rubric-based benchmarks such as HealthBench evaluate large language models (LLMs) on open-ended health consultations using case-specific physician criteria, many of which presuppose the healthcare institutions, medications, and care pathways of their source region. Under…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f20f356c32971642",
-   "title": "Semantic Density Does Not Predict Agent-Memory Collapse",
-   "url": "https://arxiv.org/abs/2611.33184",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-11-26T05:00:00+00:00",
-   "summary": "arXiv:2611.33184v1 Announce Type: cross Abstract: Persistent textual memory can improve LLM agents, but repeated updates can erode task performance. We ask whether memory-store statistics warn before held-out accuracy declines. We registered mean pairwise cosine similarity ($\\rho$) and 13 additional geometry,…",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-11-28T22:54:33.636027+00:00"
+ "last_run": "2026-11-29T15:46:53.289752+00:00"
 }
