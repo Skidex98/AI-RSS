@@ -1,5 +1,24 @@
 {
  "seen": [
+  "57e2e1ba92a909d6",
+  "31e23c351b7f55bb",
+  "e57bf2f6b1579c76",
+  "f60367d828f08024",
+  "aaea02acbf32d2dd",
+  "539e009b52e4792f",
+  "4e994930908a17f5",
+  "ad539e0f68acbed0",
+  "c5473b55c15df515",
+  "35847eaeef1c16d2",
+  "11a94f19f075b268",
+  "89955c4abdb78843",
+  "5974aaac9bc7750b",
+  "b30110a8f77ba9af",
+  "6fdbc8c05301482a",
+  "357e1e475f489119",
+  "b87d9b9a1c5a363f",
+  "9602d18b8831e471",
+  "9ebadb7da3c611eb",
   "2998ad883fd2a970",
   "1ab7ffb15ae0cf29",
   "624866e156afd14a",
@@ -100,28 +119,237 @@
   "b76caa4193e8cdd0",
   "2e4e44843861b335",
   "c5f27e2cad16a696",
-  "4cc47aeb203101a6",
-  "52e899e11a87bf7c",
-  "d26a7442d0ed7c18",
-  "97c86daeec5ab2f7",
-  "b260dd01d03adeec",
-  "dbad7cbfbe759d13",
-  "64a2a17b796d189d",
-  "39707518fa182dd3",
-  "c90de1d86de74a1f",
-  "0ab94794b2e1f6ea",
-  "15cc21b7acf4f250",
-  "c812142484e7085a",
-  "3b522e4d72d81f08",
-  "9257150c8cbde3d4",
-  "fcd26b80b766235c",
-  "57fd46040a3b337f",
-  "61d79d6f62b84f36",
-  "35399f11ec9b9241",
-  "41490cfa26efc886",
-  "b6b8f944670a0cbf"
+  "4cc47aeb203101a6"
  ],
  "items": [
+  {
+   "uid": "57e2e1ba92a909d6",
+   "title": "anthropics/anthropic-sdk-python v2.15.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T19:30:21+00:00",
+   "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured output helpers * **credentials:** refresh after a 401 even if a hook changes the Authorization header A 401 now also…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "31e23c351b7f55bb",
+   "title": "ggml-org/llama.cpp b12867 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12867",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T18:52:06+00:00",
+   "summary": "jinja : fix negative string indexing (#33370) * jinja : fix negative string indexing * jinja : avoid redundant casts in negative index path **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12867/llama-b12867-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "e57bf2f6b1579c76",
+   "title": "langfuse/langfuse v4.90.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.90.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T17:43:02+00:00",
+   "summary": "## What's Changed * feat(metrics): add a billable-units view to dashboards, Metrics API v2, MCP and monitorsa by @Steffen911 in https://github.com/langfuse/langfuse/pull/20739 * feat(ai-gateway): show user spend budget indicator on overview header by @wochinge in https://github.com/langfuse/langfuse/pull/21172 * feat(topics): store topic stable IDs in topic filters while displaying live names by…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f60367d828f08024",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-11-30T16:17:39+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "aaea02acbf32d2dd",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-11-30T15:10:01+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "539e009b52e4792f",
+   "title": "unslothai/unsloth v0.1.926-beta — Memory + Personalization",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T14:57:29+00:00",
+   "summary": "Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations. ## Highlights - **2x better MoE perf** - better LRU MoE offloading logic for Inkling-2 esp <16GB GPUs - **Memory…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4e994930908a17f5",
+   "title": "langfuse/langfuse v4.89.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.89.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T14:31:21+00:00",
+   "summary": "## What's Changed * perf(web): bound the trace access lookup on events trace routes by @tobi12345 in https://github.com/langfuse/langfuse/pull/20997 * chore(app-shell): remove classic/new navigation switch by @nkabardin in https://github.com/langfuse/langfuse/pull/20999 * chore: add CODEOWNERS for security-sensitive paths by @maxdeichmann in https://github.com/langfuse/langfuse/pull/20753 *…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ad539e0f68acbed0",
+   "title": "ggml-org/llama.cpp b12864 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12864",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T13:59:16+00:00",
+   "summary": "common : fix Qwen3-ASR transcription context placement (#33075) (#33135) Route the transcription prompt into the system turn so the user turn stays audio only. Add regression coverage for the message layout and language handling. Assisted-by: OpenCode Hy4 flash Free **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c5473b55c15df515",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-11-30T13:56:10+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "35847eaeef1c16d2",
+   "title": "ggml-org/llama.cpp b12859 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T11:31:44+00:00",
+   "summary": "ggml : clean up FA bias API (#33178) * ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA kernel-selection check. Assisted-by:…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "11a94f19f075b268",
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-11-30T11:16:32+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "89955c4abdb78843",
+   "title": "ultralytics/ultralytics v8.4.223 — v8.4.223 - `ultralytics 8.4.223` Upload a private copy of the periodic Platform checkpoint (#27444)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.223",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T10:21:49+00:00",
+   "summary": "## 🌟 Summary Ultralytics 8.4.223 makes Platform checkpoint uploads more reliable and clarifies where training results are saved—without changing any model architectures. ## 📊 Key Changes - **Safer Platform checkpoint uploads:** Before uploading a periodic checkpoint, training now makes a private copy instead of letting a background upload read the live file while training may be rewriting it. If…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "5974aaac9bc7750b",
+   "title": "ggml-org/llama.cpp b12858 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T08:27:19+00:00",
+   "summary": "sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035) Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12858/llama-b12858-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "b30110a8f77ba9af",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-11-30T08:00:00+00:00",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6fdbc8c05301482a",
+   "title": "ggml-org/llama.cpp b12857 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-11-30T07:49:17+00:00",
+   "summary": "vulkan: fold verify tokens and GQA heads into one flash-attention row tile (#30190) * vulkan: fold verify tokens and GQA heads into one flash-attention row tile * vulkan: enable shape-gated query-token folding * vulkan: port folding to CM2 fa shader * Update scaling of accumulator in flash_attn.comp * Enhance ggml_vk_flash_attn function with scalar shared memory support and add new VARS_TO_STR…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "357e1e475f489119",
+   "title": "⭐ 236 · gaborhood/ldsr-portable (Python)",
+   "url": "https://github.com/gaborhood/ldsr-portable",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-11-30T03:47:20+00:00",
+   "summary": "LDSR — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
+   "matched": [
+    "inference"
+   ]
+  },
+  {
+   "uid": "b87d9b9a1c5a363f",
+   "title": "⭐ 213 · erikbhat76/qwen-fp8 (Python)",
+   "url": "https://github.com/erikbhat76/qwen-fp8",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-11-30T03:30:21+00:00",
+   "summary": "Qwen, Qwen Windows x64 Portable, Qwen Local AI WebUI FP8 CUDA Download, Qwen Fp8",
+   "matched": [
+    "qwen"
+   ]
+  },
+  {
+   "uid": "9602d18b8831e471",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9ebadb7da3c611eb",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-11-29T23:58:09+00:00",
+   "summary": "Lenny s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "2998ad883fd2a970",
    "title": "sqlite-utils 4.2.2",
@@ -1363,240 +1591,7 @@
    "matched": [
     "*"
    ]
-  },
-  {
-   "uid": "52e899e11a87bf7c",
-   "title": "ggml-org/llama.cpp b12791 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12791",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T22:10:09+00:00",
-   "summary": "vulkan: fix Windows driver RDNA1 architecture misclassification (#33123) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12791/llama-b12791-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "d26a7442d0ed7c18",
-   "title": "ultralytics/ultralytics v8.4.220 — v8.4.220 - Match pycocotools mAP to machine precision for boxes, masks and keypoints, including COCO crowd regions",
-   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.220",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T18:16:50+00:00",
-   "summary": "## 🌟 Summary Release **v8.4.220** improves the docs-contributor workflow, expands COCO evaluation coverage, and adds practical deployment guidance—without introducing a new model architecture. ## 📊 Key Changes - **More reliable docs author updates:** The `Update Docs Authors` step now runs only on pull requests from the same repository, where its changes can be saved. Fork contributors can still…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "97c86daeec5ab2f7",
-   "title": "samuelgursky/davinci-resolve-mcp",
-   "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-11-26T17:11:38.255571+00:00",
-   "summary": "MCP server integration for DaVinci Resolve Studio DaVinci Resolve MCP Server English | 简体中文 | 繁體中文 A Model Context Protocol (MCP) server that lets AI assistants control DaVinci Resolve Studio through the official Scripting API. It provides full API coverage plus guarded workflow helpers for editing, media pool…",
-   "matched": [
-    "mcp",
-    "model context protocol"
-   ]
-  },
-  {
-   "uid": "b260dd01d03adeec",
-   "title": "⭐ 581 · nexu-io/opengame (TypeScript)",
-   "url": "https://github.com/nexu-io/opengame",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-11-26T17:11:23+00:00",
-   "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-   "matched": [
-    "claude",
-    "deepseek",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "dbad7cbfbe759d13",
-   "title": "⭐ 655 · w01fb0ss/PiBot (TypeScript)",
-   "url": "https://github.com/w01fb0ss/PiBot",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-11-26T17:02:10+00:00",
-   "summary": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "64a2a17b796d189d",
-   "title": "ggml-org/llama.cpp b12779 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12779",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T17:01:37+00:00",
-   "summary": "llama : refuse SPLIT_MODE_TENSOR for Hadamard-folded models (#33080) Prism Bonsai models (prism.hadamard) aborted in the meta backend with GGML_ASSERT(split_state.ne[j] % div == 0) when loaded with -sm tensor: the ssm_out input permutation from tiled to grouped GDN head order reshapes the head-split activation to [hd, n_k, n_rep] and the split lands on n_rep (3 for 2 devices). Past that, the…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "39707518fa182dd3",
-   "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-   "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-   "source": "Hacker News (AI)",
-   "category": "news",
-   "published": "2026-11-26T16:55:15+00:00",
-   "summary": "Article URL: https://twitter.com/ElliotC1/status/2125689373337489419 Comments URL: https://news.ycombinator.com/item?id=50657110 Points: 55 # Comments: 47",
-   "matched": [
-    "anthropic"
-   ]
-  },
-  {
-   "uid": "c90de1d86de74a1f",
-   "title": "langfuse/langfuse v4.88.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.88.0",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T16:50:41+00:00",
-   "summary": "## What's Changed ### Features * feat(sharing): let orgs and instances disable public trace and session sharing by @marcklingen in https://github.com/langfuse/langfuse/pull/20463 * feat(ai-gateway): link unpriced usage alert to organization models by @hassiebp in https://github.com/langfuse/langfuse/pull/20977 * feat(mcp): record client capabilities and extensions on MCP spans by @tobi12345 in…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "0ab94794b2e1f6ea",
-   "title": "ggml-org/llama.cpp b12778 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12778",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T16:33:04+00:00",
-   "summary": "CUDA: fuse the top-k MoE weight norm with an additive sum bias (#32943) Assisted-by: Claude Opus 5.5 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12778/llama-b12778-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) -…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "15cc21b7acf4f250",
-   "title": "Quoting Jack Despain Zhou",
-   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "source": "Simon Willison",
-   "category": "news",
-   "published": "2026-11-26T15:09:31+00:00",
-   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "c812142484e7085a",
-   "title": "⭐ 1718 · INK-Q/agy-fast (TypeScript)",
-   "url": "https://github.com/INK-Q/agy-fast",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-11-26T14:57:13+00:00",
-   "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "matched": [
-    "llm",
-    "mcp"
-   ]
-  },
-  {
-   "uid": "3b522e4d72d81f08",
-   "title": "⭐ 2516 · pierridotite/mobile-agent-testers (Python)",
-   "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-11-26T14:33:04+00:00",
-   "summary": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "9257150c8cbde3d4",
-   "title": "ggml-org/llama.cpp b12777 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12777",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T14:17:35+00:00",
-   "summary": "CUDA: loop over ne2/ne3 in non-contiguous concat (#33006) The non-contiguous concat kernel mapped dst ne[2] and ne[3] directly to gridDim.y and gridDim.z, which are limited to 65535. Larger tensors made the launch fail with \"invalid configuration argument\". Cap the grid and loop over the remaining rows in the kernel. Fixes #32956 Assisted-by: Claude Opus 5.5 **Website:** - **Attestations:** -…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "fcd26b80b766235c",
-   "title": "ggml-org/llama.cpp b12776 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12776",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T11:48:37+00:00",
-   "summary": "CUDA: fix ROCm CI, do not pick the tile FA kernel for DKQ 576 with a GQA ratio not divisible by 4 (#33045) * CUDA: flash attention tile kernel for DKQ 576 with a GQA ratio of 2 The tile kernel for 576/512 only had variants for GQA ratios that are multiples of 4, while the kernel selection accepts any ratio from 2, so an MLA attention with a ratio of 2 aborted on GPUs that use the tile kernel,…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "57fd46040a3b337f",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "Hugging Face Blog",
-   "category": "news",
-   "published": "2026-11-26T11:37:17+00:00",
-   "summary": "",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "61d79d6f62b84f36",
-   "title": "langfuse/langfuse v4.87.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.87.0",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T11:22:05+00:00",
-   "summary": "## What's Changed * feat(evals): mark the evaluated observation in the sample trace view by @marliessophie in https://github.com/langfuse/langfuse/pull/20810 * fix(topics): back off on summary rate limits instead of resending them by @LysanderKie in https://github.com/langfuse/langfuse/pull/20817 * fix(ai-gateway): filter gateway key options by selected users by @wochinge in…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "35399f11ec9b9241",
-   "title": "⭐ 166 · yijiejiang/kaogong-school (Python)",
-   "url": "https://github.com/yijiejiang/kaogong-school",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-11-26T09:54:18+00:00",
-   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "41490cfa26efc886",
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-   "source": "Hacker News (AI)",
-   "category": "news",
-   "published": "2026-11-26T09:44:23+00:00",
-   "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 227 # Comments: 201",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "b6b8f944670a0cbf",
-   "title": "ggml-org/llama.cpp v1.1.0",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-11-26T09:16:47+00:00",
-   "summary": "## Overview llama.cpp v1.1.0 adds the Inkling 2 family (base, Mini and DSpark), Domyn Edge 4B, Zaya1 8B, RAON-1-mini and Hy4 flash, splits DFlash speculative decoding into separate draft methods, and deprecates the old `llama_batch` API in favour of `llama_batch_ext`. It brings a large set of TTS and audio models (Kokoro, Zonos3-Mini, tiny-voca, VoxCPM2, MiniMax-Music3, YuE2, Fish S2, Higgs…",
-   "matched": [
-    "*"
-   ]
   }
  ],
- "last_run": "2026-11-29T23:16:30.577396+00:00"
+ "last_run": "2026-11-30T19:37:40.920950+00:00"
 }
