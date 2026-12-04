@@ -1,5 +1,55 @@
 {
  "seen": [
+  "d4d7434ec434c586",
+  "a5da3fd404727b88",
+  "9a97d93fe16bbd28",
+  "033673d93afab129",
+  "c4008fb515454f27",
+  "70e0965b360d595f",
+  "db853541c14fd67e",
+  "49188edeea81efcf",
+  "042647e48d9d957e",
+  "846dd722d0f0de84",
+  "9a484cf01f1e9e9f",
+  "e2ee50da1d71c079",
+  "b6ac129658829f16",
+  "d6b84a0a2c91bdc0",
+  "97c86daeec5ab2f7",
+  "9351b4e37fa92d78",
+  "aecc175df896f4c6",
+  "d0cf668b38790fd8",
+  "68d5488208f5a37b",
+  "deb5cfbc6c94edc4",
+  "013d91aa0c19339e",
+  "1b892e6881210702",
+  "80aa925b0d1ab9e5",
+  "fd79ed280b6ec397",
+  "5e893ba7652107bb",
+  "ffdf4a1232d4396f",
+  "bf2932b4eaae25b5",
+  "f4fec7dea5d48f27",
+  "57bc49f9e01d1c10",
+  "40c8d9ae6ca91004",
+  "266e86f2ec873329",
+  "266d8b4e6bbfb7e4",
+  "886cc5cb3c3c41de",
+  "d839556f4c352c4a",
+  "742d52d9ed2931f7",
+  "69e35f509c08dc15",
+  "1603702872f7d2bd",
+  "f06d1aefa0d88295",
+  "8517d94faa17176d",
+  "d9284e9289a9795e",
+  "0e3f492b30f0dc4c",
+  "279f48a6cd2b8099",
+  "de274db54770e4a5",
+  "6c330ee7fd866560",
+  "a3b47ae9673a6b7d",
+  "7a9c95c11222c00b",
+  "77d35009ee2e1a32",
+  "c64192870cbe4aad",
+  "f571da82f38d2296",
+  "e65ab16404c6aa6f",
   "83b7197f831a5973",
   "9dd4672217718e8a",
   "b260dd01d03adeec",
@@ -9,6 +59,7 @@
   "474380653e276abf",
   "31ce7567a48b9ca0",
   "701eda9ae0b4c7d9",
+  "1ce4b922b6b3be54",
   "9e3688e0d85b3b0b",
   "714fb21d2a9c94be",
   "aa2a8a1a6fccba59",
@@ -16,6 +67,7 @@
   "fa19595d52251cfa",
   "eb7da41fc5892b47",
   "210d0267d9f063a0",
+  "3314351284c0aafa",
   "0a5adea080a6f0b9",
   "6033ca8c8a5e0522",
   "955a291b0adce3e5",
@@ -67,61 +119,630 @@
   "9bcd338235039266",
   "911e526896b42d2e",
   "e85abcf447869d7f",
-  "f35f845549ab296d",
-  "dce5833c1cdde88b",
-  "bbf3d40b8c014018",
-  "d9fd32c12b4e40c3",
-  "2401c9a599bcfa1c",
-  "89752056d267cb68",
-  "c164897c90ad8e5a",
-  "78b76772ab58bfbb",
-  "8c2166cf16108fd6",
-  "5651759a257246f8",
-  "70acb50465bd7a53",
-  "81af40ce2248798d",
-  "9b1877782452edd7",
-  "0628f786c73aa8bd",
-  "7ce07e94bd928900",
-  "4711a220a6351031",
-  "ae9bc507204edb81",
-  "63d3db0c3727ea7d",
-  "5797eeba6d82b4e1",
-  "3989ec2b5237c883",
-  "27916cbb1b418c36",
-  "78503542b752e379",
-  "5f6d21888ff1d173",
-  "69e9ea9b6bd3f96f",
-  "7ddc88a4507c0582",
-  "bf324a3476f48510",
-  "0ebfa1d9bfc6de7a",
-  "a0b2a8e2679fc4b8",
-  "3bc0770c25732806",
-  "848c8f62b7ef7e42",
-  "1c7291fa66515121",
-  "a09ebbdb1a4ff97b",
-  "c49d695e223dd1b6",
-  "f1e38532862cbb1c",
-  "9ab3ab0b2e2060a6",
-  "6304cb2ec36903eb",
-  "98f7c128c8593a3a",
-  "e3dd68454579c884",
-  "604830a9d62cd825",
-  "d4c39f7eef47574e",
-  "2676a800f00ed9c8",
-  "3dd042cb33c11017",
-  "98e58e0eff1884fa",
-  "c4bcec7702c899f3",
-  "a398cc4d37b93731",
-  "344485636e2e4270",
-  "eca91c0bc441210a",
-  "39bf3782d68eecf9",
-  "4330928832d67de2",
-  "c59f369daace7cf4",
-  "5319b4d217b86862",
-  "8166fb194317df74",
-  "6a306ce1ee9ab464"
+  "f35f845549ab296d"
  ],
  "items": [
+  {
+   "uid": "d4d7434ec434c586",
+   "title": "rtk-ai/rtk",
+   "url": "https://github.com/rtk-ai/rtk",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.850463+00:00",
+   "summary": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies https://www.rtk-ai.app The cost reduction engine for AI coding agents. Install it and forget it, then go as far as you want with pipelines. Install • Pipelines • Docs • Website • RTK Pro • Discord…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "a5da3fd404727b88",
+   "title": "0xPlaygrounds/rig",
+   "url": "https://github.com/0xPlaygrounds/rig",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.849701+00:00",
+   "summary": "⚙️🦀 Build modular and scalable LLM Applications in Rust https://rig.rs Rig is a Rust library for building applications on large language models. It also ships rig , a terminal coding agent built on the library that you extend with Bevy plugins. The coding agent cargo install rig rig This installs the launcher of the…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "9a97d93fe16bbd28",
+   "title": "SaladDay/cc-switch-cli",
+   "url": "https://github.com/SaladDay/cc-switch-cli",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.847609+00:00",
+   "summary": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI. CC-Switch CLI Manage Claude Code, Codex, Gemini, OpenCode, Hermes, OpenClaw, and Pi from one interactive TUI or scriptable CLI. English | 中文 | 日本語 📖 About This project is a CLI fork of CC-Switch . 🔄 The WebDAV sync feature is fully…",
+   "matched": [
+    "claude",
+    "gemini",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "033673d93afab129",
+   "title": "t8y2/dbx",
+   "url": "https://github.com/t8y2/dbx",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.842720+00:00",
+   "summary": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 https://dbxio.com…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "c4008fb515454f27",
+   "title": "pola-rs/polars",
+   "url": "https://github.com/pola-rs/polars",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.841937+00:00",
+   "summary": "Extremely fast Query Engine for DataFrames, written in Rust https://docs.pola.rs Documentation : Python - Rust - Node.js - R - SQL | Agents : Skill - MCP | User guide | Discord Polars: Extremely fast Query Engine for DataFrames and SQL Polars is an analytical query engine written in Rust. Write your queries with the…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "70e0965b360d595f",
+   "title": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.531907+00:00",
+   "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md . Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "db853541c14fd67e",
+   "title": "chrisryugj/kordoc",
+   "url": "https://github.com/chrisryugj/kordoc",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.530038+00:00",
+   "summary": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server. https://pubax.org/kordoc/ kordoc 모두 파싱해버리겠다. 대한민국에서 둘째가라면 서러울…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "49188edeea81efcf",
+   "title": "colbymchenry/codegraph",
+   "url": "https://github.com/colbymchenry/codegraph",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.521128+00:00",
+   "summary": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local https://colbymchenry.github.io/codegraph/ CodeGraph Already installed? Run codegraph upgrade Follow @getcodegraph on…",
+   "matched": [
+    "claude",
+    "gemini",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "042647e48d9d957e",
+   "title": "tianma-if/edgeever",
+   "url": "https://github.com/tianma-if/edgeever",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.517751+00:00",
+   "summary": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. https://edgeever.org EdgeEver AI-native note-taking app Evernote/Obsidian alternative. Instant all-platform sync, rich notes…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "846dd722d0f0de84",
+   "title": "appwrite/appwrite",
+   "url": "https://github.com/appwrite/appwrite",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.515975+00:00",
+   "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more https://appwrite.io Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases,…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "9a484cf01f1e9e9f",
+   "title": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.512683+00:00",
+   "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. https://stitch.withgoogle.com/docs/mcp/setup Stitch Design Skills A collection of agent skills and plugins…",
+   "matched": [
+    "claude",
+    "gemini",
+    "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "e2ee50da1d71c079",
+   "title": "google-research/paper-orchestra",
+   "url": "https://github.com/google-research/paper-orchestra",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.078476+00:00",
+   "summary": "PaperOrchestra is a multi-agent framework for automated AI research paper writing. https://yiwen-song.github.io/paper_orchestra/ 🎻 PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing Yiwen Song 1 , Yale Song 1 , Tomas Pfister 1 , and Jinsung Yoon 1 1 Google Cloud AI Research PaperOrchestra…",
+   "matched": [
+    "agent framework"
+   ]
+  },
+  {
+   "uid": "b6ac129658829f16",
+   "title": "agentscope-ai/agentscope",
+   "url": "https://github.com/agentscope-ai/agentscope",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.077557+00:00",
+   "summary": "Build and run agents you can see, understand and trust. https://docs.agentscope.io/ 中文主页 | Documentation | Roadmap What is AgentScope 2.0? AgentScope 2.0 is a production-ready, easy-to-use agent framework with essential abstractions that keep up with rising model capability. We design for increasingly agentic LLMs.…",
+   "matched": [
+    "agentic",
+    "agent framework"
+   ]
+  },
+  {
+   "uid": "d6b84a0a2c91bdc0",
+   "title": "phone-harness/phone-harness",
+   "url": "https://github.com/phone-harness/phone-harness",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.076123+00:00",
+   "summary": "let your agent control your phone https://phone-harness.com Enable Claude Code, Codex, or any agent to use your real phone. The agent can scroll, tap, type, and read your phone with no jailbreak, no Xcode, and nothing installed on the phone. iPhone through the Mac's iPhone Mirroring window Android over adb from macOS,…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "97c86daeec5ab2f7",
+   "title": "samuelgursky/davinci-resolve-mcp",
+   "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.073094+00:00",
+   "summary": "MCP server integration for DaVinci Resolve Studio DaVinci Resolve MCP Server English | 简体中文 | 繁體中文 A Model Context Protocol (MCP) server that lets AI assistants control DaVinci Resolve Studio through the official Scripting API. It provides full API coverage plus guarded workflow helpers for editing, media pool…",
+   "matched": [
+    "mcp",
+    "model context protocol"
+   ]
+  },
+  {
+   "uid": "9351b4e37fa92d78",
+   "title": "awslabs/cli-agent-orchestrator",
+   "url": "https://github.com/awslabs/cli-agent-orchestrator",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.067252+00:00",
+   "summary": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions https://awslabs.github.io/cli-agent-orchestrator/ CLI Agent Orchestrator (CAO) English | 简体中文 CLI Agent Orchestrator (CAO) coordinates multiple AI coding CLIs so a supervisor can delegate work to…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "aecc175df896f4c6",
+   "title": "SWE-agent/mini-swe-agent",
+   "url": "https://github.com/SWE-agent/mini-swe-agent",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.065245+00:00",
+   "summary": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified! https://mini-swe-agent.com The minimal AI software engineering agent 📣 mini-swe-agent now powers Ramp SWE-Bench 📣 mini-swe-agent beats Claude…",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "d0cf668b38790fd8",
+   "title": "wshobson/agents",
+   "url": "https://github.com/wshobson/agents",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.061137+00:00",
+   "summary": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. https://sethhobson.com Plugins, agents, and skills for AI coding tools New: A deterministic judge…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "68d5488208f5a37b",
+   "title": "Imbad0202/academic-research-skills",
+   "url": "https://github.com/Imbad0202/academic-research-skills",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.058280+00:00",
+   "summary": "Academic Research Skills for Claude Code: research → write → review → revise → finalize https://buymeacoffee.com/crucify020v Academic Research Skills for Claude Code 简体中文版 | 繁體中文版 | 日本語版 | 한국어 | Español | Português A comprehensive suite of Claude Code skills for academic research, covering the full pipeline from…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "deb5cfbc6c94edc4",
+   "title": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.052807+00:00",
+   "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. /last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська The #1 agentic social search…",
+   "matched": [
+    "agentic"
+   ]
+  },
+  {
+   "uid": "013d91aa0c19339e",
+   "title": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.049170+00:00",
+   "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. https://jingyaogong.github.io/minimind \"大道至简\" 中文 | English 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。 MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。 项目同时开源了大模型的极简结构与完整训练链路，覆盖…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "1b892e6881210702",
+   "title": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-04T15:13:06.043834+00:00",
+   "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. https://elementalsouls.github.io/Claude-BugHunter/ claude-bughunter A…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "80aa925b0d1ab9e5",
+   "title": "⭐ 237 · enwove/flyx (C++)",
+   "url": "https://github.com/enwove/flyx",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T15:08:41+00:00",
+   "summary": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+   "matched": [
+    "llm",
+    "inference",
+    "long context"
+   ]
+  },
+  {
+   "uid": "fd79ed280b6ec397",
+   "title": "⭐ 2692 · qianyiai/KuroCat (Rust)",
+   "url": "https://github.com/qianyiai/KuroCat",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T14:44:00+00:00",
+   "summary": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "5e893ba7652107bb",
+   "title": "ggml-org/llama.cpp b12986 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12986",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T14:14:45+00:00",
+   "summary": "opencl : fix build (#33691) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12986/llama-b12986-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ffdf4a1232d4396f",
+   "title": "⭐ 162 · Ndarrr07/pro-llm-api-hub (HTML)",
+   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T12:44:47+00:00",
+   "summary": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "bf2932b4eaae25b5",
+   "title": "⭐ 6980 · wrong-nebula/forma (Rust)",
+   "url": "https://github.com/wrong-nebula/forma",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T12:39:15+00:00",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "f4fec7dea5d48f27",
+   "title": "⭐ 107 · Ramakm/agentic-ai-from-scratch (Python)",
+   "url": "https://github.com/Ramakm/agentic-ai-from-scratch",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T12:29:44+00:00",
+   "summary": "Learn Agentic AI from sratch. Learn, build and Ship it for others.",
+   "matched": [
+    "agentic"
+   ]
+  },
+  {
+   "uid": "57bc49f9e01d1c10",
+   "title": "langfuse/langfuse v4.94.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.94.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T10:53:21+00:00",
+   "summary": "## What's Changed ### Features * feat(topics): say when clusters were processed and when they run each day by @nimarb in https://github.com/langfuse/langfuse/pull/21425 * feat(web): show metadata keys as tracing table columns by @tobi12345 in https://github.com/langfuse/langfuse/pull/21471 * feat(sharing): confirm before a trace or session goes public by @AbdallahAHO in…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "40c8d9ae6ca91004",
+   "title": "daijro/camoufox v159.0-beta.44 (pre)",
+   "url": "https://github.com/daijro/camoufox/releases/tag/v159.0-beta.44",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T09:30:27+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoufox/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoufox/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoufox/pull/988 * Ship…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "266e86f2ec873329",
+   "title": "⭐ 163 · Niruthiya04/echomind-voice-assistant (HTML)",
+   "url": "https://github.com/Niruthiya04/echomind-voice-assistant",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T08:42:47+00:00",
+   "summary": "EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "266d8b4e6bbfb7e4",
+   "title": "⭐ 361 · l0K1ngg/how-to-train-your-gpt-zh (Jupyter Notebook)",
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T08:29:01+00:00",
+   "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+   "matched": [
+    "qlora",
+    "lora"
+   ]
+  },
+  {
+   "uid": "886cc5cb3c3c41de",
+   "title": "ggml-org/llama.cpp v1.1.1",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T08:21:49+00:00",
+   "summary": "## Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in `llama-server` together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d839556f4c352c4a",
+   "title": "ggml-org/llama.cpp b12977 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12977",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T07:46:23+00:00",
+   "summary": "llama.cpp : bump version to 1.1.1 (#33672) * llama.cpp : bump version to 1.1.1 * authors : update **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "742d52d9ed2931f7",
+   "title": "⭐ 996 · erkamyaman/safe-anything (Rust)",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T07:43:47+00:00",
+   "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+   "matched": [
+    "claude",
+    "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "69e35f509c08dc15",
+   "title": "unslothai/unsloth v0.1.929-beta — Qwen4 is here!",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T06:30:35+00:00",
+   "summary": "Qwen4 35B-A3B is here! [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM. Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases. ## Highlights - **Run Qwen4-35B-A3B**: with vision + 1M context.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1603702872f7d2bd",
+   "title": "ggml-org/llama.cpp b12974 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12974",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T06:24:29+00:00",
+   "summary": "hexagon: CONV_2D/3D Cin chunking and cost-based tile solver (#32989) * hexagon: CONV_2D/3D Cin chunking and cost-based tile solver - stage input channels in chunks - stage per (channel, kd) channel stride > 24-bit 2D DMA stride limit - split weight packing into work items - replace first-fit tile selection with a solver - use fastdiv for the dilation division in the per-channel stage path *…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f06d1aefa0d88295",
+   "title": "⭐ 186 · zellige-ai/basinkv (Python)",
+   "url": "https://github.com/zellige-ai/basinkv",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T05:56:24+00:00",
+   "summary": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+   "matched": [
+    "llama"
+   ]
+  },
+  {
+   "uid": "8517d94faa17176d",
+   "title": "unslothai/unsloth v0.1.928-beta (pre) — Qwen4",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T04:51:23+00:00",
+   "summary": "Qwen4 35B-A3B is here! [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM. Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases. ## Highlights - **Run Qwen4-35B-A3B**: with vision + 1M context.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d9284e9289a9795e",
+   "title": "⭐ 437 · sresarehumantoo/ARTEX-CC (Go)",
+   "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T04:43:08+00:00",
+   "summary": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+   "matched": [
+    "claude",
+    "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "0e3f492b30f0dc4c",
+   "title": "⭐ 158 · superj0107/dsh-pojia (JavaScript)",
+   "url": "https://github.com/superj0107/dsh-pojia",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T02:59:21+00:00",
+   "summary": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
+   "matched": [
+    "deepseek"
+   ]
+  },
+  {
+   "uid": "279f48a6cd2b8099",
+   "title": "huggingface/transformers v5.26.0 — Release v5.26.0",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T02:09:29+00:00",
+   "summary": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text generation, and `Qwen4ForConditionalGeneration` handles image and video inputs. The documentation shows usage with the `Qwen/Qwen4-27B` checkpoint. **Links:**…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "de274db54770e4a5",
+   "title": "unslothai/unsloth v0.1.927-beta — Qwen4",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-04T02:03:36+00:00",
+   "summary": "Qwen4 35B-A3B is here! [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM. Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases. ## Highlights - **Run Qwen4-35B-A3B**: with vision + 1M context.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6c330ee7fd866560",
+   "title": "⭐ 213 · ForceCarpenterHearth/freellmapi-hub (?)",
+   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T00:57:03+00:00",
+   "summary": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "a3b47ae9673a6b7d",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-04T00:23:05+00:00",
+   "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 191 # Comments: 191",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "7a9c95c11222c00b",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-12-04T00:00:00+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "77d35009ee2e1a32",
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-03T23:59:21+00:00",
+   "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c64192870cbe4aad",
+   "title": "ggml-org/llama.cpp b12973 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-03T23:47:15+00:00",
+   "summary": "hexagon: move conv2d_dw kernels to a separate file (#32982) * hexagon: move conv2d-dw kernels to conv2d-dw-ops.c * hexagon: split conv2d-dw headers as well * hexagon: add support for f16/f32 mixed types in conv2d --------- Co-authored-by: Max Krasnyansky **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f571da82f38d2296",
+   "title": "anthropics/claude-code v2.1.336",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-03T20:16:11+00:00",
+   "summary": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console - Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "e65ab16404c6aa6f",
+   "title": "datasette-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-03T19:04:57+00:00",
+   "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "83b7197f831a5973",
    "title": "NYLLON-SOFTWARE/SignuDoc",
@@ -235,6 +856,19 @@
    ]
   },
   {
+   "uid": "1ce4b922b6b3be54",
+   "title": "⭐ 5722 · alesha-pro/llm.asm (Assembly)",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-03T15:43:10+00:00",
+   "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
    "uid": "9e3688e0d85b3b0b",
    "title": "ggml-org/llama.cpp b12957 (pre)",
    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12957",
@@ -317,6 +951,18 @@
    "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 https://zhouxiaoka.github.io/autoclip_intro/ AutoClip Turn any video, link, or live stream into ready-to-post…",
    "matched": [
     "mcp"
+   ]
+  },
+  {
+   "uid": "3314351284c0aafa",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-03T08:00:00+00:00",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "matched": [
+    "*"
    ]
   },
   {
@@ -947,635 +1593,7 @@
    "matched": [
     "distillation"
    ]
-  },
-  {
-   "uid": "dce5833c1cdde88b",
-   "title": "The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA",
-   "url": "https://arxiv.org/abs/2612.03972",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03972v1 Announce Type: cross Abstract: CT-SpatialVQA showed that eight 3D medical vision-language models (VLMs) answer at most 44% of 9,077 spatial questions about chest CT. We ask how much of such a score needs information from the CT itself, rather than general medical knowledge. We ran a general-purpose…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "bbf3d40b8c014018",
-   "title": "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals",
-   "url": "https://arxiv.org/abs/2612.04033",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.04033v1 Announce Type: cross Abstract: Predicting pathological complete response (pCR) to neoadjuvant chemotherapy (NAC) from pre-treatment breast MRI remains challenging, with reported AUCs of 0.55-0.86 and limited cross-centre validation. Using the FUTURE-ES network, we present a fully automatic federated…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "d9fd32c12b4e40c3",
-   "title": "Superpixel Segmentation: A Long-Lasting Ill-Posed Problem",
-   "url": "https://arxiv.org/abs/2411.06478",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2411.06478v3 Announce Type: replace Abstract: For many years, image over-segmentation into superpixels has been essential to computer vision pipelines, by creating homogeneous and identifiable regions of similar sizes. Such constrained segmentation problem would require a clear definition and specific evaluation…",
-   "matched": [
-    "segmentation",
-    "computer vision"
-   ]
-  },
-  {
-   "uid": "2401c9a599bcfa1c",
-   "title": "Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning",
-   "url": "https://arxiv.org/abs/2603.15553",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2603.15553v3 Announce Type: replace Abstract: The landscape of self-supervised learning (SSL) is currently dominated by generative approaches (e.g. MAE) that reconstruct raw low-level data, and predictive approaches (e.g. I-JEPA) that predict high-level abstract embeddings. While generative methods are stable…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "89752056d267cb68",
-   "title": "PLUME: Latent Reasoning Based Universal Multimodal Embedding",
-   "url": "https://arxiv.org/abs/2604.02073",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2604.02073v4 Announce Type: replace Abstract: Universal multimodal embedding (UME) maps heterogeneous inputs into a shared retrieval space with a single model. Recent approaches improve UME by generating explicit chain-of-thought (CoT) rationales before extracting embeddings, enabling multimodal large language…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "c164897c90ad8e5a",
-   "title": "How Many Visual Tokens Do Multimodal Language Models Need? Scaling Visual Token Pruning with F^3A",
-   "url": "https://arxiv.org/abs/2605.16359",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2605.16359v2 Announce Type: replace Abstract: Vision-language models improve perception by feeding increasingly long visual token sequences into language backbones, but the resulting inference cost raises a basic scaling question: as multimodal models grow, how many visual tokens are actually needed, and how…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "78b76772ab58bfbb",
-   "title": "SpineContextResUNet: A Computationally Efficient Residual UNet for Spine CT Segmentation",
-   "url": "https://arxiv.org/abs/2605.20760",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2605.20760v3 Announce Type: replace Abstract: Automated segmentation of the vertebral column in Computed Tomography (CT) scans is a prerequisite for pathological assessment and surgical planning. However, state-of-the-art methods, particularly those based on Transformers or large-scale ensembles, demand…",
-   "matched": [
-    "segmentation",
-    "unet"
-   ]
-  },
-  {
-   "uid": "8c2166cf16108fd6",
-   "title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
-   "url": "https://arxiv.org/abs/2605.29429",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2605.29429v3 Announce Type: replace Abstract: Cell instance segmentation models trained on cell-specific datasets suffer severe performance drops on out-of-distribution cell types, while interactive foundation models overcome this through per-instance prompting at a cost that is prohibitively expensive for…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "5651759a257246f8",
-   "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
-   "url": "https://arxiv.org/abs/2608.04106",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2608.04106v2 Announce Type: replace Abstract: Dense image matching establishes pixel-wise correspondences and underpins broad applications in computer vision and photogrammetry. However, extending dense matching to global-scale remote sensing remains challenging because image pairs may differ in acquisition…",
-   "matched": [
-    "computer vision",
-    "remote sensing"
-   ]
-  },
-  {
-   "uid": "70acb50465bd7a53",
-   "title": "GARD-GS: Geometry-Guided Anchor-Regularized Distillation from Point Clouds to Gaussian Splatting",
-   "url": "https://arxiv.org/abs/2608.05704",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2608.05704v2 Announce Type: replace Abstract: Laser scanning captures city-scale scenes as dense point clouds with centimeter-level accuracy, yet the visual quality of these point clouds rarely matches it. 3D Gaussian Splatting (3DGS) renders in real time with high visual quality but fails to recover accurate…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "81af40ce2248798d",
-   "title": "OCR-EDR: Rendering-Aware Diagnosis and Repair for Closed-Loop OCR Improvement",
-   "url": "https://arxiv.org/abs/2609.03445",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2609.03445v2 Announce Type: replace Abstract: Complex formulas and formula-rich text remain a bottleneck for document OCR: a small symbol or layout error can change mathematical meaning, while different source encodings can render identically. Aggregate OCR metrics do not localize these errors or guide their…",
-   "matched": [
-    "ocr"
-   ]
-  },
-  {
-   "uid": "9b1877782452edd7",
-   "title": "SCoSeg: What-Where Specialization with Semantic Conditioning for Reasoning Segmentation",
-   "url": "https://arxiv.org/abs/2609.08867",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2609.08867v2 Announce Type: replace Abstract: Reasoning segmentation requires a model to infer which object an instruction describes and to delineate its extent. Attributes and relations identify the target, while coordinates specify where its mask should be grounded. We present SCoSeg, an interface that learns…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "0628f786c73aa8bd",
-   "title": "From Scores to Samples: Elastic Forcing for Autoregressive Video Generation",
-   "url": "https://arxiv.org/abs/2609.35491",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2609.35491v4 Announce Type: replace Abstract: Few-step autoregressive video generation commonly relies on Distribution Matching Distillation (DMD), which requires a bidirectional diffusion teacher and an auxiliary fake-score model. We introduce \\textbf{Elastic Forcing}, which learns the rollout distribution…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "7ce07e94bd928900",
-   "title": "Image-First Video Encoding",
-   "url": "https://arxiv.org/abs/2610.06616",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2610.06616v3 Announce Type: replace Abstract: We find that a simple encoding order is effective for the evaluated Qwen video-language models: independently encode frames, then jointly retain their source tokens. Across 13 benchmarks and three backbones, this training-free image-first pathway maintains comparable…",
-   "matched": [
-    "qwen"
-   ]
-  },
-  {
-   "uid": "4711a220a6351031",
-   "title": "BluePixel: Toward Native 4K Agentic Image Editing",
-   "url": "https://arxiv.org/abs/2610.19882",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2610.19882v2 Announce Type: replace Abstract: Instruction-driven image editing has reached native 4K, yet how such editors are trained remains undisclosed, and pretraining one from scratch is beyond most teams. The task itself compounds the difficulty: a single end-to-end editor cannot make precise parametric…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "ae9bc507204edb81",
-   "title": "DefoliationCAM: An Edge-AI System for Real-Time Insect Defoliation Severity Assessment in Grapevines",
-   "url": "https://arxiv.org/abs/2610.20879",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2610.20879v2 Announce Type: replace Abstract: Insect-induced defoliation threatens grapevine health and yield, yet severity assessment relies on subjective manual scouting. We developed DefoliationCAM (D-CAM), a solar-powered edge AI system that estimates canopy defoliation and transmits results via LoRa to a…",
-   "matched": [
-    "lora"
-   ]
-  },
-  {
-   "uid": "63d3db0c3727ea7d",
-   "title": "Procedural Adversarial Learning",
-   "url": "https://arxiv.org/abs/2611.06890",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2611.06890v2 Announce Type: replace Abstract: For many computer vision tasks, neural networks can be trained to produce a low average error, yet they still fail on seemingly simple scenes. Reducing these failures requires first finding them, but they may not be in a fixed dataset. We study procedural adversarial…",
-   "matched": [
-    "computer vision"
-   ]
-  },
-  {
-   "uid": "5797eeba6d82b4e1",
-   "title": "VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System",
-   "url": "https://arxiv.org/abs/2611.23950",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2611.23950v2 Announce Type: replace Abstract: Recent video foundation models generate high-quality and limited-length clips, but orchestrating them into minute-level, story-coherent films remains an open problem. Existing video agents highly rely on natural-language planning or predefined workflows, which make…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "3989ec2b5237c883",
-   "title": "Analemma $\\infty$: A Temporal Benchmark for Geospatial Foundation Models",
-   "url": "https://arxiv.org/abs/2611.34240",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2611.34240v2 Announce Type: replace Abstract: Satellite time series capture how land surfaces change over time. Pixel-wise temporal foundation models read a year of satellite observations per pixel, yet public benchmarks lack a temporal axis or subsample it to a few dates. We introduce Analemma, a temporal…",
-   "matched": [
-    "geospatial"
-   ]
-  },
-  {
-   "uid": "27916cbb1b418c36",
-   "title": "Steering to the Point: Cross-Modal Activation Steering for Few-Shot Adaptation of Promptable Segmentation Models",
-   "url": "https://arxiv.org/abs/2611.35179",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2611.35179v2 Announce Type: replace Abstract: Promptable segmentation models can identify and delineate objects from text descriptions alone. However, even domain-adapted models remain vulnerable to seemingly minor distribution shifts (e.g., different imaging protocols or target structures). We first investigate…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "78503542b752e379",
-   "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
-   "url": "https://arxiv.org/abs/2612.02042",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02042v2 Announce Type: replace Abstract: Multimodal search agents gather evidence from the open web and reason over incomplete observations. While recent benchmarks heavily involve image retrieval and inspection, visual evidence often serves as a superficial component rather than a driver for compositional…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "5f6d21888ff1d173",
-   "title": "Dexterous Point Policy: Learning Point-based Dexterous Hand Policies from Human Demonstrations",
-   "url": "https://arxiv.org/abs/2606.10614",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2606.10614v2 Announce Type: replace-cross Abstract: Robotic foundation models pre-trained on human demonstration videos have shown promise, but a significant embodiment gap remains when the resulting policies are deployed on real robots. A common remedy is to fine-tune these models on robot-specific…",
-   "matched": [
-    "fine-tune"
-   ]
-  },
-  {
-   "uid": "69e9ea9b6bd3f96f",
-   "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
-   "url": "https://arxiv.org/abs/2612.02814",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02814v1 Announce Type: new Abstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inherently sequential: a…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "7ddc88a4507c0582",
-   "title": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
-   "url": "https://arxiv.org/abs/2612.02832",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02832v1 Announce Type: new Abstract: Lexical hate speech detection requires identifying offensive target terms and combining complementary semantic signals, such as dictionary and LLM-generated definitions, to assess contextual toxicity. Existing methods, however, depend on manually annotated anchors and…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "bf324a3476f48510",
-   "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-   "url": "https://arxiv.org/abs/2612.02922",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02922v1 Announce Type: new Abstract: Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and consistency. Previous work in Question Answering and factual text generation has leveraged knowledge graphs (KG)'…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "0ebfa1d9bfc6de7a",
-   "title": "DLA: Decomposed Latent Attention for Looped Language Models",
-   "url": "https://arxiv.org/abs/2612.02990",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02990v1 Announce Type: new Abstract: Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention (DLA), which stores…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "a0b2a8e2679fc4b8",
-   "title": "Distilling Language Knowledge Across Generative Processes",
-   "url": "https://arxiv.org/abs/2612.03006",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03006v1 Announce Type: new Abstract: Diffusion language models enable parallel text generation. Prior work has shown that distillation from pretrained autoregressive (AR) models offers a promising route to acquiring strong language capabilities. However, the causal-prefix supervision used in prior work does…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "3bc0770c25732806",
-   "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
-   "url": "https://arxiv.org/abs/2612.03091",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03091v1 Announce Type: new Abstract: Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributions of teacher model and student model. However, output matching alone does not explicitly characterize the internal computations reflecting the…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "848c8f62b7ef7e42",
-   "title": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
-   "url": "https://arxiv.org/abs/2612.03227",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03227v1 Announce Type: new Abstract: Value benchmarks measure outputs but rarely connect them to pretraining evidence. We introduce VALIGN, a framework that estimates question-conditioned corpus stance through full-corpus lexical counting, reservoir sampling, stance judgment, and multilingual pooling.…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "1c7291fa66515121",
-   "title": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
-   "url": "https://arxiv.org/abs/2612.03359",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03359v1 Announce Type: new Abstract: Industrial recommendation systems increasingly use LLM-generated content as input, but the generators are still trained primarily with language-level objectives that ignore the retrieval outcomes their content induces. Attributed conversions appear to provide the missing…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "a09ebbdb1a4ff97b",
-   "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
-   "url": "https://arxiv.org/abs/2612.03541",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03541v1 Announce Type: new Abstract: Long-term conversational agents require memory systems that continuously acquire and maintain user-specific knowledge from unstructured dialogue histories. Existing LLM memory solutions often rely on flat text storage or coarse summaries, which suffer from redundancy and…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "c49d695e223dd1b6",
-   "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
-   "url": "https://arxiv.org/abs/2612.03623",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03623v1 Announce Type: new Abstract: Tables that describe entities by their attributes are a common way to collect and compare information, but the values needed to fill such tables are often spread over web pages that differ in format, recency and reliability. Retrieval-augmented generation (RAG) can fill…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "f1e38532862cbb1c",
-   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-   "url": "https://arxiv.org/abs/2612.03679",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03679v1 Announce Type: new Abstract: Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "9ab3ab0b2e2060a6",
-   "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
-   "url": "https://arxiv.org/abs/2612.03867",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03867v1 Announce Type: new Abstract: Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "6304cb2ec36903eb",
-   "title": "When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
-   "url": "https://arxiv.org/abs/2612.03912",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03912v1 Announce Type: new Abstract: Direct Preference Optimization (DPO) is a default post-training recipe, but its effect on mathematical reasoning is unclear, and reports of an \"alignment tax\" rarely separate the optimization method from the preference data. We run a controlled ablation on…",
-   "matched": [
-    "llama"
-   ]
-  },
-  {
-   "uid": "98f7c128c8593a3a",
-   "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.04106",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.04106v1 Announce Type: new Abstract: Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-hosted inference costs scale with volume, and long…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "e3dd68454579c884",
-   "title": "AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges",
-   "url": "https://arxiv.org/abs/2612.04124",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.04124v1 Announce Type: new Abstract: Evaluating text clustering typically requires gold labels, which are expensive to obtain at scale. We present AutoRankCS, a reference-free framework that decomposes clustering quality as two prompt-based judgement tasks: precision (are a cluster's items mutually…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "604830a9d62cd825",
-   "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-   "url": "https://arxiv.org/abs/2612.04322",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.04322v1 Announce Type: new Abstract: LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "d4c39f7eef47574e",
-   "title": "EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents",
-   "url": "https://arxiv.org/abs/2612.02477",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02477v1 Announce Type: cross Abstract: Large language models (LLMs) have shown promise in designing heuristics for combinatorial optimization, but most existing approaches focus on modifying individual functions within relatively simple solvers, where substantial improvements are easier to achieve. Whether…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "2676a800f00ed9c8",
-   "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-   "url": "https://arxiv.org/abs/2612.02543",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02543v1 Announce Type: cross Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "3dd042cb33c11017",
-   "title": "Identifiability of LLaMA-style decoders",
-   "url": "https://arxiv.org/abs/2612.02679",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02679v1 Announce Type: cross Abstract: We prove that a LLaMA-style decoder, with pre-norm RMSNorm, skip connections, rotary positions, grouped-query attention, a causal mask, SwiGLU feed-forward layers and a tied or untied unembedding, is determined by the function it computes on soft tokens, up to an…",
-   "matched": [
-    "llama"
-   ]
-  },
-  {
-   "uid": "98e58e0eff1884fa",
-   "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-   "url": "https://arxiv.org/abs/2612.02844",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02844v1 Announce Type: cross Abstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do not necessarily…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "c4bcec7702c899f3",
-   "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
-   "url": "https://arxiv.org/abs/2612.03206",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03206v1 Announce Type: cross Abstract: The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat agent execution as a flat, time-ordered sequence. This…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "a398cc4d37b93731",
-   "title": "Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them",
-   "url": "https://arxiv.org/abs/2612.03224",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03224v1 Announce Type: cross Abstract: Multimodal LLM judges score model outputs and supply training rewards, yet they often reward fluent responses that contradict the image. Is such a judge blind to the contradiction, or does it see it and rule against it anyway? We answer in three steps. Measure:…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "344485636e2e4270",
-   "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
-   "url": "https://arxiv.org/abs/2612.03252",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03252v1 Announce Type: cross Abstract: Visual-JEV is a framework for transferring external visual representations into frozen decision models and auditing the resulting judgments. A trainable interface maps encoder features into the image slots of an Open-JEV receiver while preserving its backbone, LoRA,…",
-   "matched": [
-    "lora"
-   ]
-  },
-  {
-   "uid": "eca91c0bc441210a",
-   "title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
-   "url": "https://arxiv.org/abs/2612.03484",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03484v1 Announce Type: cross Abstract: We present Nuqta OCR, two open-weights vision-language models for Arabic document OCR, at 0.89B and 4.75B parameters. Both read books, scans, photos, tables, IDs and passports into plain text or Markdown with HTML tables, and both copy the diacritics (tashkeel) printed…",
-   "matched": [
-    "ocr"
-   ]
-  },
-  {
-   "uid": "39bf3782d68eecf9",
-   "title": "Guided Speaker Embedding Based Multiparty VAP",
-   "url": "https://arxiv.org/abs/2612.03513",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03513v1 Announce Type: cross Abstract: Turn-taking prediction in multi-party conversations is important for spoken dialogue systems operating in the wild. A previous method, Multimodal Multiparty Voice Activity Projection (MuVAP), can predict turn-taking events for conversations with any number of speakers…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "4330928832d67de2",
-   "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
-   "url": "https://arxiv.org/abs/2612.03587",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03587v1 Announce Type: cross Abstract: Large Language Models (LLMs) often generate homogeneous outputs for open-ended tasks, limiting their ability to support idea exploration. In this paper, we observe that simply increasing model scale fails to improve the diversity of LLM outputs, suggesting that…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "c59f369daace7cf4",
-   "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
-   "url": "https://arxiv.org/abs/2612.03656",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03656v1 Announce Type: cross Abstract: Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "5319b4d217b86862",
-   "title": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
-   "url": "https://arxiv.org/abs/2612.03698",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.03698v1 Announce Type: cross Abstract: When a large language model (LLM) with web search answers a question, it usually does not search for what the user wrote: it decides whether to search, writes its own queries (derived queries), and synthesizes an answer from the sources it selects, a process known as…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "8166fb194317df74",
-   "title": "Sequential Stopping Rules for LLM Reasoning",
-   "url": "https://arxiv.org/abs/2612.04034",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.04034v1 Announce Type: cross Abstract: Long-context reasoning in large language models (LLMs) is sequential evidence accumulation: each added sample, token, or step contributes information, and when computation is costly, deciding when to stop is a statistical problem. Existing heuristics (fixed budgets,…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "6a306ce1ee9ab464",
-   "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
-   "url": "https://arxiv.org/abs/2612.04294",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.04294v1 Announce Type: cross Abstract: Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
   }
  ],
- "last_run": "2026-12-03T19:00:32.538137+00:00"
+ "last_run": "2026-12-04T15:13:21.046791+00:00"
 }
