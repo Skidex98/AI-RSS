@@ -1,12 +1,23 @@
 {
  "seen": [
+  "137f96d4eb537894",
+  "3f71fcf4242a52fa",
+  "5e0f8d4b637be4f6",
+  "89764e75b1f70d51",
+  "c60edecffb96bc5d",
+  "755256b980d5b68c",
+  "688aca4b1f1e600c",
+  "d30df5da92a7e562",
+  "9f99e04ea194cc43",
   "83b7197f831a5973",
   "210d0267d9f063a0",
   "14b6b651a8aee20b",
   "b260dd01d03adeec",
+  "f7da608846243004",
   "4cb063e101c8eb80",
   "df2f478875ebd3c7",
   "6c9896654741463d",
+  "4242317cdb10f717",
   "1ce4b922b6b3be54",
   "80289722e01c9792",
   "e29d9166a894647e",
@@ -20,9 +31,11 @@
   "82aaf23cf866545e",
   "33013eb7c717a603",
   "86d5639161e41e8e",
+  "2dd2fac371e74d30",
   "c5214e5a6702b4e6",
   "1943901fe2794d6a",
   "3495023a434cda47",
+  "2679659e310b3c10",
   "00a3ed41dccaca03",
   "cefa0ef5ca9ae6c3",
   "342a4ba3d42147e0",
@@ -106,22 +119,117 @@
   "e6f498021cef579c",
   "2a2e5e7c74e4b459",
   "a213b038f339c0a7",
-  "e2c8328ed29f3f8c",
-  "7e56a63b83429ecf",
-  "46b3ab516fac7d5e",
-  "882dab9d567d1926",
-  "40a86892cd35204d",
-  "1a0c904e002dabe7",
-  "b5044cf02c533fa4",
-  "9a0416bc68a03715",
-  "7be68e14a7b577be",
-  "be459caa26828ea0",
-  "cea7bf011b45ef30",
-  "e6a9b20456825c2b",
-  "c2473c0b79c9517f",
-  "c36c1c137dab39ce"
+  "e2c8328ed29f3f8c"
  ],
  "items": [
+  {
+   "uid": "137f96d4eb537894",
+   "title": "ggml-org/llama.cpp b13023 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T22:51:14+00:00",
+   "summary": "hexagon: optimized Gated Delta Net and improved fusion (#33831) * hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base staging. Assisted-by: Gemini * hexagon: cleanup gated-delta kparams and solver * hexagon: fix missed ssm_conv fusion…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "3f71fcf4242a52fa",
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-05T20:43:01+00:00",
+   "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 210 # Comments: 135",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "5e0f8d4b637be4f6",
+   "title": "ggml-org/llama.cpp b13019 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T18:27:09+00:00",
+   "summary": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only \"r\" to early-clobber output \"=&r\" to match the other mova.x.m blocks. Assisted-by: Antigravity **Website:** -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "89764e75b1f70d51",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-05T18:13:53+00:00",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c60edecffb96bc5d",
+   "title": "ggml-org/llama.cpp b13018 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T18:08:21+00:00",
+   "summary": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736) * ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch already requires i8mm); other vector lengths fall through to the existing NEON code. - One 32-byte vector covers 4…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "755256b980d5b68c",
+   "title": "ggml-org/llama.cpp b13017 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T17:43:11+00:00",
+   "summary": "vulkan: optimize vision encoder performance on AMD RDNA3/4 (#33800) * vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles * optimize fp16 matmul for vision decoder shapes **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13017/llama-b13017-bin-macos-arm64.tar.gz) -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "688aca4b1f1e600c",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-05T17:24:50+00:00",
+   "summary": "Article URL: https://openai.com/index/joint-statement-recent-advances-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50775658 Points: 89 # Comments: 3",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "d30df5da92a7e562",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-05T17:22:31+00:00",
+   "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 769 # Comments: 587",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "9f99e04ea194cc43",
+   "title": "ggml-org/llama.cpp b13016 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T16:19:37+00:00",
+   "summary": "ggml-cpu : move f8_e4m3 dot product locals inside arch guard (#33810) Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "83b7197f831a5973",
    "title": "NYLLON-SOFTWARE/SignuDoc",
@@ -174,6 +282,18 @@
    ]
   },
   {
+   "uid": "f7da608846243004",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-05T14:04:26+00:00",
+   "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 152 # Comments: 78",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
    "uid": "4cb063e101c8eb80",
    "title": "ggml-org/llama.cpp b13007 (pre)",
    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
@@ -205,6 +325,18 @@
    "category": "release",
    "published": "2026-12-05T10:54:55+00:00",
    "summary": "qwen4exp : normalize the MTP hidden input over the full hc*n_embd width (#33778) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hc*n_embd residual and only split it into streams afterwards. The GGUF already stores the weight as [hc*n_embd], so no re-conversion is needed.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4242317cdb10f717",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-05T09:00:00+00:00",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "matched": [
     "*"
    ]
@@ -367,6 +499,18 @@
    ]
   },
   {
+   "uid": "2dd2fac371e74d30",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "url": "https://github.com/needlestack/lest-c64",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-04T19:33:25+00:00",
+   "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 126 # Comments: 52",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
    "uid": "c5214e5a6702b4e6",
    "title": "anthropics/claude-code v2.1.337",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
@@ -400,6 +544,19 @@
    "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
    "matched": [
     "mcp"
+   ]
+  },
+  {
+   "uid": "2679659e310b3c10",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-04T18:03:19+00:00",
+   "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 400 # Comments: 234",
+   "matched": [
+    "claude",
+    "anthropic"
    ]
   },
   {
@@ -1439,165 +1596,7 @@
    "matched": [
     "llama"
    ]
-  },
-  {
-   "uid": "7e56a63b83429ecf",
-   "title": "Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
-   "url": "https://arxiv.org/abs/2612.05682",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05682v1 Announce Type: cross Abstract: Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text. We test whether those judges survive a simple re-encoding: writing an Indian-language request in another Indian alphabet. We script-swap…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "46b3ab516fac7d5e",
-   "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
-   "url": "https://arxiv.org/abs/2612.05702",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05702v1 Announce Type: cross Abstract: Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "882dab9d567d1926",
-   "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
-   "url": "https://arxiv.org/abs/2612.05991",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05991v1 Announce Type: cross Abstract: Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "40a86892cd35204d",
-   "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
-   "url": "https://arxiv.org/abs/2612.06122",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.06122v1 Announce Type: cross Abstract: Cheaper language-model agents are capable but drift more: they wander from what the user asked while still producing plausible work. Asking a smarter model to review every step costs more than the agent, so the cheap agent usually runs unwatched. We fine-tune a 3.35B…",
-   "matched": [
-    "fine-tune"
-   ]
-  },
-  {
-   "uid": "1a0c904e002dabe7",
-   "title": "Hire a Linguist!: Learning Endangered Languages in LLMs with In-Context Linguistic Descriptions",
-   "url": "https://arxiv.org/abs/2402.18025",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2402.18025v3 Announce Type: replace Abstract: How can large language models (LLMs) process and translate endangered languages? Many languages lack a large corpus to train a decent LLM; therefore existing LLMs rarely perform well in unseen, endangered languages. On the contrary, we observe that 2000 endangered…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b5044cf02c533fa4",
-   "title": "Rethinking Retrieval-Augmented Generation for Medicine: A Large-Scale, Systematic Expert Evaluation and Practical Insights",
-   "url": "https://arxiv.org/abs/2511.06738",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2511.06738v2 Announce Type: replace Abstract: Retrieval-augmented generation (RAG) is increasingly used to provide medical large language models (LLMs) with external evidence, yet whether it reliably improves response quality and where failures arise remains unclear. We conducted a systematic, stage-wise expert…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "9a0416bc68a03715",
-   "title": "BayesRAG: Probabilistic Mutual Evidence Corroboration for Multimodal Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2601.07329",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2601.07329v2 Announce Type: replace Abstract: Retrieval-Augmented Generation (RAG) has become a pivotal paradigm for Large Language Models (LLMs), yet current approaches struggle with visually rich documents by treating text and images as isolated retrieval targets. Existing methods relying solely on cosine…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "7be68e14a7b577be",
-   "title": "CSE-UOI at SemEval-2026 Task 6: A Two-Stage Heterogeneous Ensemble with Deliberative Complexity Gating for Political Evasion Detection",
-   "url": "https://arxiv.org/abs/2603.12453",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2603.12453v3 Announce Type: replace Abstract: This paper describes our system for SemEval-2026 Task 6, which classifies clarity of responses in political interviews into three categories: Clear Reply, Ambivalent, and Clear Non-Reply. We propose a heterogeneous dual large language model (LLM) ensemble via…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "be459caa26828ea0",
-   "title": "Constraint Adherence in Multi-Turn LLM Ideation",
-   "url": "https://arxiv.org/abs/2604.28031",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2604.28031v4 Announce Type: replace Abstract: When researchers refine ideas with large language models over several turns, do the models preserve the original brief's constraints? We introduce DriftBench, a benchmark for constraint adherence in multi-turn LLM-assisted scientific ideation. It pairs 38 research…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "cea7bf011b45ef30",
-   "title": "SENTINEL: Weakness-Targeted Task Evolution for Training Multi-Turn Tool-Using LLM Agents",
-   "url": "https://arxiv.org/abs/2606.12908",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2606.12908v2 Announce Type: replace Abstract: Language model agents are increasingly effective at solving realistic tasks through multi-turn tool use, but training reliable tool-using agents remains challenging. While reinforcement learning provides an on-policy paradigm for improving agents from their own…",
-   "matched": [
-    "llm",
-    "tool use"
-   ]
-  },
-  {
-   "uid": "e6a9b20456825c2b",
-   "title": "Transplanting, inverting, and preventing a misalignment persona: LoRA versus full fine-tuning in Qwen2.5-32B",
-   "url": "https://arxiv.org/abs/2607.04510",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2607.04510v3 Announce Type: replace Abstract: We show that emergent misalignment (EM), broad misbehaviour from narrow harmful fine-tuning, is mediated in open-weights Qwen2.5-32B by a latent persona direction that is causal. Recruitment of the direction is method-conditional, and in the tested Qwen2.5 settings…",
-   "matched": [
-    "fine-tuning",
-    "lora"
-   ]
-  },
-  {
-   "uid": "c2473c0b79c9517f",
-   "title": "VisualPatchWorld: Code LLMs as Hypothesis Generators for Executable World Models",
-   "url": "https://arxiv.org/abs/2607.25236",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2607.25236v2 Announce Type: replace Abstract: World models predict how an environment evolves under action so agents can plan. Neural latent models learn this from pixels, leaving dynamics implicit, whereas simulators expose laws written by hand. Prompting a code LLM for a single executable program and repairing…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "c36c1c137dab39ce",
-   "title": "CSPO: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in LLM Reasoning",
-   "url": "https://arxiv.org/abs/2608.01014",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2608.01014v3 Announce Type: replace Abstract: Preference optimization improves mathematical reasoning in large language models (LLMs), yet building reliable preference pairs typically requires costly external supervision. We investigate whether preference supervision can instead be derived from a model's…",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-12-05T15:51:24.938974+00:00"
+ "last_run": "2026-12-05T23:24:15.485764+00:00"
 }
