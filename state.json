@@ -1,5 +1,16 @@
 {
  "seen": [
+  "83b7197f831a5973",
+  "210d0267d9f063a0",
+  "14b6b651a8aee20b",
+  "b260dd01d03adeec",
+  "4cb063e101c8eb80",
+  "df2f478875ebd3c7",
+  "6c9896654741463d",
+  "1ce4b922b6b3be54",
+  "80289722e01c9792",
+  "e29d9166a894647e",
+  "c9c1b7049d76d983",
   "e0dc96aef83bd74b",
   "497686570748f9a2",
   "5f0e8543b2fe829a",
@@ -47,10 +58,12 @@
   "bf2932b4eaae25b5",
   "f4fec7dea5d48f27",
   "57bc49f9e01d1c10",
+  "aa2a8a1a6fccba59",
   "40c8d9ae6ca91004",
   "266e86f2ec873329",
   "266d8b4e6bbfb7e4",
   "886cc5cb3c3c41de",
+  "94c714a0d61b94f0",
   "d839556f4c352c4a",
   "742d52d9ed2931f7",
   "69e35f509c08dc15",
@@ -106,22 +119,144 @@
   "cea7bf011b45ef30",
   "e6a9b20456825c2b",
   "c2473c0b79c9517f",
-  "c36c1c137dab39ce",
-  "74238ce0ddb28bf6",
-  "f55d3575a605c05b",
-  "6083b2119e34d674",
-  "a894c0b6e590ea8f",
-  "0ebfa1d9bfc6de7a",
-  "77153670b74ea5a4",
-  "436605abaf48e8ed",
-  "8bc20c70f9d0e15d",
-  "d1e6be1e584ff7dc",
-  "35472a18b338ef2a",
-  "c73845f84d4f6f43",
-  "3a97fe1accc49c18",
-  "e572c4911936e52e"
+  "c36c1c137dab39ce"
  ],
  "items": [
+  {
+   "uid": "83b7197f831a5973",
+   "title": "NYLLON-SOFTWARE/SignuDoc",
+   "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-05T15:51:10.386126+00:00",
+   "summary": "Open-source document signature platform. Not affiliated with DocuSign. An e-signature app for your own organization, on your own Vercel account. Upload a PDF, place fields, send signing links, and keep the sealed, signed copy with its audit certificate. or copy this to your LLM Features · SignuDoc vs DocuSign · What…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "210d0267d9f063a0",
+   "title": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-05T15:51:09.935235+00:00",
+   "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 https://zhouxiaoka.github.io/autoclip_intro/ AutoClip Turn any video, link, or live stream into ready-to-post…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "14b6b651a8aee20b",
+   "title": "⭐ 46 · svetlovtech/capsa (Go)",
+   "url": "https://github.com/svetlovtech/capsa",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-05T15:48:37+00:00",
+   "summary": "Memory and knowledge base for AI agents: OKF markdown bundles on one HelixDB server, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. Self-hosted: one binary, one server, plaintext, Apache-2.0.",
+   "matched": [
+    "llm",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "b260dd01d03adeec",
+   "title": "⭐ 5614 · nexu-io/opengame (TypeScript)",
+   "url": "https://github.com/nexu-io/opengame",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-05T15:45:35+00:00",
+   "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "matched": [
+    "claude",
+    "deepseek",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "4cb063e101c8eb80",
+   "title": "ggml-org/llama.cpp b13007 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T12:37:16+00:00",
+   "summary": "CUDA: few-row MMQ for F8_E4M3 weights (#33584) * CUDA: few-row MMQ for F8_E4M3 * CUDA: few-row MMQ for F8_E4M3 on Ada and Ampere * CUDA: few-row gate checks dim-0 strides and F8 src1 precision **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13007/llama-b13007-bin-macos-arm64.tar.gz) - macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "df2f478875ebd3c7",
+   "title": "ggml-org/llama.cpp b13006 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13006",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T11:59:00+00:00",
+   "summary": "vulkan: clamp rms_norm_mul_rope read to avoid OOB (#33705) * vulkan: clamp rms_norm_mul_rope read to avoid OOB * add comments to mark as workaround **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13006/llama-b13006-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6c9896654741463d",
+   "title": "ggml-org/llama.cpp b13005 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T10:54:55+00:00",
+   "summary": "qwen4exp : normalize the MTP hidden input over the full hc*n_embd width (#33778) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hc*n_embd residual and only split it into streams afterwards. The GGUF already stores the weight as [hc*n_embd], so no re-conversion is needed.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1ce4b922b6b3be54",
+   "title": "⭐ 5978 · alesha-pro/llm.asm (Assembly)",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-05T06:29:04+00:00",
+   "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "80289722e01c9792",
+   "title": "Quoting Lawrence Lessig",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-05T06:14:18+00:00",
+   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "e29d9166a894647e",
+   "title": "ggml-org/llama.cpp b13004 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T04:58:20+00:00",
+   "summary": "qwen4exp : MTP eh_proj as one matmul over all streams and tokens (#33702) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13004/llama-b13004-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c9c1b7049d76d983",
+   "title": "NREL/OpenOA v3.3",
+   "url": "https://github.com/NatLabRockies/OpenOA/releases/tag/v3.3",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-05T00:14:12+00:00",
+   "summary": "## What's Changed * Upgrade workflow versions by @RHammond2 in https://github.com/NatLabRockies/OpenOA/pull/323 * Adopt Ruff in Place of flake8 and black For Modern Linting Stack by @RHammond2 in https://github.com/NatLabRockies/OpenOA/pull/324 * Convert Coverage Tracking To Coveralls by @RHammond2 in https://github.com/NatLabRockies/OpenOA/pull/328 * Maint/dependency pinning by @RHammond2 in…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "e0dc96aef83bd74b",
    "title": "⭐ 355 · matheusmongarde/zapflow (JavaScript)",
@@ -708,6 +843,19 @@
    ]
   },
   {
+   "uid": "aa2a8a1a6fccba59",
+   "title": "⭐ 165 · duzhenxun/pop-agent (TypeScript)",
+   "url": "https://github.com/duzhenxun/pop-agent",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T09:39:26+00:00",
+   "summary": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
    "uid": "40c8d9ae6ca91004",
    "title": "daijro/camoufox v159.0-beta.44 (pre)",
    "url": "https://github.com/daijro/camoufox/releases/tag/v159.0-beta.44",
@@ -754,6 +902,19 @@
    "summary": "## Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in `llama-server` together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "94c714a0d61b94f0",
+   "title": "⭐ 266 · andrewngcanton-gif/MCP-SuperAssistant-G (TypeScript)",
+   "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-04T08:00:22+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "matched": [
+    "gemini",
+    "mcp"
    ]
   },
   {
@@ -1436,164 +1597,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "74238ce0ddb28bf6",
-   "title": "LLM assisted writing deserves empirical evaluation",
-   "url": "https://arxiv.org/abs/2608.22124",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2608.22124v2 Announce Type: replace Abstract: LLM-assisted writing is often treated as a detection problem, as it raises questions about clarity, integrity, equity, and evaluation. An analysis of 69,209 Health Informatics papers links it to more focused presentation, broader citation practices, and more globally…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f55d3575a605c05b",
-   "title": "Explainable Suicide Risk Assessment on Social Media with Multi-Task QLoRA",
-   "url": "https://arxiv.org/abs/2610.00610",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2610.00610v3 Announce Type: replace Abstract: Explainable suicide-risk assessment requires models not only to estimate risk severity, but also to identify supporting language and the risk and protective factors expressed in a post. We present our system for the IEEE BigData 2026 Cup on Explainable Suicide Risk…",
-   "matched": [
-    "qlora"
-   ]
-  },
-  {
-   "uid": "6083b2119e34d674",
-   "title": "Reinforcement Learning Restores Reasoning after Corrupted SFT",
-   "url": "https://arxiv.org/abs/2611.26756",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2611.26756v3 Announce Type: replace Abstract: We show that reinforcement learning (RL) in reasoning tasks can succeed even when the supervised fine-tuning (SFT) data is severely corrupted. In a mathematical reasoning dataset (GSM8K), we systematically corrupt training trajectories across 361 configurations by…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "a894c0b6e590ea8f",
-   "title": "Analyzing Large Language Models on Japanese Focus Particle Inference",
-   "url": "https://arxiv.org/abs/2611.36939",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2611.36939v2 Announce Type: replace Abstract: Japanese focus particles, such as mo (\"also\") and shika (\"only\"), place semantic focus on a particular constituent against a set of alternatives, conveying meanings such as restriction, emphasis, or inclusion. Consequently, sentences that are otherwise identical in…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "0ebfa1d9bfc6de7a",
-   "title": "DLA: Decomposed Latent Attention for Looped Language Models",
-   "url": "https://arxiv.org/abs/2612.02990",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.02990v2 Announce Type: replace Abstract: Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention (DLA), which…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "77153670b74ea5a4",
-   "title": "Cross-modal RAG: Sub-dimensional Text-to-Image Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2505.21956",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2505.21956v5 Announce Type: replace-cross Abstract: Text-to-image generation increasingly demands access to domain-specific, fine-grained, and rapidly evolving knowledge that pretrained models cannot fully capture, necessitating the integration of retrieval methods. Existing Retrieval-Augmented Generation (RAG)…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "436605abaf48e8ed",
-   "title": "Next-Generation LLM for UAV: From Natural Language to Autonomous Flight",
-   "url": "https://arxiv.org/abs/2510.21739",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2510.21739v2 Announce Type: replace-cross Abstract: Large Language Models (LLMs) are increasingly applied to Unmanned Aerial Vehicle (UAV) operations, though mostly to isolated components of small platforms, such as path planning for toy drones, leaving medium- and long-range UAV systems in real-world…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "8bc20c70f9d0e15d",
-   "title": "Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective",
-   "url": "https://arxiv.org/abs/2602.08009",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2602.08009v3 Announce Type: replace-cross Abstract: Multi-agent architectures built on large language models (LLMs) have demonstrated the potential to realize swarm intelligence through well-crafted collaboration. However, the substantial burden of manual orchestration inherently raises an imperative to automate…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "d1e6be1e584ff7dc",
-   "title": "Attention Calibration for Position-Fair Dense Retrieval",
-   "url": "https://arxiv.org/abs/2606.02737",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2606.02737v4 Announce Type: replace-cross Abstract: Dense retrieval compresses a passage into a single vector, but this compression is positionally skewed: early content dominates the embedding, and retrieval degrades when the relevant span appears later. A prior inference-time method counteracts this skew by…",
-   "matched": [
-    "inference",
-    "embedding"
-   ]
-  },
-  {
-   "uid": "35472a18b338ef2a",
-   "title": "Innocuous-Seeming Data, Latent Ideology: Ideological Generalisation in Finetuned LLMs",
-   "url": "https://arxiv.org/abs/2607.14888",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2607.14888v2 Announce Type: replace-cross Abstract: Finetuning language models on small, curated datasets is standard practice for adapting them to specific policies or domains. We show that finetuning on narrow, factually-defensible, moderation-passing data can cause broad ideological shifts across unrelated…",
-   "matched": [
-    "finetuning"
-   ]
-  },
-  {
-   "uid": "c73845f84d4f6f43",
-   "title": "LLMs as Oracles: How Users Turn To LLMs for Subjective Personal Questions",
-   "url": "https://arxiv.org/abs/2609.14849",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2609.14849v2 Announce Type: replace-cross Abstract: We characterize how people are turning to LLMs as oracles: all-knowing authorities on subjective personal questions. Motivated by risks to autonomy and well-being, we develop a typology and LLM-based methods for large-scale measurement of how people seek…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "3a97fe1accc49c18",
-   "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
-   "url": "https://arxiv.org/abs/2611.41578",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2611.41578v3 Announce Type: replace-cross Abstract: Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e572c4911936e52e",
-   "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-   "url": "https://arxiv.org/abs/2612.02437",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.02437v2 Announce Type: replace-cross Abstract: We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex…",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-12-05T00:00:59.886730+00:00"
+ "last_run": "2026-12-05T15:51:24.938974+00:00"
 }
