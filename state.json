@@ -1,5 +1,11 @@
 {
  "seen": [
+  "a75cf020e9899149",
+  "c70052abbf7b6df2",
+  "68cfc69e3468358d",
+  "054ccb3058d6c4e0",
+  "3ab41b75592ca9ea",
+  "58ae3e3d731a1005",
   "ce1e130314ca731b",
   "beba65b7c08d0311",
   "3fc2f292db2d3e26",
@@ -10,6 +16,7 @@
   "5f1af9f4b9cdedce",
   "9d5b01e7fd5e6684",
   "8d40c54712273e9b",
+  "ae3042a99898d4a0",
   "fefa1c758a8bfda7",
   "9ba0f46421fb3ee3",
   "8e90fcd1482e221e",
@@ -19,10 +26,12 @@
   "926e8f83d7ef1cc5",
   "6237932080d17388",
   "5d2a4555eba07edd",
+  "28ee26304c63f58c",
   "99553678b431dd00",
   "a6bddfa0de85c021",
   "f81be56028fe30f2",
   "137f96d4eb537894",
+  "2c7efa04b8eef0fa",
   "3f71fcf4242a52fa",
   "5e0f8d4b637be4f6",
   "89764e75b1f70d51",
@@ -110,18 +119,81 @@
   "ee2c11e8155c4d9d",
   "0bf6ad381cc51fe6",
   "6587797a9f2231db",
-  "8f21334672c68ec1",
-  "cdbab5cc430ae70a",
-  "b4ac2c86cfb3d8bc",
-  "09ac3bffdaea8153",
-  "03e73d36a7d9cb99",
-  "cdb6928096c4172c",
-  "ba8160cef647f62c",
-  "19690b1264de30a5",
-  "db3a0a5cb82f63ae",
-  "79d08a22273a8339"
+  "8f21334672c68ec1"
  ],
  "items": [
+  {
+   "uid": "a75cf020e9899149",
+   "title": "ggml-org/llama.cpp b13037 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T22:48:30+00:00",
+   "summary": "CUDA: speed up im2col when IC*KH*KW is small (#33791) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13037/llama-b13037-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c70052abbf7b6df2",
+   "title": "ggml-org/llama.cpp b13036 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T22:33:37+00:00",
+   "summary": "cuda : fuse 3-op SIGMOID -> SCALE -> DSV4_HC_POST for qwen4exp (#33707) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13036/llama-b13036-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "68cfc69e3468358d",
+   "title": "ggml-org/llama.cpp b13035 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T22:16:10+00:00",
+   "summary": "HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867) * ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp * ggml-cuda: hip: fix DPP identity permutation encoding * Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos * Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos * Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos * ggml-cuda: assert warp prefix sum…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "054ccb3058d6c4e0",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-06T21:40:29+00:00",
+   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "3ab41b75592ca9ea",
+   "title": "ggml-org/llama.cpp b13034 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T19:13:04+00:00",
+   "summary": "test-mtmd-model: Fix MSVC build (#33811) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13034/llama-b13034-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "58ae3e3d731a1005",
+   "title": "ggml-org/llama.cpp b13033 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T18:53:07+00:00",
+   "summary": "CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID (#33618) * CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot (#26631): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops excluded these cases for it. All paths do it now and the exclusion is removed. * CUDA: cap the MUL_MAT_ID zeroing blocks,…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "ce1e130314ca731b",
    "title": "cheaper-inference/OmniRoute",
@@ -248,6 +320,18 @@
    ]
   },
   {
+   "uid": "ae3042a99898d4a0",
+   "title": "⭐ 806 · Belluxx/sharp-search (Python)",
+   "url": "https://github.com/Belluxx/sharp-search",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-06T15:36:57+00:00",
+   "summary": "Search MCP that passes bot checks. No browser, no API keys.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
    "uid": "fefa1c758a8bfda7",
    "title": "ggml-org/llama.cpp b13032 (pre)",
    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
@@ -356,6 +440,18 @@
    ]
   },
   {
+   "uid": "28ee26304c63f58c",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-05T23:57:34+00:00",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
    "uid": "99553678b431dd00",
    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -401,6 +497,18 @@
    "summary": "hexagon: optimized Gated Delta Net and improved fusion (#33831) * hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base staging. Assisted-by: Gemini * hexagon: cleanup gated-delta kparams and solver * hexagon: fix missed ssm_conv fusion…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "2c7efa04b8eef0fa",
+   "title": "⭐ 191 · EL4CTEO/rust-blender-mcp (Rust)",
+   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-05T22:45:04+00:00",
+   "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+   "matched": [
+    "mcp"
    ]
   },
   {
@@ -1488,118 +1596,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "cdbab5cc430ae70a",
-   "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
-   "url": "https://arxiv.org/abs/2612.04885",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04885v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations and distort them in ways…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b4ac2c86cfb3d8bc",
-   "title": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
-   "url": "https://arxiv.org/abs/2612.04920",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04920v1 Announce Type: new Abstract: On-policy self-distillation (OPSD) has recently emerged as a popular post-training method for large language models (LLMs). However, when applied directly to thinking models with long chain-of-thought reasoning, it exhibits several critical issues, particularly…",
-   "matched": [
-    "distillation",
-    "inference"
-   ]
-  },
-  {
-   "uid": "09ac3bffdaea8153",
-   "title": "Exploiting Symmetry in Low-Rank Decomposition for LoRA Fusion",
-   "url": "https://arxiv.org/abs/2612.05001",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05001v1 Announce Type: new Abstract: Low-Rank Adaptation (LoRA) is widely used to fine-tune Large Language Models across diverse downstream tasks, motivating model fusion as a way to integrate multiple task-specific LoRA adapters into a single model without access to the original training data. Existing…",
-   "matched": [
-    "fine-tune",
-    "lora"
-   ]
-  },
-  {
-   "uid": "03e73d36a7d9cb99",
-   "title": "Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi",
-   "url": "https://arxiv.org/abs/2612.05012",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05012v1 Announce Type: new Abstract: Safety fine-tuning teaches language models to refuse harmful requests, but a model that refuses may still be internally willing to comply. Studies look for this hidden willingness by training simple classifiers (probes) on a model's internal states, but rarely check…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "cdb6928096c4172c",
-   "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
-   "url": "https://arxiv.org/abs/2612.05041",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05041v1 Announce Type: new Abstract: Not every context-dependent request requires an LLM agent to ask for clarification, and not every clear request gives the agent enough information to act. This distinction reveals two properties of user requests---surface ambiguity and information completeness---that…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "ba8160cef647f62c",
-   "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-   "url": "https://arxiv.org/abs/2612.05100",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05100v1 Announce Type: new Abstract: Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "19690b1264de30a5",
-   "title": "Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation",
-   "url": "https://arxiv.org/abs/2612.05132",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05132v1 Announce Type: new Abstract: Off-the-shelf multilingual text-embedding models often underperform on Indonesian relative to high-resource languages such as English, and the usual remedy, fine-tuning, is costly and must be repeated whenever the base model changes. We study whether embedding quality on…",
-   "matched": [
-    "fine-tuning",
-    "embedding"
-   ]
-  },
-  {
-   "uid": "db3a0a5cb82f63ae",
-   "title": "Placement Matters: Retention-Aware Frequency-Support Windows for Fourier-Domain Parameter-Efficient Fine-Tuning",
-   "url": "https://arxiv.org/abs/2612.05180",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05180v1 Announce Type: new Abstract: Parameter-efficient fine-tuning adapts a pretrained model to a new task while keeping its weights frozen, but the adapted model can still lose behavior it had on its pretraining distribution. Fourier-domain adapters such as FourierFT learn a small set of discrete Fourier…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "79d08a22273a8339",
-   "title": "Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness",
-   "url": "https://arxiv.org/abs/2612.05236",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05236v1 Announce Type: new Abstract: Agents based on large language models (LLMs) that utilize tools must make a critical decision before taking any action: whether to act immediately, verify information first, seek clarification from the user, or abstain. This decision becomes more complex when previously…",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-12-06T15:53:00.675346+00:00"
+ "last_run": "2026-12-06T23:31:36.589843+00:00"
 }
