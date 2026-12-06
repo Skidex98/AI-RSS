@@ -1,5 +1,27 @@
 {
  "seen": [
+  "ce1e130314ca731b",
+  "beba65b7c08d0311",
+  "3fc2f292db2d3e26",
+  "8edca5dff4026d9d",
+  "19977127d6c36e48",
+  "6450ce2b2e286244",
+  "5f034aa12938b49b",
+  "5f1af9f4b9cdedce",
+  "9d5b01e7fd5e6684",
+  "8d40c54712273e9b",
+  "fefa1c758a8bfda7",
+  "9ba0f46421fb3ee3",
+  "8e90fcd1482e221e",
+  "8b61e99a817c04c0",
+  "f85f6a74b3988524",
+  "d585650d2344ba27",
+  "926e8f83d7ef1cc5",
+  "6237932080d17388",
+  "5d2a4555eba07edd",
+  "99553678b431dd00",
+  "a6bddfa0de85c021",
+  "f81be56028fe30f2",
   "137f96d4eb537894",
   "3f71fcf4242a52fa",
   "5e0f8d4b637be4f6",
@@ -14,6 +36,7 @@
   "14b6b651a8aee20b",
   "b260dd01d03adeec",
   "f7da608846243004",
+  "6d1c3ca80ea72141",
   "4cb063e101c8eb80",
   "df2f478875ebd3c7",
   "6c9896654741463d",
@@ -96,32 +119,278 @@
   "ba8160cef647f62c",
   "19690b1264de30a5",
   "db3a0a5cb82f63ae",
-  "79d08a22273a8339",
-  "1c4e325fc064a233",
-  "fceacf3fa07ad0e6",
-  "de67cb95f6c975d6",
-  "81bcbc949205b72d",
-  "74fd403bed8e8b05",
-  "0b2e38e4410eea12",
-  "91749e7f7ace0ddb",
-  "d7b6f126a96a1e79",
-  "5baa49994a22649b",
-  "d229032ed90e596e",
-  "f9d2fb3ce1175017",
-  "31c608c41a79c0f9",
-  "455cc898dddaaacb",
-  "391e4809ebd5b016",
-  "cf898f342abe3055",
-  "f99bac28a36b1f31",
-  "a5bf279535f12dce",
-  "aeb08314a656200d",
-  "aaf8bad5b5948dac",
-  "e6f498021cef579c",
-  "2a2e5e7c74e4b459",
-  "a213b038f339c0a7",
-  "e2c8328ed29f3f8c"
+  "79d08a22273a8339"
  ],
  "items": [
+  {
+   "uid": "ce1e130314ca731b",
+   "title": "cheaper-inference/OmniRoute",
+   "url": "https://github.com/cheaper-inference/OmniRoute",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.986901+00:00",
+   "summary": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza. https://omniroute.online OmniRoute — The Free…",
+   "matched": [
+    "claude",
+    "inference",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "beba65b7c08d0311",
+   "title": "TauricResearch/TradingAgents",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.985097+00:00",
+   "summary": "TradingAgents: Towards Agentic Finance Research https://tauric.ai English | Deutsch | Español | français | 日本語 | 한국어 | Português | Русский | 中文 TradingAgents: Towards Agentic Finance Research Quick start 1. Get an API key Sign up at Tauric Research . Create your Tauric API key . 2. Install curl -fsSL…",
+   "matched": [
+    "agentic"
+   ]
+  },
+  {
+   "uid": "3fc2f292db2d3e26",
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.982226+00:00",
+   "summary": "Chrome DevTools for coding agents https://developer.chrome.com/docs/devtools/agents Chrome DevTools for agents Chrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a…",
+   "matched": [
+    "claude",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "8edca5dff4026d9d",
+   "title": "ml-explore/mlx-lm",
+   "url": "https://github.com/ml-explore/mlx-lm",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.290922+00:00",
+   "summary": "Run LLMs with MLX MLX LM MLX LM is a Python package for generating text and fine-tuning large language models on Apple silicon with MLX. Some key features include: Integration with the Hugging Face Hub to easily use thousands of LLMs with a single command. Support for quantizing and uploading models to the Hugging…",
+   "matched": [
+    "fine-tuning"
+   ]
+  },
+  {
+   "uid": "19977127d6c36e48",
+   "title": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.288890+00:00",
+   "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. https://sellbird.ai The open-source outreach platform that lives inside your agent, on your Claude…",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "6450ce2b2e286244",
+   "title": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.283914+00:00",
+   "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Quick Start · Providers ·…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "5f034aa12938b49b",
+   "title": "figma/mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.281011+00:00",
+   "summary": "A guide on how to use the Figma MCP server https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "5f1af9f4b9cdedce",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.279630+00:00",
+   "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for…",
+   "matched": [
+    "deepseek"
+   ]
+  },
+  {
+   "uid": "9d5b01e7fd5e6684",
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.275834+00:00",
+   "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar https://omlx.ai oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart ·…",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "8d40c54712273e9b",
+   "title": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-06T15:52:47.274657+00:00",
+   "summary": "http://openworker.com OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web…",
+   "matched": [
+    "agentic"
+   ]
+  },
+  {
+   "uid": "fefa1c758a8bfda7",
+   "title": "ggml-org/llama.cpp b13032 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T15:24:54+00:00",
+   "summary": "hexagon: support for mixed quant types in fused MUL_MAT_NX (#33861) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13032/llama-b13032-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9ba0f46421fb3ee3",
+   "title": "ggml-org/llama.cpp b13030 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T13:51:59+00:00",
+   "summary": "metal : add native F8_E4M3 support (#33533) * metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA head-size list for 32-aligned K/V. This makes the Qwen3.8-27B-NVFP4 model run fully on Metal: graph splits drop from 290…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8e90fcd1482e221e",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-06T13:36:11+00:00",
+   "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 164 # Comments: 82",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "8b61e99a817c04c0",
+   "title": "ggml-org/llama.cpp b13029 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T13:34:21+00:00",
+   "summary": "vulkan: Disable BDA for MoltenVK (#33865) * vulkan: Disable BDA for MoltenVK * Update ggml/src/ggml-vulkan/ggml-vulkan.cpp Co-authored-by: Ruben Ortlam --------- Co-authored-by: Ruben Ortlam **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13029/llama-b13029-bin-macos-arm64.tar.gz) - macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f85f6a74b3988524",
+   "title": "ggml-org/llama.cpp b13028 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T13:12:38+00:00",
+   "summary": "metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13028/llama-b13028-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d585650d2344ba27",
+   "title": "ggml-org/llama.cpp b13026 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T11:15:35+00:00",
+   "summary": "vulkan : support strided F32 inputs for OUT_PROD (#33538) * vulkan : support strided F32 inputs for OUT_PROD * vulkan : simplify OUT_PROD support check * sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "926e8f83d7ef1cc5",
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-06T02:30:00+00:00",
+   "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 97 # Comments: 33",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "6237932080d17388",
+   "title": "ultralytics/ultralytics v8.4.228 — v8.4.228 - `ultralytics 8.4.228` Predict up to 1,000 detections per image and return original-size masks by default (#27217)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.228",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-06T01:16:14+00:00",
+   "summary": "## 🌟 Summary YOLO 8.4.228 raises the default detection limit for prediction and export, and returns full-size segmentation masks by default. It also brings inference speedups, clearer setup errors, and new aerial-traffic datasets. ## 📊 Key Changes - **More detections by default:** Prediction, tracking, Solutions, auto-annotation, and most exports now allow up to **1,000 detections per image**, up…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "5d2a4555eba07edd",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-06T00:06:27+00:00",
+   "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 111 # Comments: 73",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "99553678b431dd00",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-05T23:57:34+00:00",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "a6bddfa0de85c021",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-05T23:13:03+00:00",
+   "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 279 # Comments: 107",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "f81be56028fe30f2",
+   "title": "datasette-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-05T23:12:52+00:00",
+   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "137f96d4eb537894",
    "title": "ggml-org/llama.cpp b13023 (pre)",
@@ -291,6 +560,18 @@
    "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 152 # Comments: 78",
    "matched": [
     "claude"
+   ]
+  },
+  {
+   "uid": "6d1c3ca80ea72141",
+   "title": "⭐ 311 · meka-im/google-trends-for-agent (TypeScript)",
+   "url": "https://github.com/meka-im/google-trends-for-agent",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-05T12:59:55+00:00",
+   "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+   "matched": [
+    "mcp"
    ]
   },
   {
@@ -1318,285 +1599,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "1c4e325fc064a233",
-   "title": "CurveK: Throughput-Curve Estimation for Batched Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.05252",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05252v1 Announce Type: new Abstract: Speculative decoding accelerates large language model inference by drafting multiple tokens and verifying them simultaneously, but its efficiency critically depends on selecting an appropriate draft length $k$. This choice is particularly challenging in batched serving…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "fceacf3fa07ad0e6",
-   "title": "SparseCheck: Sublinear Verification and Targeted Repair for Long Language-Model Reasoning Traces",
-   "url": "https://arxiv.org/abs/2612.05417",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05417v1 Announce Type: new Abstract: Long reasoning traces are expensive to verify step by step, yet a failed solution often contains only a few faulty transitions. We introduce SparseCheck, an inference-time algorithm for this sparse-error regime. It queries a black-box interval verifier, splits only…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "de67cb95f6c975d6",
-   "title": "Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks",
-   "url": "https://arxiv.org/abs/2612.05418",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05418v1 Announce Type: new Abstract: LLM-driven evolutionary search has achieved substantial progress on open-ended tasks with computable objectives. For non-verifiable open-ended tasks, however, solution quality cannot be measured directly, motivating the use of natural-language rubrics for evaluation.…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "81bcbc949205b72d",
-   "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
-   "url": "https://arxiv.org/abs/2612.05507",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05507v1 Announce Type: new Abstract: Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "74fd403bed8e8b05",
-   "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
-   "url": "https://arxiv.org/abs/2612.05509",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05509v1 Announce Type: new Abstract: Large language models (LLMs) show promise for biomedical discovery but can generate plausible yet factually incorrect outputs, limiting their use in evidence-intensive biomedical research. Here, we develop PharmkGPT, a knowledge graph (KG)-enhanced retrieval-augmented…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "0b2e38e4410eea12",
-   "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
-   "url": "https://arxiv.org/abs/2612.05645",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05645v1 Announce Type: new Abstract: Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined…",
-   "matched": [
-    "llm",
-    "agentic"
-   ]
-  },
-  {
-   "uid": "91749e7f7ace0ddb",
-   "title": "ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice",
-   "url": "https://arxiv.org/abs/2612.05720",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05720v1 Announce Type: new Abstract: Online reinforcement learning (RL) can improve the diverse manipulation capabilities of pretrained vision-language-action (VLA) models, especially in millimeter-level precision alignment, but directly fine-tuning the full model online is expensive and can erode…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "d7b6f126a96a1e79",
-   "title": "Enhanced Two-Phase Membership Inference Attacks on Large Language Models",
-   "url": "https://arxiv.org/abs/2612.05728",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05728v1 Announce Type: new Abstract: Membership inference attacks (MIAs) on large language models (LLMs) compromise privacy by identifying whether a specific data sample was included in the model's training dataset, exploiting the empirical observation that LLMs remember the data they were trained on. The…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "5baa49994a22649b",
-   "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
-   "url": "https://arxiv.org/abs/2612.05742",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05742v1 Announce Type: new Abstract: Peer review committees rely on independent reviewers to catch different weaknesses and correct one another. We test whether this holds for panels of up to eight LLM reviewers from different model families. Across 1,404 submissions to six machine learning conferences…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "d229032ed90e596e",
-   "title": "VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction",
-   "url": "https://arxiv.org/abs/2612.05780",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05780v1 Announce Type: new Abstract: Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models. LLM-based Active Learning (AL) offers a promising approach to this problem by reducing the need for human annotation. However, noisy labels generated by LLMs often limit…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f9d2fb3ce1175017",
-   "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
-   "url": "https://arxiv.org/abs/2612.05890",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05890v1 Announce Type: new Abstract: MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing 131,072 weights of the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mode. The authors attribute the gain to repairing…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "31c608c41a79c0f9",
-   "title": "Towards Training Your Language Flow Model from Scratch",
-   "url": "https://arxiv.org/abs/2612.06003",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.06003v1 Announce Type: new Abstract: We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "455cc898dddaaacb",
-   "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-   "url": "https://arxiv.org/abs/2612.06243",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.06243v1 Announce Type: new Abstract: Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "391e4809ebd5b016",
-   "title": "Equilibrium or Retrieval? Do LLM Agents Derive or Recall Game-Theoretic Equilibria, and What That Means for Mechanism Design",
-   "url": "https://arxiv.org/abs/2612.04366",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04366v1 Announce Type: cross Abstract: Large language models (LLMs) play textbook games well, but a model can reach the textbook answer in two ways: by deriving it from the rules, or by recognising a famous game and recalling its answer. We separate the two with isomorphic twins. Each question is asked in…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "cf898f342abe3055",
-   "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
-   "url": "https://arxiv.org/abs/2612.04379",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04379v1 Announce Type: cross Abstract: Sparse dictionary learning has shown advantages over SVD-based compression by providing a more flexible weight representation, yet loss-aware formulations have remained largely confined to low-rank methods. We introduce $\\mathbf{MORS}$, a loss-aware sparse dictionary…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f99bac28a36b1f31",
-   "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
-   "url": "https://arxiv.org/abs/2612.04824",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04824v1 Announce Type: cross Abstract: Long-running LLM agent systems reuse the same specialized subagents again and again, so a supervisor's trust in each of them is state that carries forward. Yet when a recommendation is rejected, the supervisor usually learns only that the agent was wrong. The same…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "a5bf279535f12dce",
-   "title": "Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics",
-   "url": "https://arxiv.org/abs/2612.04853",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04853v1 Announce Type: cross Abstract: Large language models (LLMs) can reproduce digital-forensic artifacts while generating conclusions that exceed their evidentiary support. We characterize such changes in evidentiary status as \\emph{epistemic drift}, including turning a planned action into a completed…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "aeb08314a656200d",
-   "title": "Does Inference-Time Reasoning Really Improve Video Understanding?",
-   "url": "https://arxiv.org/abs/2612.04859",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04859v1 Announce Type: cross Abstract: Video understanding models achieve impressive accuracy on recent benchmarks, but do these benchmarks truly measure genuine grounded understanding? We systematically investigate this question by controlling frame sampling density across VideoMME, Video-MMMU, and…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "aaf8bad5b5948dac",
-   "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
-   "url": "https://arxiv.org/abs/2612.04951",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.04951v1 Announce Type: cross Abstract: LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the compute budget. Earlier works mostly vary one input at a time and use…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e6f498021cef579c",
-   "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
-   "url": "https://arxiv.org/abs/2612.05129",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05129v1 Announce Type: cross Abstract: Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We explore a scalable, end-to-end alternative with…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "2a2e5e7c74e4b459",
-   "title": "Counterexample-Aware Influence Routing for Budgeted LLM Reasoning",
-   "url": "https://arxiv.org/abs/2612.05356",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05356v1 Announce Type: cross Abstract: Test-time reasoning methods usually spend additional computation by sampling more complete solutions or repeatedly rewriting an entire chain of thought. This allocation is wasteful when a small number of intermediate claims dominate the final answer. We introduce CAIR,…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "a213b038f339c0a7",
-   "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
-   "url": "https://arxiv.org/abs/2612.05414",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05414v1 Announce Type: cross Abstract: Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard…",
-   "matched": [
-    "llm",
-    "rag"
-   ]
-  },
-  {
-   "uid": "e2c8328ed29f3f8c",
-   "title": "Language Model Circuits Use Fewer Neurons at Higher Learning Rates",
-   "url": "https://arxiv.org/abs/2612.05505",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.05505v1 Announce Type: cross Abstract: Circuit sizes are often compared across models of different scales and families. These models also differ in how they were trained, and it is not known how much the training recipe alone changes a circuit's measured size. We train 35 Llama-style models at three sizes,…",
-   "matched": [
-    "llama"
-   ]
   }
  ],
- "last_run": "2026-12-05T23:24:15.485764+00:00"
+ "last_run": "2026-12-06T15:53:00.675346+00:00"
 }
