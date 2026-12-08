@@ -1,5 +1,14 @@
 {
  "seen": [
+  "fe7a8208f6c56def",
+  "d5f170b9bf2fe77c",
+  "266e86f2ec873329",
+  "167af3b709aed319",
+  "bcf3c3b3e70412ab",
+  "5fe776cf60375694",
+  "76cc43d7935b5afc",
+  "656a78f476897323",
+  "1d0ac4c29969fbf2",
   "979175618a129f29",
   "759e9e172213fa9c",
   "4c306fcfc4ae1d50",
@@ -12,11 +21,14 @@
   "c6b9a6e4e90e65bf",
   "a7aedd649a5ca312",
   "9441eb15e3bf396d",
+  "27a4cbf8fc18f8a3",
   "4748de11d0d909d6",
   "0e3f492b30f0dc4c",
+  "94c714a0d61b94f0",
   "074a15d48685264a",
   "31e866ee9f5bd902",
   "e993aaa2e17b7b55",
+  "f06d1aefa0d88295",
   "3a3e2313c8c4f225",
   "a75cf020e9899149",
   "c70052abbf7b6df2",
@@ -107,21 +119,117 @@
   "e2ee50da1d71c079",
   "b6ac129658829f16",
   "d6b84a0a2c91bdc0",
-  "97c86daeec5ab2f7",
-  "9351b4e37fa92d78",
-  "aecc175df896f4c6",
-  "d0cf668b38790fd8",
-  "68d5488208f5a37b",
-  "deb5cfbc6c94edc4",
-  "013d91aa0c19339e",
-  "1b892e6881210702",
-  "80aa925b0d1ab9e5",
-  "fd79ed280b6ec397",
-  "5e893ba7652107bb",
-  "b64181cac33eee0e",
-  "ffdf4a1232d4396f"
+  "97c86daeec5ab2f7"
  ],
  "items": [
+  {
+   "uid": "fe7a8208f6c56def",
+   "title": "ggml-org/llama.cpp b13065 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13065",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-08T05:40:16+00:00",
+   "summary": "model, convert : support untied lm_head for command-r and cohere2 (#33896) Co-authored-by: Parrotools **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13065/llama-b13065-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d5f170b9bf2fe77c",
+   "title": "ggml-org/llama.cpp b13059 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13059",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-08T04:58:41+00:00",
+   "summary": "vocab: fix the int32 overflow of the detokenized length (#33802) * vocab: fix the int32 overflow of the detokenized length detokenize summed the required length of every piece into an int32_t. A vocab with oversized token pieces makes the sum wrap to a small positive value, which passes the text_len_max check, and clean_spaces then rewinds the text pointer before the buffer and reads and writes…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "266e86f2ec873329",
+   "title": "⭐ 163 · Niruthiya04/echomind-voice-assistant (HTML)",
+   "url": "https://github.com/Niruthiya04/echomind-voice-assistant",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-08T03:53:34+00:00",
+   "summary": "EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "167af3b709aed319",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-07T23:57:32+00:00",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year,…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "bcf3c3b3e70412ab",
+   "title": "ggml-org/llama.cpp b13056 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13056",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-07T21:54:10+00:00",
+   "summary": "CUDA: use row strides in the CUB cumsum path, reject non-contiguous rows (#33576) The per-row cub::DeviceScan loop in cumsum_cuda advanced src/dst by i * ne00, so a row-strided view (e.g. ggml_view_2d with nb1 > ne0) read the stride gap and wrote outside the view. Compute the row offset from nb01..nb03 / nb1..nb3 instead. The fallback kernel ignores the inner strides s00/s0, so a transposed input…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "5fe776cf60375694",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-07T21:46:56+00:00",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "76cc43d7935b5afc",
+   "title": "anthropics/claude-code v2.1.339",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-07T21:23:46+00:00",
+   "summary": "## What's changed - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry - Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy - Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "656a78f476897323",
+   "title": "ggml-org/llama.cpp b13054 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13054",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-07T21:15:55+00:00",
+   "summary": "vulkan: add IQ4_NL scalar MMQ (integer dot) matmul (#31764) * vulkan: add IQ4_NL scalar MMQ (integer dot) matmul Assisted-by: Claude Opus 5.5 * vulkan: handle MMQ_SUDOT in IQ4_NL MMQ Assisted-by: Claude Opus 5.5 * vulkan: count IQ4_NL kvalues in MMQ shmem check Assisted-by: Claude Opus 5.5 * vulkan: count IQ4_XS, MXFP4 and NVFP4 LUTs in MMQ shmem check These types also copy lookup tables into…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1d0ac4c29969fbf2",
+   "title": "ggml-org/llama.cpp b13053 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13053",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-07T20:52:38+00:00",
+   "summary": "vulkan: flash attention split_k and MLA optimizations (#33267) * vulkan: optimize FA split_k reduce shader Each workgroup row sums part of the splits with an online max/sum, then the parts are combined after one barrier. Decode FA (4 kv heads x 8 q heads, D 128), 4096 KV: 8.48 -> 6.67 us. tg64 at depth 4096 on RTX 5090: Qwen3-30B-A3B +3.3%, Llama-3-8B +1.3%, gpt-oss-20b +1.2%. RTX 4070: within…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "979175618a129f29",
    "title": "ggml-org/llama.cpp b13050 (pre)",
@@ -267,6 +375,18 @@
    ]
   },
   {
+   "uid": "27a4cbf8fc18f8a3",
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-07T07:03:41+00:00",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
    "uid": "4748de11d0d909d6",
    "title": "LLM UI Smells & How to Avoid Them",
    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
@@ -288,6 +408,19 @@
    "summary": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
    "matched": [
     "deepseek"
+   ]
+  },
+  {
+   "uid": "94c714a0d61b94f0",
+   "title": "⭐ 622 · andrewngcanton-gif/MCP-SuperAssistant-G (TypeScript)",
+   "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-07T03:53:46+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "matched": [
+    "gemini",
+    "mcp"
    ]
   },
   {
@@ -324,6 +457,18 @@
    "summary": "",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "f06d1aefa0d88295",
+   "title": "⭐ 218 · zellige-ai/basinkv (Python)",
+   "url": "https://github.com/zellige-ai/basinkv",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-06T23:24:34+00:00",
+   "summary": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+   "matched": [
+    "llama"
    ]
   },
   {
@@ -1440,159 +1585,7 @@
     "mcp",
     "model context protocol"
    ]
-  },
-  {
-   "uid": "9351b4e37fa92d78",
-   "title": "awslabs/cli-agent-orchestrator",
-   "url": "https://github.com/awslabs/cli-agent-orchestrator",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.067252+00:00",
-   "summary": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions https://awslabs.github.io/cli-agent-orchestrator/ CLI Agent Orchestrator (CAO) English | 简体中文 CLI Agent Orchestrator (CAO) coordinates multiple AI coding CLIs so a supervisor can delegate work to…",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "aecc175df896f4c6",
-   "title": "SWE-agent/mini-swe-agent",
-   "url": "https://github.com/SWE-agent/mini-swe-agent",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.065245+00:00",
-   "summary": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified! https://mini-swe-agent.com The minimal AI software engineering agent 📣 mini-swe-agent now powers Ramp SWE-Bench 📣 mini-swe-agent beats Claude…",
-   "matched": [
-    "claude"
-   ]
-  },
-  {
-   "uid": "d0cf668b38790fd8",
-   "title": "wshobson/agents",
-   "url": "https://github.com/wshobson/agents",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.061137+00:00",
-   "summary": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. https://sethhobson.com Plugins, agents, and skills for AI coding tools New: A deterministic judge…",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "68d5488208f5a37b",
-   "title": "Imbad0202/academic-research-skills",
-   "url": "https://github.com/Imbad0202/academic-research-skills",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.058280+00:00",
-   "summary": "Academic Research Skills for Claude Code: research → write → review → revise → finalize https://buymeacoffee.com/crucify020v Academic Research Skills for Claude Code 简体中文版 | 繁體中文版 | 日本語版 | 한국어 | Español | Português A comprehensive suite of Claude Code skills for academic research, covering the full pipeline from…",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "deb5cfbc6c94edc4",
-   "title": "mvanhorn/last30days-skill",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.052807+00:00",
-   "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. /last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська The #1 agentic social search…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "013d91aa0c19339e",
-   "title": "jingyaogong/minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.049170+00:00",
-   "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. https://jingyaogong.github.io/minimind \"大道至简\" 中文 | English 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。 MiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。 项目同时开源了大模型的极简结构与完整训练链路，覆盖…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "1b892e6881210702",
-   "title": "elementalsouls/Claude-BugHunter",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-04T15:13:06.043834+00:00",
-   "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. https://elementalsouls.github.io/Claude-BugHunter/ claude-bughunter A…",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "80aa925b0d1ab9e5",
-   "title": "⭐ 237 · enwove/flyx (C++)",
-   "url": "https://github.com/enwove/flyx",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-04T15:08:41+00:00",
-   "summary": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-   "matched": [
-    "llm",
-    "inference",
-    "long context"
-   ]
-  },
-  {
-   "uid": "fd79ed280b6ec397",
-   "title": "⭐ 2692 · qianyiai/KuroCat (Rust)",
-   "url": "https://github.com/qianyiai/KuroCat",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-04T14:44:00+00:00",
-   "summary": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "5e893ba7652107bb",
-   "title": "ggml-org/llama.cpp b12986 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12986",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-04T14:14:45+00:00",
-   "summary": "opencl : fix build (#33691) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b12986/llama-b12986-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "b64181cac33eee0e",
-   "title": "⭐ 232 · xintu1314/screenbench (HTML)",
-   "url": "https://github.com/xintu1314/screenbench",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-04T13:27:28+00:00",
-   "summary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-   "matched": [
-    "claude",
-    "mcp",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "ffdf4a1232d4396f",
-   "title": "⭐ 162 · Ndarrr07/pro-llm-api-hub (HTML)",
-   "url": "https://github.com/Ndarrr07/pro-llm-api-hub",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-04T12:44:47+00:00",
-   "summary": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-12-07T20:03:09.395327+00:00"
+ "last_run": "2026-12-08T05:45:26.658165+00:00"
 }
