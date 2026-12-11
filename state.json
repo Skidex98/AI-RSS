@@ -1,5 +1,17 @@
 {
  "seen": [
+  "f566bf16b9f81a71",
+  "00537e1c76c4b3c1",
+  "68d5488208f5a37b",
+  "20351e073115ffe6",
+  "398edb2bc2967925",
+  "1d0f9baa6804a08b",
+  "c2265d9c2a5634f8",
+  "ac289ae7a83d368a",
+  "8af6d875ed7a325d",
+  "03c3531652d1b163",
+  "165116ab11687a14",
+  "27b0974f2b95fd1c",
   "e2c6e677f58b29ef",
   "c9fd137613014063",
   "f538265cce89e59f",
@@ -11,13 +23,18 @@
   "a14a87cd942686d1",
   "f473fed80fb0e7da",
   "1898e072fe51107a",
+  "d8c334c32bd20f43",
+  "8ceed2a339aad486",
   "52bf262626f5d583",
   "bc348eb6197610ad",
+  "150df9bd4f8b4666",
+  "10fb4959ad6213e7",
   "4dd349752eef423d",
   "d82c85e907a221be",
   "06c3d14f11c161fd",
   "0a5206b69297d93f",
   "18913d9468608b50",
+  "d828800ae0389651",
   "a09050d64faf66a7",
   "3fe4b4857d76e171",
   "2c7efa04b8eef0fa",
@@ -25,6 +42,7 @@
   "703e129485001612",
   "a847915b274a198b",
   "46c735489b78e766",
+  "2dc11b6da3d3c953",
   "2c2198104b9a8209",
   "25265bc9cfc8b3d3",
   "7786d2bdaf90f5ec",
@@ -36,6 +54,7 @@
   "6fa491a0429c0eaf",
   "f1cfcc83c828ce40",
   "848d39f4b1b64dd2",
+  "e1fb8060afe659ef",
   "1d16278083503b67",
   "b2a553ab8db04868",
   "344a0d0941a7244e",
@@ -100,28 +119,157 @@
   "458e676e53c77300",
   "68c249cae6383d72",
   "ec3e325c3a0283aa",
-  "ffc8862e9203873a",
-  "cefa04fdef8c8718",
-  "a439bd7bdb92df38",
-  "8fc720cee7711aa3",
-  "2882119eaa341897",
-  "fd0a8474a1170ff2",
-  "a09ebbdb1a4ff97b",
-  "26b7118c39322720",
-  "a0eded1f53ff351c",
-  "bc03c1232b0ab2ee",
-  "9489c89e8931a545",
-  "2c74bda53cbbd4dc",
-  "11f3e9cbb6c61d80",
-  "492be2c96f353f9d",
-  "83ba7bd7a848ce47",
-  "089f30e94ade757a",
-  "a95bc9534bd6592a",
-  "e0c1a8ae969612e7",
-  "0752728e2574665b",
-  "2165b443d45051cd"
+  "ffc8862e9203873a"
  ],
  "items": [
+  {
+   "uid": "f566bf16b9f81a71",
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-11T08:37:22.896570+00:00",
+   "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. https://orca.dev Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside your agent IDE. Open source. Bring your own everything:…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "00537e1c76c4b3c1",
+   "title": "genspark-ai/genoffice",
+   "url": "https://github.com/genspark-ai/genoffice",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-11T08:37:22.888290+00:00",
+   "summary": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. https://genoffice.ai/ GenOffice…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "68d5488208f5a37b",
+   "title": "Imbad0202/academic-research-skills",
+   "url": "https://github.com/Imbad0202/academic-research-skills",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-11T08:37:22.517061+00:00",
+   "summary": "Academic Research Skills for Claude Code: research → write → review → revise → finalize https://buymeacoffee.com/crucify020v Academic Research Skills for Claude Code 简体中文版 | 繁體中文版 | 日本語版 | 한국어 | Español | Português A comprehensive suite of Claude Code skills for academic research, covering the full pipeline from…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "20351e073115ffe6",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-11T08:30:19+00:00",
+   "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "398edb2bc2967925",
+   "title": "ggml-org/llama.cpp b13171 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-11T06:49:18+00:00",
+   "summary": "vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937) * vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 * vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 * vulkan : use FLOAT16 and FLOAT_TYPEV4 in the lightning indexer shader Assisted-by: Claude Opus 5.5 * vulkan : use a 1D k_tile in the lightning…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1d0f9baa6804a08b",
+   "title": "ggml-org/llama.cpp b13170 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-11T05:58:04+00:00",
+   "summary": "rpc : do not run custom ops on the server (#34302) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server crashed in test-llama-archs --rpc. The server now reports custom ops as…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c2265d9c2a5634f8",
+   "title": "⭐ 332 · ethanplusai/designtaste (JavaScript)",
+   "url": "https://github.com/ethanplusai/designtaste",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-11T05:39:36+00:00",
+   "summary": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "ac289ae7a83d368a",
+   "title": "ggml-org/llama.cpp b13159 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-11T05:25:54+00:00",
+   "summary": "ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13159/llama-b13159-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8af6d875ed7a325d",
+   "title": "⭐ 42 · otnc/discord-mcp-cli (TypeScript)",
+   "url": "https://github.com/otnc/discord-mcp-cli",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-11T02:31:15+00:00",
+   "summary": "Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "03c3531652d1b163",
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-11T01:58:35+00:00",
+   "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 152 # Comments: 93",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "165116ab11687a14",
+   "title": "langchain-ai/langgraph cli==0.5.1 — langgraph-cli==0.5.1",
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-11T00:26:40+00:00",
+   "summary": "Changes since cli==0.5.0 * release(cli): 0.5.1 (#10114) * fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) * fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes (#9944) * chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates (#10055) * chore(deps): bump the minor-and-patch group in /libs/cli/js-examples…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "27b0974f2b95fd1c",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-10T23:29:13+00:00",
+   "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "e2c6e677f58b29ef",
    "title": "apify/apify-mcp-server",
@@ -268,6 +416,30 @@
    ]
   },
   {
+   "uid": "d8c334c32bd20f43",
+   "title": "sqlite-utils 4.3",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-10T23:17:18+00:00",
+   "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8ceed2a339aad486",
+   "title": "⭐ 1929 · QwinkleTee/fastsh (Rust)",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-10T22:21:22+00:00",
+   "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
    "uid": "52bf262626f5d583",
    "title": "anthropics/claude-code v2.1.345",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
@@ -289,6 +461,30 @@
    "summary": "",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "150df9bd4f8b4666",
+   "title": "⭐ 17815 · wrong-nebula/sculta (Rust)",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-10T19:12:43+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "10fb4959ad6213e7",
+   "title": "Claude likes to silently change your contracts",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-10T18:55:46+00:00",
+   "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165 Comments URL: https://news.ycombinator.com/item?id=50842439 Points: 91 # Comments: 20",
+   "matched": [
+    "claude"
    ]
   },
   {
@@ -349,6 +545,18 @@
    "summary": "",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "d828800ae0389651",
+   "title": "What 490k people told Anthropic they want from AI",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-10T17:04:23+00:00",
+   "summary": "Article URL: https://institute.anthropic.com/your-thoughts-on-ai/ Comments URL: https://news.ycombinator.com/item?id=50840859 Points: 91 # Comments: 139",
+   "matched": [
+    "anthropic"
    ]
   },
   {
@@ -436,6 +644,18 @@
    "summary": "## What's Changed ### Features * feat(billing): tell users redeemed credits are not shown in billing settings by @jannikmaierhoefer in https://github.com/langfuse/langfuse/pull/21817 * feat(worker): raise topics max input chars to 800k and track context-window overflows by @LysanderKie in https://github.com/langfuse/langfuse/pull/21848 * feat(mcp-bench): MCP benchmark run with Harbor by…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "2dc11b6da3d3c953",
+   "title": "⭐ 69 · withabdul/eling (Rust)",
+   "url": "https://github.com/withabdul/eling",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-10T15:01:56+00:00",
+   "summary": "Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary.",
+   "matched": [
+    "mcp"
    ]
   },
   {
@@ -568,6 +788,18 @@
    "summary": "",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "e1fb8060afe659ef",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-10T08:34:00+00:00",
+   "summary": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/ Comments URL: https://news.ycombinator.com/item?id=50835309 Points: 199 # Comments: 89",
+   "matched": [
+    "claude"
    ]
   },
   {
@@ -1372,240 +1604,7 @@
    "matched": [
     "inference"
    ]
-  },
-  {
-   "uid": "cefa04fdef8c8718",
-   "title": "Understanding and Mitigating Hallucination Escape in Tool-Using LLM Agents",
-   "url": "https://arxiv.org/abs/2610.04409",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2610.04409v3 Announce Type: replace Abstract: Large language models (LLMs) act as tool-invoking agents, which introduces tool hallucination: selecting incorrect tools or generating invalid calls. We show that existing mitigation methods exhibit Hallucination Escape, a failure mode hidden by single-configuration…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "a439bd7bdb92df38",
-   "title": "Scaling Agentic Data for Long-Horizon Terminal Intelligence",
-   "url": "https://arxiv.org/abs/2610.13166",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2610.13166v3 Announce Type: replace Abstract: Terminal agents are moving beyond local operations toward completing real-world professional tasks. Short trajectories can demonstrate commands and tool calls, but they do not fully show how agents accumulate evidence through exploration, use it to inform judgments,…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "8fc720cee7711aa3",
-   "title": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
-   "url": "https://arxiv.org/abs/2611.23386",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2611.23386v3 Announce Type: replace Abstract: Language models can gain capacity at little computational cost from n-gram embedding tables: large tables of learned vectors for short sequences of consecutive tokens, which are looked up and added to the model's input or to its intermediate layers. Recent designs…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "2882119eaa341897",
-   "title": "Two Pitfalls of Block-Replacement Search for LLM Compression: An Unreliable Objective and an Exploitable Pairwise Surrogate",
-   "url": "https://arxiv.org/abs/2611.35558",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2611.35558v3 Announce Type: replace Abstract: Block-replacement compression of large language models distils cheaper replacements for every layer, searches for the combination that minimises a distillation objective measured before recovery, and recovers the chosen model by fine-tuning. We study how this search…",
-   "matched": [
-    "llm",
-    "fine-tuning",
-    "distillation"
-   ]
-  },
-  {
-   "uid": "fd0a8474a1170ff2",
-   "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
-   "url": "https://arxiv.org/abs/2611.40377",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2611.40377v3 Announce Type: replace Abstract: A central divide separates explicit chain-of-thought (CoT) reasoning, which verbalizes one surface token at a time, from representation-space world models, which aim to predict and plan over abstract states. We introduce StepJEPA, a novel framework that establishes…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "a09ebbdb1a4ff97b",
-   "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
-   "url": "https://arxiv.org/abs/2612.03541",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.03541v3 Announce Type: replace Abstract: Long-term conversational agents require memory systems that continuously acquire and maintain user-specific knowledge from unstructured dialogue histories. Existing LLM memory solutions often rely on flat text storage or coarse summaries, which suffer from redundancy…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "26b7118c39322720",
-   "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers",
-   "url": "https://arxiv.org/abs/2612.10488",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.10488v2 Announce Type: replace Abstract: Domain-specific distillation often regenerates a teacher's answers with a stronger model, reporting the resulting score gains as capability gains. We show that this interpretation can be misleading. Using a full-data 2x2x2 provenance ablation (SFT background x…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "a0eded1f53ff351c",
-   "title": "OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech",
-   "url": "https://arxiv.org/abs/2612.11176",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.11176v2 Announce Type: replace Abstract: Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "bc03c1232b0ab2ee",
-   "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding",
-   "url": "https://arxiv.org/abs/2612.11687",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.11687v2 Announce Type: replace Abstract: Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "9489c89e8931a545",
-   "title": "AFSPP: Agent Framework for Shaping Preference and Personality with Large Language Models",
-   "url": "https://arxiv.org/abs/2401.02870",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2401.02870v2 Announce Type: replace-cross Abstract: The evolution of Large Language Models (LLMs) introduced a new paradigm for investigating human behavior emulation. Recent research employs LLM Agents in sociological environments, where they exhibit behavior based on unfiltered LLM characteristics. However,…",
-   "matched": [
-    "llm",
-    "agent framework"
-   ]
-  },
-  {
-   "uid": "2c74bda53cbbd4dc",
-   "title": "Seeing the Facts Is Not Enough: Repairing Upstream Faults in Staged LLM Agent Pipelines",
-   "url": "https://arxiv.org/abs/2609.32802",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2609.32802v2 Announce Type: replace-cross Abstract: Multi-agent LLM systems defend against upstream errors by letting later agents see more: the full message history, a shared message pool, an inspector agent. We plant a false step, an instruction to double the result, in the first message of a four-agent…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "11f3e9cbb6c61d80",
-   "title": "One Teacher, Many Views: Reducing Reference Sensitivity in On-Policy Self-Distillation",
-   "url": "https://arxiv.org/abs/2610.30880",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2610.30880v2 Announce Type: replace-cross Abstract: On-policy self-distillation (OPSD) improves reasoning by training a model on its own trajectories with dense token-level supervision from a privileged copy conditioned on a reference solution. Existing methods typically use a single teacher distribution…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "492be2c96f353f9d",
-   "title": "Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity",
-   "url": "https://arxiv.org/abs/2611.38421",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2611.38421v2 Announce Type: replace-cross Abstract: When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction methods are usually judged by whether relevant information survives or by benchmark performance. We instead ask about task continuity: whether…",
-   "matched": [
-    "llm",
-    "context window"
-   ]
-  },
-  {
-   "uid": "83ba7bd7a848ce47",
-   "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
-   "url": "https://arxiv.org/abs/2612.07555",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.07555v2 Announce Type: replace-cross Abstract: People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret.…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "089f30e94ade757a",
-   "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
-   "url": "https://arxiv.org/abs/2612.07676",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.07676v2 Announce Type: replace-cross Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "a95bc9534bd6592a",
-   "title": "Cross-model Refusal Transfer to Unaligned LLMs",
-   "url": "https://arxiv.org/abs/2612.11053",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-10T05:00:00+00:00",
-   "summary": "arXiv:2612.11053v2 Announce Type: replace-cross Abstract: Safety alignment in large language models normally requires post-training repeated from scratch for every new model family. We introduce Cross-model Refusal Transfer (CRT), a gradient-free method that transfers refusal behavior from an aligned donor LLM into an…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e0c1a8ae969612e7",
-   "title": "⭐ 196 · kuraneko1/gemini-desktop-commander-mcp (Python)",
-   "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-10T04:12:34+00:00",
-   "summary": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
-   "matched": [
-    "gemini",
-    "mcp"
-   ]
-  },
-  {
-   "uid": "0752728e2574665b",
-   "title": "PSF Fundraiser campaign for 2026",
-   "url": "https://simonwillison.net/2026/Dec/10/donate/",
-   "source": "Simon Willison",
-   "category": "news",
-   "published": "2026-12-10T01:39:20+00:00",
-   "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "2165b443d45051cd",
-   "title": "langchain-ai/langgraph 1.3.1 — langgraph==1.3.1",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-10T01:28:12+00:00",
-   "summary": "Changes since 1.3.0 * release(langgraph): 1.3.1 (#10096) * perf(langgraph): avoid copying already-stamped message writes (#10080) * perf(langgraph): maintain message ID index across supersteps (#10071) * test(langgraph): pin message id behavior on langchain-core 1.9 (#10084)",
-   "matched": [
-    "*"
-   ]
   }
  ],
- "last_run": "2026-12-10T23:18:46.071616+00:00"
+ "last_run": "2026-12-11T08:37:38.199366+00:00"
 }
