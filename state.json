@@ -1,6 +1,17 @@
 {
  "seen": [
+  "77d9b06e287ea754",
+  "cb0199879ab35516",
+  "4b66e01d5845b450",
+  "592fadac464fc8be",
+  "099c95918632b208",
+  "f473fed80fb0e7da",
+  "64640a0f24739de2",
+  "b58fa23d153b01f2",
+  "7a141e5269f4d956",
+  "f0970a68c1092903",
   "b64181cac33eee0e",
+  "8a1bc28b39517df4",
   "041a00ca59d664fb",
   "c099c72d913e0c43",
   "4b54bece14e6e865",
@@ -108,20 +119,140 @@
   "5829f16ea578d5f4",
   "6fe8540dd25e8c82",
   "b885bee9a59eb056",
-  "aa88e486da9234ce",
-  "a2fe4dddeb6f7fb5",
-  "7cf2156602b02924",
-  "a09ebbdb1a4ff97b",
-  "4cde62854b4b6033",
-  "0d4ec8fa385b56cc",
-  "39b8f6710411ba33",
-  "58ac8557727aa8b4",
-  "134f620e848e253f",
-  "d1e0b202868a8d96",
-  "29c6073c1b4ef42e",
-  "cc430071b63b9428"
+  "aa88e486da9234ce"
  ],
  "items": [
+  {
+   "uid": "77d9b06e287ea754",
+   "title": "simonlin1212/Vibe-Research",
+   "url": "https://github.com/simonlin1212/Vibe-Research",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-13T22:03:39.693763+00:00",
+   "summary": "Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A research workbench for China A-shares, US and HK stocks. https://viberesearch.wiki 简体中文 | English Vibe Research A 股、美股、港股的投研工作台 自选与持仓 · 每日复盘 · 产业资讯 · 产业研究 · 个股深挖 · 回测 · 研报库 · 168 个数据端点 官方网站 · 界面预览…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "cb0199879ab35516",
+   "title": "tashfeenahmed/freellmapi",
+   "url": "https://github.com/tashfeenahmed/freellmapi",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-13T22:03:39.690908+00:00",
+   "summary": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only. https://freellmapi.co FreeLLMAPI 10.1 billion tokens per month. 87 free LLM…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "4b66e01d5845b450",
+   "title": "KnockOutEZ/wigolo",
+   "url": "https://github.com/KnockOutEZ/wigolo",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-13T22:03:39.689111+00:00",
+   "summary": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta. https://wigolo.app Local-first web intelligence for AI agents — no keys, no cloud, no metered bill. works with Claude Code · Cursor · Codex · Gemini CLI · OpenCode · VS Code ·…",
+   "matched": [
+    "claude",
+    "gemini",
+    "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "592fadac464fc8be",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-13T22:03:39.681174+00:00",
+   "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. https://hyperframes.studio The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart · Showcase ·…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "099c95918632b208",
+   "title": "VectifyAI/PageIndex",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-13T22:03:39.001040+00:00",
+   "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG https://pageindex.ai PageIndex: Vectorless, Reasoning-based RAG Reasoning-based RAG ◦ No Vector DB, No Chunking ◦ Context-Aware Retrieval ◦ Reads Like a Human 🌐 Website • ☁️ Cloud • 📖 Docs • 📝 Blog • ✉️ Contact Updates [Dec '26] Page Split API splits a…",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "f473fed80fb0e7da",
+   "title": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-13T22:03:38.993974+00:00",
+   "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. https://www.theunwindai.com Awesome LLM Apps 100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0. Clone it, ship it, sell it - 100% free and open-source Works with Claude, Gemini, GPT, DeepSeek, Llama, Qwen…",
+   "matched": [
+    "claude",
+    "gemini",
+    "llama",
+    "qwen",
+    "deepseek",
+    "llm",
+    "rag"
+   ]
+  },
+  {
+   "uid": "64640a0f24739de2",
+   "title": "daijro/camoufox v159.0-beta.47",
+   "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.47",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-13T17:50:57+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoucat/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoucat/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoucat/pull/988 * Ship…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "b58fa23d153b01f2",
+   "title": "⭐ 44 · Zonghang-FU/Meeting-Me (Swift)",
+   "url": "https://github.com/Zonghang-FU/Meeting-Me",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-13T16:45:07+00:00",
+   "summary": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription, local Micro-RAG & live web-search Q&A.",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "7a141e5269f4d956",
+   "title": "daijro/camoufox v159.0-beta.46",
+   "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.46",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-13T09:15:26+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoufox/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoufox/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoufox/pull/988 * Ship…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f0970a68c1092903",
+   "title": "⭐ 291 · synvia-corp/Open-Higgsfield (JavaScript)",
+   "url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-13T08:53:47+00:00",
+   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "matched": [
+    "mcp"
+   ]
+  },
   {
    "uid": "b64181cac33eee0e",
    "title": "⭐ 362 · xintu1314/screenbench (HTML)",
@@ -134,6 +265,18 @@
     "claude",
     "mcp",
     "claude code"
+   ]
+  },
+  {
+   "uid": "8a1bc28b39517df4",
+   "title": "daijro/camoufox v159.0-beta.45 (pre)",
+   "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.45",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-13T02:39:49+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoufox/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoufox/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoufox/pull/988 * Ship…",
+   "matched": [
+    "*"
    ]
   },
   {
@@ -1474,140 +1617,7 @@
     "llm",
     "agentic"
    ]
-  },
-  {
-   "uid": "a2fe4dddeb6f7fb5",
-   "title": "Learning to Translate from Soft to Hard LLM Prompts",
-   "url": "https://arxiv.org/abs/2605.27642",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2605.27642v3 Announce Type: replace Abstract: Soft prompting, also known as continuous prompting, is a parameter-efficient method for tuning LLMs to specific tasks. Like other machine learning techniques, its parameters encode some hidden procedure: is it possible to train a model to decode this procedure---to…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "7cf2156602b02924",
-   "title": "Constitutional Midtraining: Content Presence Drives Alignment Gains",
-   "url": "https://arxiv.org/abs/2607.26654",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2607.26654v4 Announce Type: replace Abstract: Post-training alignment is often shallow, eroding under fine-tuning. It remains untested as to whether constitutional midtraining interventions can produce durable alignment when cleanly isolated from post-training. We build a 394M-token constitutional corpus from…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "a09ebbdb1a4ff97b",
-   "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
-   "url": "https://arxiv.org/abs/2612.03541",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.03541v4 Announce Type: replace Abstract: Long-term conversational agents require memory systems that continuously acquire and maintain user-specific knowledge from unstructured dialogue histories. Existing LLM memory solutions often rely on flat text storage or coarse summaries, which suffer from redundancy…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "4cde62854b4b6033",
-   "title": "Spilled Energy in Large Language Models",
-   "url": "https://arxiv.org/abs/2602.18671",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2602.18671v5 Announce Type: replace-cross Abstract: We reinterpret the final Large Language Model (LLM) softmax classifier as an Energy-Based Model (EBM), decomposing the sequence-to-sequence probability chain into multiple interacting EBMs at inference. This principled approach allows us to track ``energy…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "0d4ec8fa385b56cc",
-   "title": "How Auditory Knowledge in LLM Backbones Shapes Audio Language Models: A Holistic Evaluation",
-   "url": "https://arxiv.org/abs/2603.19195",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2603.19195v2 Announce Type: replace-cross Abstract: Large language models (LLMs) have been widely used as knowledge backbones of Large Audio Language Models (LALMs), yet how much auditory knowledge they encode through text-only pretraining and how this affects downstream performance remains unclear. We present a…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "39b8f6710411ba33",
-   "title": "Cluster, Route, Escalate: Latency-Aware LLM Routing and Cascading on Self-Hosted Hardware",
-   "url": "https://arxiv.org/abs/2606.27457",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2606.27457v3 Announce Type: replace-cross Abstract: Operators who serve open-weight language models on their own hardware can deploy models of several sizes and route each query to the cheapest model likely to answer it correctly. On premises, the cost of a model is the compute time it takes on that hardware…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "58ac8557727aa8b4",
-   "title": "Geometric and algebraic inference in humans and neural networks",
-   "url": "https://arxiv.org/abs/2611.00387",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2611.00387v2 Announce Type: replace-cross Abstract: Humans possess a remarkable ability to draw inferences from limited data. While some inferences are made intuitively from past experience, others require online reasoning based on novel information given in context. Here, we formalize these strategies, which we…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "134f620e848e253f",
-   "title": "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
-   "url": "https://arxiv.org/abs/2612.00074",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.00074v3 Announce Type: replace-cross Abstract: Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflows, organizations…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "d1e0b202868a8d96",
-   "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
-   "url": "https://arxiv.org/abs/2612.04027",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.04027v3 Announce Type: replace-cross Abstract: Audio models are increasingly asked for decisions rather than text: which emotion a speaker conveys, whether a voice is a deepfake, how natural a synthetic voice sounds. System One models such as Qwen-Audio-Jev answer such questions in one forward pass with…",
-   "matched": [
-    "qwen"
-   ]
-  },
-  {
-   "uid": "29c6073c1b4ef42e",
-   "title": "SPINventory: A Dataset for Subpart Instance Segmentation",
-   "url": "https://arxiv.org/abs/2612.15866",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15866v1 Announce Type: new Abstract: Subpart instance segmentation entails recognizing and segmenting every instance belonging to predefined subpart categories within an object. We introduce SPINventory, the first dataset with exhaustive subpart instance segmentation annotations for natural images. It…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "cc430071b63b9428",
-   "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
-   "url": "https://arxiv.org/abs/2612.16083",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16083v1 Announce Type: new Abstract: Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are omitted, actions are left incomplete, and characters drift from their…",
-   "matched": [
-    "agentic"
-   ]
   }
  ],
- "last_run": "2026-12-13T06:59:49.753244+00:00"
+ "last_run": "2026-12-13T22:03:52.563223+00:00"
 }
