@@ -1,5 +1,9 @@
 {
  "seen": [
+  "b64181cac33eee0e",
+  "041a00ca59d664fb",
+  "c099c72d913e0c43",
+  "4b54bece14e6e865",
   "9485b62666ff5ab1",
   "a43167588d067422",
   "6c63e172f8a56a51",
@@ -8,7 +12,10 @@
   "7263b2ad8f52fe81",
   "f9a1c71e5a2babc0",
   "7cf0d3c8f101471b",
+  "66571a3d408fc9ca",
+  "08b0e6a8add4f40d",
   "96ee79e4a3bc5d57",
+  "d6ee395e2710af01",
   "b4d30412232e0a9f",
   "27b8ca04975dc33e",
   "344a0d0941a7244e",
@@ -38,10 +45,12 @@
   "ccc8d06baf226375",
   "3e3455416591fcb1",
   "ecfe17fd4be41113",
+  "10a694f1ba3247d0",
   "f0f3e1f972006649",
   "ccb6bfc5aae4a40a",
   "5eb5111c02eed7cd",
   "afca25f9f615ba11",
+  "2d88475540a6a1d0",
   "054d7b1d039fa7df",
   "08a65255f886e17a",
   "352a8cff27f6a4a6",
@@ -110,18 +119,59 @@
   "134f620e848e253f",
   "d1e0b202868a8d96",
   "29c6073c1b4ef42e",
-  "cc430071b63b9428",
-  "d5bc59289ffd54d5",
-  "8be8ab6eba323795",
-  "2252dac2f67d0793",
-  "5c72c9cec08bb558",
-  "4444449a3a40d922",
-  "b04ede0db68fbb25",
-  "597b986c29cc86fd",
-  "3dc08a06bb4f0f5b",
-  "5aba785e316b89fc"
+  "cc430071b63b9428"
  ],
  "items": [
+  {
+   "uid": "b64181cac33eee0e",
+   "title": "⭐ 362 · xintu1314/screenbench (HTML)",
+   "url": "https://github.com/xintu1314/screenbench",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-13T06:40:52+00:00",
+   "summary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+   "matched": [
+    "claude",
+    "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "041a00ca59d664fb",
+   "title": "daijro/camoufox v159.0-beta.45 (pre)",
+   "url": "https://github.com/daijro/camoufox/releases/tag/v159.0-beta.45",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-13T02:39:49+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoufox/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoufox/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoufox/pull/988 * Ship…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c099c72d913e0c43",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4b54bece14e6e865",
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-12T23:35:39+00:00",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "9485b62666ff5ab1",
    "title": "BytePioneer-AI/codex-host",
@@ -226,6 +276,30 @@
    ]
   },
   {
+   "uid": "66571a3d408fc9ca",
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "url": "https://claude.com/pricing",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-12T21:12:15+00:00",
+   "summary": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 60 # Comments: 63",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "08b0e6a8add4f40d",
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-12T18:43:23+00:00",
+   "summary": "Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 66 # Comments: 50",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
    "uid": "96ee79e4a3bc5d57",
    "title": "⭐ 403 · hejingzhouai/geminidock (Python)",
    "url": "https://github.com/hejingzhouai/geminidock",
@@ -237,6 +311,19 @@
     "claude",
     "gemini",
     "mcp",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "d6ee395e2710af01",
+   "title": "⭐ 40 · nanafy/memhole (TypeScript)",
+   "url": "https://github.com/nanafy/memhole",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-12T13:21:32+00:00",
+   "summary": "Your agent knows everything you ever did with it. With receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key.",
+   "matched": [
+    "claude",
     "claude code"
    ]
   },
@@ -608,6 +695,18 @@
    ]
   },
   {
+   "uid": "10a694f1ba3247d0",
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "url": "https://news.ycombinator.com/item?id=50859956",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-11T22:04:24+00:00",
+   "summary": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe even local tool that product managers,…",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
    "uid": "f0f3e1f972006649",
    "title": "langfuse/langfuse v4.98.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.98.0",
@@ -654,6 +753,19 @@
    "summary": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
    "matched": [
     "llm"
+   ]
+  },
+  {
+   "uid": "2d88475540a6a1d0",
+   "title": "⭐ 231 · 51bodila/jailbreak-ai (Python)",
+   "url": "https://github.com/51bodila/jailbreak-ai",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-11T20:03:46+00:00",
+   "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+   "matched": [
+    "claude",
+    "gemini"
    ]
   },
   {
@@ -1495,119 +1607,7 @@
    "matched": [
     "agentic"
    ]
-  },
-  {
-   "uid": "d5bc59289ffd54d5",
-   "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
-   "url": "https://arxiv.org/abs/2612.16118",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16118v1 Announce Type: new Abstract: Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but…",
-   "matched": [
-    "remote sensing"
-   ]
-  },
-  {
-   "uid": "8be8ab6eba323795",
-   "title": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
-   "url": "https://arxiv.org/abs/2612.16148",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16148v1 Announce Type: new Abstract: Multimodal large language models exhibit powerful open-ended reasoning for images and short videos. Yet for video segmentation and understanding, existing approaches mostly depend on instant observations or implicit temporal propagation within the backbone, failing to…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "2252dac2f67d0793",
-   "title": "LTD3: Long-Tailed Dataset Distillation with Diverse Experts",
-   "url": "https://arxiv.org/abs/2612.16219",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16219v1 Announce Type: new Abstract: The task of dataset distillation (DD) compresses a large training set into a small synthetic set while retaining the essential information needed to train models. Most DD methods, however, are developed for balanced class distributions and struggle on long-tailed…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "5c72c9cec08bb558",
-   "title": "WordPin: Putting Words Back on the Page for VLM-Based Document OCR",
-   "url": "https://arxiv.org/abs/2612.16237",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16237v1 Announce Type: new Abstract: VLM-based OCR systems transcribe documents into clean, layout-aware text, but the resulting transcript is unanchored, as word locations are discarded during generation. Many uses of a transcript, including verification, redaction, and evidence highlighting, require the…",
-   "matched": [
-    "ocr"
-   ]
-  },
-  {
-   "uid": "4444449a3a40d922",
-   "title": "BRepAssemblyLLM: Reasoning over BReps for Executable CAD Assembly",
-   "url": "https://arxiv.org/abs/2612.16240",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16240v1 Announce Type: new Abstract: CAD assembly requires identifying which faces or edges mate and determining how to position one part relative to the other. We introduce BRepAssemblyLLM, to our knowledge the first geometry-conditioned large language model (LLM) framework to predict both the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b04ede0db68fbb25",
-   "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
-   "url": "https://arxiv.org/abs/2612.16246",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16246v1 Announce Type: new Abstract: Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of…",
-   "matched": [
-    "segmentation",
-    "u-net"
-   ]
-  },
-  {
-   "uid": "597b986c29cc86fd",
-   "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
-   "url": "https://arxiv.org/abs/2612.16326",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16326v1 Announce Type: new Abstract: Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups…",
-   "matched": [
-    "quantization",
-    "inference",
-    "agentic"
-   ]
-  },
-  {
-   "uid": "3dc08a06bb4f0f5b",
-   "title": "From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing",
-   "url": "https://arxiv.org/abs/2612.16338",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16338v1 Announce Type: new Abstract: Remote sensing change captions describe temporal differences in natural language, but variations in terminology make their semantic content difficult to compare across datasets. We develop a language-model-assisted caption-to-tag procedure that extracts evidence from…",
-   "matched": [
-    "remote sensing"
-   ]
-  },
-  {
-   "uid": "5aba785e316b89fc",
-   "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
-   "url": "https://arxiv.org/abs/2612.16368",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16368v1 Announce Type: new Abstract: Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning learns only from reference responses, not from the errors a compressed…",
-   "matched": [
-    "fine-tuning",
-    "distillation"
-   ]
   }
  ],
- "last_run": "2026-12-12T22:35:16.772415+00:00"
+ "last_run": "2026-12-13T06:59:49.753244+00:00"
 }
