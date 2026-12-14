@@ -1,11 +1,17 @@
 {
  "seen": [
+  "8af6d875ed7a325d",
+  "2c7efa04b8eef0fa",
+  "e029c1264b5cc6a8",
+  "2f9988acfa66c9fc",
+  "565cbd0235ac6ab4",
   "77d9b06e287ea754",
   "cb0199879ab35516",
   "4b66e01d5845b450",
   "592fadac464fc8be",
   "099c95918632b208",
   "f473fed80fb0e7da",
+  "2f3d9c9d3eec7d5d",
   "64640a0f24739de2",
   "b58fa23d153b01f2",
   "7a141e5269f4d956",
@@ -113,15 +119,69 @@
   "e231be467b1aab45",
   "061182ca6e761900",
   "8f32cd45c36f2932",
-  "7d428e00350fce7a",
-  "884912830321dc45",
-  "e6ea448fa8bf6936",
-  "5829f16ea578d5f4",
-  "6fe8540dd25e8c82",
-  "b885bee9a59eb056",
-  "aa88e486da9234ce"
+  "7d428e00350fce7a"
  ],
  "items": [
+  {
+   "uid": "8af6d875ed7a325d",
+   "title": "⭐ 79 · otnc/discord-mcp-cli (TypeScript)",
+   "url": "https://github.com/otnc/discord-mcp-cli",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-14T07:07:16+00:00",
+   "summary": "Discord operations from the command line and MCP, with bot, webhook and OAuth2 auth.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "2c7efa04b8eef0fa",
+   "title": "⭐ 1426 · EL4CTEO/rust-blender-mcp (Rust)",
+   "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-14T01:25:53+00:00",
+   "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "e029c1264b5cc6a8",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-13T23:45:15+00:00",
+   "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "2f9988acfa66c9fc",
+   "title": "ultralytics/ultralytics v8.4.237 — v8.4.237 - ultralytics 8.4.237 Honor lower new_track_thresh settings when confirming Ultralytics Tracker IDs (#27709)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-13T22:29:54+00:00",
+   "summary": "## 🌟 Summary YOLO 8.4.237 improves Ultralytics Tracker’s handling of lower-confidence detections, fixes tracking with empty segmentation masks, and expands Platform export and training guidance. ## 📊 Key Changes - **More reliable low-confidence tracking:** Ultralytics Tracker now adjusts its track-confirmation threshold to honor lower `new_track_thresh` settings. In the reported 200-frame test…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "565cbd0235ac6ab4",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-13T22:16:51+00:00",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "77d9b06e287ea754",
    "title": "simonlin1212/Vibe-Research",
@@ -203,6 +263,18 @@
     "deepseek",
     "llm",
     "rag"
+   ]
+  },
+  {
+   "uid": "2f3d9c9d3eec7d5d",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-13T19:06:06+00:00",
+   "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 404 # Comments: 256",
+   "matched": [
+    "llm"
    ]
   },
   {
@@ -1544,80 +1616,7 @@
    "matched": [
     "embedding"
    ]
-  },
-  {
-   "uid": "884912830321dc45",
-   "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
-   "url": "https://arxiv.org/abs/2612.17171",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.17171v1 Announce Type: cross Abstract: Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e6ea448fa8bf6936",
-   "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
-   "url": "https://arxiv.org/abs/2612.17256",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.17256v1 Announce Type: cross Abstract: Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "5829f16ea578d5f4",
-   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-   "url": "https://arxiv.org/abs/2612.17319",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.17319v1 Announce Type: cross Abstract: On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "6fe8540dd25e8c82",
-   "title": "Are You Human? An Adversarial Benchmark to Expose LLMs",
-   "url": "https://arxiv.org/abs/2410.09569",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2410.09569v3 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated an alarming ability to impersonate humans in conversation, raising concerns about their potential misuse in scams and deception. Humans have a right to know if they are conversing to an LLM. We evaluate text-based…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b885bee9a59eb056",
-   "title": "Temperature-Controlled Verdict Aggregation: Adjusting the Strictness of LLM-Based Faithfulness Evaluation without Re-Judging",
-   "url": "https://arxiv.org/abs/2604.08595",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2604.08595v2 Announce Type: replace Abstract: Claim-level evaluation with a large language model (LLM) as judge is the dominant way to measure whether a generated answer is faithful to its source. Existing methods aggregate the per-claim verdicts with a fixed rule, so the same evaluator is equally strict for a…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "aa88e486da9234ce",
-   "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
-   "url": "https://arxiv.org/abs/2604.22750",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2604.22750v4 Announce Type: replace Abstract: Wide adoption of AI agents in complex human workflows drives rapid growth of LLM token consumption. When agents are deployed on tasks that can require a large amount of tokens, three questions naturally arise: (1) How do AI agents spend the tokens? (2) What models…",
-   "matched": [
-    "llm",
-    "agentic"
-   ]
   }
  ],
- "last_run": "2026-12-13T22:03:52.563223+00:00"
+ "last_run": "2026-12-14T07:07:41.266369+00:00"
 }
