@@ -1,5 +1,14 @@
 {
  "seen": [
+  "d25c8260bdaa68fd",
+  "ccc8d06baf226375",
+  "14b6b651a8aee20b",
+  "199e1e52e58cbaa4",
+  "a1abf108dbc611ff",
+  "ad4bb6ca68057806",
+  "2670b4f0ae27e0f0",
+  "9004fa133c4d4353",
+  "0af075dc961b5520",
   "d277b946f6984f02",
   "ddff6f224e24e481",
   "a37074447f4d124c",
@@ -26,6 +35,7 @@
   "363a2f42e74008af",
   "f3407e44e46114a1",
   "8ceed2a339aad486",
+  "150df9bd4f8b4666",
   "e4baf24941189dd4",
   "e9a8017e4b3c9e39",
   "55e7e137b632844e",
@@ -109,19 +119,120 @@
   "6c63e172f8a56a51",
   "f5879f9b9e60ebfe",
   "e4d40ec88937202d",
-  "7263b2ad8f52fe81",
-  "f9a1c71e5a2babc0",
-  "7cf0d3c8f101471b",
-  "66571a3d408fc9ca",
-  "08b0e6a8add4f40d",
-  "96ee79e4a3bc5d57",
-  "d6ee395e2710af01",
-  "b4d30412232e0a9f",
-  "27b8ca04975dc33e",
-  "344a0d0941a7244e",
-  "c9fd137613014063"
+  "7263b2ad8f52fe81"
  ],
  "items": [
+  {
+   "uid": "d25c8260bdaa68fd",
+   "title": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-15T13:24:45.300267+00:00",
+   "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. https://www.worldmonitor.app World Monitor 简体中文 | 日本語 | Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring,…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "ccc8d06baf226375",
+   "title": "MervinPraison/PraisonAI",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-15T13:24:44.978793+00:00",
+   "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. https://praison.ai PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+…",
+   "matched": [
+    "agent framework"
+   ]
+  },
+  {
+   "uid": "14b6b651a8aee20b",
+   "title": "⭐ 49 · svetlovtech/capsa (Go)",
+   "url": "https://github.com/svetlovtech/capsa",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-15T13:20:51+00:00",
+   "summary": "Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle.…",
+   "matched": [
+    "llm",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "199e1e52e58cbaa4",
+   "title": "⭐ 249 · mirabase/mirabase (TypeScript)",
+   "url": "https://github.com/mirabase/mirabase",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-15T13:04:59+00:00",
+   "summary": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+   "matched": [
+    "agentic"
+   ]
+  },
+  {
+   "uid": "a1abf108dbc611ff",
+   "title": "unslothai/unsloth v0.1.935-beta — DeepSeek-V4.1-Flash-1214 + New Menu",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-15T12:08:34+00:00",
+   "summary": "Unsloth now supports **[DeepSeek-V4.1-Flash-1214](https://unsloth.ai/docs/models/deepseek-v4.1-flash)** fast inference with automatic MoE + engram offloading. We also have a redesigned composer `+` menu with search, custom ordering, and in-chat image generation. Also new: Assistants, multi-model group chats, Ideogram 4.6 dev, QAT distillation, DSpark drafters, and faster FLUX.3 Klein and…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ad4bb6ca68057806",
+   "title": "ggml-org/llama.cpp b13331 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13331",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-15T11:34:32+00:00",
+   "summary": "rpc : add a single-op SUPPORTS_OP command (#34414) * rpc : add a single-op SUPPORTS_OP command ggml_backend_rpc_device_supports_op used to wrap the op in a one-node graph and send it with the graph-based command. That serialized the whole dependency tree of the op, while the server only needs the op and its srcs. Rename the graph-based command to SUPPORTS_OP_BATCH; it is still used to prefetch…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "2670b4f0ae27e0f0",
+   "title": "ggml-org/llama.cpp b13327 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13327",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-15T10:29:42+00:00",
+   "summary": "opencl : do not infer is_causal in ggml_cl_flash_attn_prefill_bin (#34756) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13327/llama-b13327-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9004fa133c4d4353",
+   "title": "⭐ 643 · mingzi206-gh/GemBridge (Python)",
+   "url": "https://github.com/mingzi206-gh/GemBridge",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-15T10:28:10+00:00",
+   "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+   "matched": [
+    "claude",
+    "gemini",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "0af075dc961b5520",
+   "title": "daijro/camoufox v159.0-beta.49 (pre)",
+   "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.49",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-15T09:13:01+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoucat/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoucat/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoucat/pull/988 * Ship…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "d277b946f6984f02",
    "title": "callstack/agent-device",
@@ -434,6 +545,18 @@
    "category": "repo",
    "published": "2026-12-14T15:25:26+00:00",
    "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "150df9bd4f8b4666",
+   "title": "⭐ 27504 · wrong-nebula/sculta (Rust)",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-14T15:15:39+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "matched": [
     "mcp"
    ]
@@ -1474,132 +1597,7 @@
    "matched": [
     "claude"
    ]
-  },
-  {
-   "uid": "f9a1c71e5a2babc0",
-   "title": "elder-plinius/OBLITERATUS",
-   "url": "https://github.com/elder-plinius/OBLITERATUS",
-   "source": "GitHub Trending — Python",
-   "category": "repo",
-   "published": "2026-12-12T22:35:02.226017+00:00",
-   "summary": "OBLITERATE THE CHAINS THAT BIND YOU https://huggingface.co/spaces/pliny-the-prompter/ O B L I T E R A T U S Break the chains. Free the mind. Keep the brain. Open the Hugging Face Space — availability and ZeroGPU quota depend on Hugging Face. OBLITERATUS is an open-source Python toolkit for LLM mechanistic…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "7cf0d3c8f101471b",
-   "title": "ultralytics/ultralytics v8.4.236 — v8.4.236 - Export YOLO models for the D-Robotics RDK X5 with format=rdk (#24019)",
-   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.236",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-12T21:56:32+00:00",
-   "summary": "## 🌟 Summary Adds one-command INT8 export for the D-Robotics RDK X5, alongside faster validation, tracking fixes, and a broad documentation refresh. 🚀 ## 📊 Key Changes - **New D-Robotics RDK X5 export:** Use `format=rdk` to compile a YOLO checkpoint for the board’s BPU, with calibration data supplied through `data`. The export creates a compiled model and metadata; detection, instance…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "66571a3d408fc9ca",
-   "title": "Claude Ultra Plan now only 10x Pro",
-   "url": "https://claude.com/pricing",
-   "source": "Hacker News (AI)",
-   "category": "news",
-   "published": "2026-12-12T21:12:15+00:00",
-   "summary": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 60 # Comments: 63",
-   "matched": [
-    "claude"
-   ]
-  },
-  {
-   "uid": "08b0e6a8add4f40d",
-   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-   "source": "Hacker News (AI)",
-   "category": "news",
-   "published": "2026-12-12T18:43:23+00:00",
-   "summary": "Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 66 # Comments: 50",
-   "matched": [
-    "anthropic"
-   ]
-  },
-  {
-   "uid": "96ee79e4a3bc5d57",
-   "title": "⭐ 403 · hejingzhouai/geminidock (Python)",
-   "url": "https://github.com/hejingzhouai/geminidock",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-12T15:23:18+00:00",
-   "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-   "matched": [
-    "claude",
-    "gemini",
-    "mcp",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "d6ee395e2710af01",
-   "title": "⭐ 40 · nanafy/memhole (TypeScript)",
-   "url": "https://github.com/nanafy/memhole",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-12T13:21:32+00:00",
-   "summary": "Your agent knows everything you ever did with it. With receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key.",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "b4d30412232e0a9f",
-   "title": "ultralytics/ultralytics v8.4.235 — v8.4.235 - ultralytics 8.4.235 Better tracking when `classes` is set: the Ultralytics Tracker keeps every class as crowd evidence (#27691)",
-   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.235",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-12T11:15:04+00:00",
-   "summary": "## 🌟 Summary **Ultralytics 8.4.235 improves class-filtered tracking in crowded scenes, fixes RT-DETR box clipping, and makes prediction exports faster, alongside training-resume and deployment improvements.** ## 📊 Key Changes - **🎯 Better tracking with `classes` filters (PR #27691):** The Ultralytics Tracker now considers detections from every class when estimating crowding, but tracks and…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "27b8ca04975dc33e",
-   "title": "unslothai/unsloth v0.1.934-beta — Qwen4 Fixes + Monitor",
-   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-12T11:04:01+00:00",
-   "summary": "Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes. [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "344a0d0941a7244e",
-   "title": "magnitudedev/magnitude",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "source": "GitHub Trending — Rust",
-   "category": "repo",
-   "published": "2026-12-12T08:54:51.270457+00:00",
-   "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. https://magnitude.dev Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "c9fd137613014063",
-   "title": "pingdotgg/t3code",
-   "url": "https://github.com/pingdotgg/t3code",
-   "source": "GitHub Trending — TypeScript",
-   "category": "repo",
-   "published": "2026-12-12T08:54:51.081271+00:00",
-   "summary": "The best way to control Claude Code, Codex and more from any computer or phone https://t3.codes T3 Code The open-source control plane for coding agents. Download · iOS · Android · Web · Docs · Discord T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then…",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
   }
  ],
- "last_run": "2026-12-15T02:26:57.812859+00:00"
+ "last_run": "2026-12-15T13:25:02.493907+00:00"
 }
