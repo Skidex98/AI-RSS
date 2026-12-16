@@ -5,8 +5,179 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-12-16T17:28:11Z</updated>
+  <updated>2026-12-16T23:29:47Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13392 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13392"/>
+    <id>urn:uuid:60343932b7cff105</id>
+    <updated>2026-12-16T23:22:43Z</updated>
+    <published>2026-12-16T23:22:43Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: use the Intel xe_fa prefill kernel for quantized K/V (#34246) * vulkan: use the Intel xe_fa prefill kernel for dequantized K/V Quantized K/V prefill already dequantizes K/V into an f16 scratch when neq1 &amp;gt;= 64. Feed that scratch to the xe_fa prefill kernel instead of the generic flash attention path. Applies to every type with a dequant_transpose shader (q8_0, and q4_0 with #30738). *…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13392"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-code v2.1.351</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.351"/>
+    <id>urn:uuid:d604b2f3adf93185</id>
+    <updated>2026-12-16T23:15:14Z</updated>
+    <published>2026-12-16T23:15:14Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's changed - Bug fixes and reliability improvements&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.351"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13391 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13391"/>
+    <id>urn:uuid:3f54591e05647a9b</id>
+    <updated>2026-12-16T23:05:14Z</updated>
+    <published>2026-12-16T23:05:14Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: run IQ1/IQ2 quants through the integer-dot matmul (#34096) * vulkan: run IQ1/IQ2 quants through the integer-dot matmul The Vulkan backend builds mul_mmq only for the legacy and K quants plus iq3_s, iq4_nl and iq4_xs, so the IQ1/IQ2 types fall back to the LUT decode with fp16 math and never reach the integer dot path. Add block_a_cache tilings and grid decodes for iq2_s, iq2_xs, iq2_xxs,…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13391"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 xkcd 3338: Internet Friends</title>
+    <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"/>
+    <id>urn:uuid:a36f7e02d5cabac7</id>
+    <updated>2026-12-16T22:17:40Z</updated>
+    <published>2026-12-16T22:17:40Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.244 — v8.4.244 - Improve Ultralytics Tracker confidence calibration and overlap recovery (#27763)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.244"/>
+    <id>urn:uuid:034bea46a30cfcab</id>
+    <updated>2026-12-16T21:55:32Z</updated>
+    <published>2026-12-16T21:55:32Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary **Ultralytics 8.4.244 improves object tracking—especially when targets overlap or detection confidence is weak—and adds clearer OCR guidance, AMD FP16 benchmarks, and safer multispectral conversion.** ## 📊 Key Changes - 🎯 **More reliable tracking:** The tracker now uses motion, object size, detection confidence, and scene conditions to decide when to assign or retain an ID. It…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.244"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 pydantic/pydantic-ai v2.82.0 — v2.82.0 (2026-12-16)</title>
+    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0"/>
+    <id>urn:uuid:72617a38ffc2a28f</id>
+    <updated>2026-12-16T21:33:34Z</updated>
+    <published>2026-12-16T21:33:34Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's Changed ### 🚀 Features * Store `InstructionDeltaPart`'s authority as a `source`, with `authority` derived from it by @DouweM in https://github.com/pydantic/pydantic-ai/pull/16521 * Add `ModelProfile.announcement_omits_quoted_content` to leave "or quoted content" out of the announcement by @DouweM in https://github.com/pydantic/pydantic-ai/pull/15432 * Spell a decision-model rubric…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 333 · nexu-io/opendesign-tv (TypeScript)</title>
+    <link href="https://github.com/nexu-io/opendesign-tv"/>
+    <id>urn:uuid:96610e972a9dc9ca</id>
+    <updated>2026-12-16T20:31:59Z</updated>
+    <published>2026-12-16T20:31:59Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;🎬 Open-source Higgsfield &amp;amp; LibTV alternative — 200+ viral short drama &amp;amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp;amp; 1/10-cost models. 🌍 Ship 1M-view &amp;amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, deepseek, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/nexu-io/opendesign-tv"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-agent-sdk-python v0.2.197</title>
+    <link href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197"/>
+    <id>urn:uuid:74f126dc6a1b208a</id>
+    <updated>2026-12-16T20:30:40Z</updated>
+    <published>2026-12-16T20:30:40Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.197/ ```bash pip install claude-agent-sdk==0.2.197 ```&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+    <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"/>
+    <id>urn:uuid:a2b35c4c3356497d</id>
+    <updated>2026-12-16T20:03:38Z</updated>
+    <published>2026-12-16T20:03:38Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Google DeepMind Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-code v2.1.350</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.350"/>
+    <id>urn:uuid:a67cd4c44dc29b03</id>
+    <updated>2026-12-16T19:45:09Z</updated>
+    <published>2026-12-16T19:45:09Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's changed - Bug fixes and reliability improvements&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.350"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Further theorems beyond the 41 dropped by Alpöge–Anon–Claude</title>
+    <link href="https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"/>
+    <id>urn:uuid:4af869ae041494fe</id>
+    <updated>2026-12-16T19:15:05Z</updated>
+    <published>2026-12-16T19:15:05Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 118 # Comments: 69&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 364 · ethanplusai/designtaste (JavaScript)</title>
+    <link href="https://github.com/ethanplusai/designtaste"/>
+    <id>urn:uuid:c2265d9c2a5634f8</id>
+    <updated>2026-12-16T19:14:14Z</updated>
+    <published>2026-12-16T19:14:14Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ethanplusai/designtaste"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-agent-sdk-python v0.2.196</title>
+    <link href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196"/>
+    <id>urn:uuid:4cdebd16d2a1e6e4</id>
+    <updated>2026-12-16T19:07:51Z</updated>
+    <published>2026-12-16T19:07:51Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.196/ ```bash pip install claude-agent-sdk==0.2.196 ```&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.243 — v8.4.243 - Ultralytics Plots replaces Matplotlib in 8.4.243 (#27780)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.243"/>
+    <id>urn:uuid:5802f7a9861fed48</id>
+    <updated>2026-12-16T18:57:52Z</updated>
+    <published>2026-12-16T18:57:52Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary **Ultralytics 8.4.243 replaces Matplotlib with built-in Ultralytics Plots**, keeping training and validation charts enabled by default while reducing dependencies and refreshing chart rendering. ## 📊 Key Changes - 📈 **New chart renderer:** Ultralytics Plots handles training, validation, tuning, and Analytics charts using dependencies already included in the package. It produces SVG…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.243"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13385 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13385"/>
+    <id>urn:uuid:11cb274170ea8773</id>
+    <updated>2026-12-16T18:50:05Z</updated>
+    <published>2026-12-16T18:50:05Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;server : skip the enc-dec GGUF probe when the model path is empty (#34879) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the probe becomes gguf_init_from_file("") and logs a benign error on every server startup: E gguf_init_from_file: failed to open…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13385"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-code v2.1.349</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349"/>
+    <id>urn:uuid:cee01c48f3e3162f</id>
+    <updated>2026-12-16T18:15:07Z</updated>
+    <published>2026-12-16T18:15:07Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues - Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin` - Added a…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13382 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13382"/>
+    <id>urn:uuid:8a1c72426f92cbb4</id>
+    <updated>2026-12-16T18:01:09Z</updated>
+    <published>2026-12-16T18:01:09Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695) * qwen4 : convert the RadixArk DFlash2 source checkpoint Use the Qwen4 tokenizer during draft export and capture the mixed attention inputs expected by the Qwen4-35B-A3B drafter. Document conversion from the published Safetensors checkpoint with the in-tree converter. The capture follows winjw7/llama.cpp@eba0494. Assisted-by: Codex * convert :…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13382"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 langchain-ai/langgraph 1.3.4 — langgraph==1.3.4</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.4"/>
+    <id>urn:uuid:7c6890f21d6e961d</id>
+    <updated>2026-12-16T17:53:02Z</updated>
+    <published>2026-12-16T17:53:02Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Changes since 1.3.3 * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * feat(langgraph): deprecate `step_timeout` on `invoke()` and `stream()` (#10205) * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.4"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Why I believe Anthropic is not trustworthy</title>
+    <link href="https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"/>
+    <id>urn:uuid:76111c8391ff2172</id>
+    <updated>2026-12-16T17:29:10Z</updated>
+    <published>2026-12-16T17:29:10Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy Comments URL: https://news.ycombinator.com/item?id=50922761 Points: 121 # Comments: 56&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: anthropic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 surrealdb/surrealdb</title>
     <link href="https://github.com/surrealdb/surrealdb"/>
@@ -96,6 +267,15 @@
     <published>2026-12-16T16:42:17Z</published>
     <category term="RELEASE"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 California Brown Pelican</title>
+    <link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/"/>
+    <id>urn:uuid:ccc3202c0322aa71</id>
+    <updated>2026-12-16T16:35:00Z</updated>
+    <published>2026-12-16T16:35:00Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/16/sighting-420517649/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>🚀 ggml-org/llama.cpp b13378 (pre)</title>
@@ -233,6 +413,654 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/16/datasette/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>📄 Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation</title>
+    <link href="https://arxiv.org/abs/2612.23069"/>
+    <id>urn:uuid:64f0e8466ea07a36</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23069v1 Announce Type: new Abstract: Generating structured knowledge images, including graphs, charts, and tables in which every node, edge, and axis must be correct, requires hop-level structural grounding that one-shot text-to-image (T2I) models and fixed agentic workflows do not reliably provide. The…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23069"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models</title>
+    <link href="https://arxiv.org/abs/2612.23105"/>
+    <id>urn:uuid:69a483dc7af91e6b</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23105v1 Announce Type: new Abstract: In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23105"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 MinuNet: Efficiency-driven design for volumetric medical image segmentation</title>
+    <link href="https://arxiv.org/abs/2612.23222"/>
+    <id>urn:uuid:837233b7ab2e4f74</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23222v1 Announce Type: new Abstract: We present MinuNet, a depthwise-separable convolutional neural network within an nnU-Net-derived framework, with a planner that jointly selects target spacing and stem stride. Depthwise-separable blocks lower feature-extraction cost, while anisotropy-aware planning…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23222"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 VideoGeneralist: Coding Agents Are Strong Video Reasoners</title>
+    <link href="https://arxiv.org/abs/2612.23244"/>
+    <id>urn:uuid:269fc42d224b80c0</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23244v1 Announce Type: new Abstract: Answering questions about long recordings or multiple related videos requires finding and relating a small fraction of their visual content. Which moments matter can depend on earlier observations, making visual inspection an iterative part of reasoning. Agentic video…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23244"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Semantics from Structure: Unsupervised Representation Learning from Multi-View Images via Distillation with Feature Fields</title>
+    <link href="https://arxiv.org/abs/2612.23249"/>
+    <id>urn:uuid:f6718a3364ee45db</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23249v1 Announce Type: new Abstract: Unsupervised representation learning typically relies on heavy data augmentation and massive datasets. Reducing these dependencies is necessary for applications in domains where large-scale data collection is impractical. To this end, we introduce Semantics from…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23249"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning</title>
+    <link href="https://arxiv.org/abs/2612.23368"/>
+    <id>urn:uuid:09613ac323e60bac</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23368v1 Announce Type: new Abstract: The classical view defines a concept by a set of properties that together determine class membership. For instance, to distinguish a corgi from other types of dogs, a person might check that "its legs are short" or "its body is elongated". We investigate whether LLMs can…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23368"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks</title>
+    <link href="https://arxiv.org/abs/2612.23452"/>
+    <id>urn:uuid:e4501a6b26e892ef</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23452v1 Announce Type: new Abstract: When five vision foundation models spanning four training objectives (masked reconstruction, language alignment, contrastive self-distillation, joint-embedding prediction) look at the same image, do they see the same thing? We study this question across eight benchmarks,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation, embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23452"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Class-Preserving Cross-Modal Knowledge Distillation</title>
+    <link href="https://arxiv.org/abs/2612.23525"/>
+    <id>urn:uuid:2d8a135731123e9f</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23525v1 Announce Type: new Abstract: Cross-modal knowledge distillation (CMKD) transfers knowledge between models trained on heterogeneous modalities. Recent methods improve heterogeneous knowledge transfer through adaptive response selection and feature alignment. However, they ignore class-level…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23525"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Visual In-Context Learning for Ophthalmic Diagnosis</title>
+    <link href="https://arxiv.org/abs/2612.23613"/>
+    <id>urn:uuid:a4b5bc10bda9c0bf</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23613v1 Announce Type: new Abstract: Medical image diagnosis typically relies on pre-annotated, task-specific datasets to train or fine-tune models for different clinical needs. This paradigm is cumbersome and technically demanding, particularly in highly heterogeneous medical domains with pronounced…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tune&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23613"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning</title>
+    <link href="https://arxiv.org/abs/2612.23617"/>
+    <id>urn:uuid:e437dadfaf97bc5d</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23617v1 Announce Type: new Abstract: Visual storytelling and product presentation rely on coherent image sets that preserve subject identity across diverse scenes and viewpoints. However, independent sampling from single-image generators often leads to identity drift and poor cross-output consistency. To…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23617"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images</title>
+    <link href="https://arxiv.org/abs/2612.23639"/>
+    <id>urn:uuid:8b30693b435111fa</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23639v1 Announce Type: new Abstract: Reconstructing interactive, editable scenes from multi-view RGB images requires accurate object geometry, appearance, and spatial relationships, together with individually manipulable objects. Existing methods often struggle to faithfully recover object shapes and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23639"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Synthesizing Congenital Heart Anatomies by Structure-Wise Shape Interpolation</title>
+    <link href="https://arxiv.org/abs/2612.23652"/>
+    <id>urn:uuid:8cd3156486807cb2</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23652v1 Announce Type: new Abstract: Accurate whole-heart segmentation in three-dimensional Cardiovascular Magnetic Resonance (CMR) remains challenging in Congenital Heart Disease (CHD), where anatomical variability is high and labeled data are scarce. HVSMR-2.0, the first public CMR dataset with…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23652"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation</title>
+    <link href="https://arxiv.org/abs/2612.23734"/>
+    <id>urn:uuid:728288c045c87743</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23734v1 Announce Type: new Abstract: Subject-driven generation (SDG) evaluation using multi-modal LLMs (MLLMs) provides better interpretability and stronger alignment with human judgment than traditional embedding-based methods. However, MLLM-as-a-Judge scores are limited in differentiating between error…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23734"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 REEL: Learning a Video Retriever to Match Event Order and Local Content</title>
+    <link href="https://arxiv.org/abs/2612.23739"/>
+    <id>urn:uuid:4997372baab0e640</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23739v1 Announce Type: new Abstract: A video search query may specify the order of events or describe only local content, rendering it partially relevant to a video. Embedding models built on multimodal large language models (MLLM embedders) compress each query and video into a single global embedding,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23739"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models</title>
+    <link href="https://arxiv.org/abs/2612.23758"/>
+    <id>urn:uuid:dbb4e8ed85a6dc33</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23758v1 Announce Type: new Abstract: Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: quantization, inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23758"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2</title>
+    <link href="https://arxiv.org/abs/2612.23786"/>
+    <id>urn:uuid:708eebe135804d9a</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23786v1 Announce Type: new Abstract: Universal adversarial attacks against Segment Anything Model 2 (SAM2) aim to induce segmentation failures across video frames using an input-agnostic perturbation. However, our analysis reveals that existing methods achieve limited attack effectiveness due to two…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23786"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 HMR-GPT: Agentic Human Motion Refinement from Monocular Videos</title>
+    <link href="https://arxiv.org/abs/2612.23863"/>
+    <id>urn:uuid:8f941bff6823598d</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23863v1 Announce Type: new Abstract: A monocular human mesh estimate can match the image while drifting in world space. Occlusion and moving supports further complicate the choice of which motion parameters to correct. We present HMR-GPT, a multimodal agent that refines predictions from existing estimators.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23863"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection</title>
+    <link href="https://arxiv.org/abs/2612.23991"/>
+    <id>urn:uuid:83d92962c652de46</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23991v1 Announce Type: new Abstract: Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Models (VFMs)…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23991"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 A Geometric and Vertical Assessment of GlobalBuildingAtlas (GBA) Against 3D-BAG in the Netherlands</title>
+    <link href="https://arxiv.org/abs/2612.23994"/>
+    <id>urn:uuid:2ee266d510f3f23c</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23994v1 Announce Type: new Abstract: The growing availability of large-scale 3D building datasets creates new opportunities for urban analysis and geospatial applications. However, differences in data sources, geometric representations, acquisition times, and height estimation methods make cross-dataset…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: geospatial&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23994"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs</title>
+    <link href="https://arxiv.org/abs/2612.23995"/>
+    <id>urn:uuid:95ef3ee1690390d5</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23995v1 Announce Type: new Abstract: Billion-parameter vision-language-action (VLA) models demand server GPUs yet degrade under visual shifts, while sub-million-parameter policies fail under appearance changes despite distillation, and augmentation leaves intra-group collapse and action drift unresolved. We…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23995"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning</title>
+    <link href="https://arxiv.org/abs/2612.24001"/>
+    <id>urn:uuid:3baf18c0f013d6d0</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24001v1 Announce Type: new Abstract: Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24001"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 DESPINA: Synthesis of High-Fidelity Planetary Horizon Reconstructions Using DEM-Guided Diffusion</title>
+    <link href="https://arxiv.org/abs/2612.24010"/>
+    <id>urn:uuid:9e912e803f4f1168</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24010v1 Announce Type: new Abstract: Ground-level horizon imagery is scarce across planetary bodies, making representation-centred approaches attractive for downstream geospatial tasks. We present DESPINA, a geospatial representation system that converts digital elevation models (DEMs) into structured…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: geospatial&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24010"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 PanoTVP: Panorama-Aware Text-Visual Prompt Collaboration for Open Panoramic Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24028"/>
+    <id>urn:uuid:bc17d0e92a05e996</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24028v1 Announce Type: new Abstract: Open panoramic segmentation (OPS) trains models on labeled pinhole images and evaluates them on panoramic scenes under an open target vocabulary. Existing methods mainly adapt visual features to latitude-dependent equirectangular projection (ERP) distortion, while their…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24028"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images</title>
+    <link href="https://arxiv.org/abs/2612.24041"/>
+    <id>urn:uuid:7fb52c6991deb9ee</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24041v1 Announce Type: new Abstract: Feature Pyramid Networks (FPNs) are widely used for multi-scale oriented object detection in remote sensing images. In the top-down pathway of FPN, deep semantic features are upsampled and fused with shallow features. This design propagates semantic information, but fine…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24041"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Modular OCR Using Web Scraping Data</title>
+    <link href="https://arxiv.org/abs/2612.24110"/>
+    <id>urn:uuid:9106081e7a380d64</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24110v1 Announce Type: new Abstract: This paper explores the effectiveness of traditional (modular) Optical Character Recognition (OCR) pipelines compared to Large Vision Language Models (LVLMs), particularly in terms of robustness, accuracy, and resource efficiency. We propose leveraging web-generated…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: ocr&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24110"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24184"/>
+    <id>urn:uuid:02d567e4e3e9d858</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24184v1 Announce Type: new Abstract: Foundation models such as DINOv2 are adapted to aerial image segmentation by full or parameter-efficient fine-tuning, such as low-rank adaptation (LoRA). Choices between them are usually made, and often reported, on validation, because benchmarks such as LoveDA withhold…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning, lora, segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24184"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24190"/>
+    <id>urn:uuid:2289f63ac580d114</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24190v1 Announce Type: new Abstract: Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation, remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24190"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Temporal Context for Robust Echocardiographic Key-Frame Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24249"/>
+    <id>urn:uuid:73c15748265b313d</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24249v1 Announce Type: new Abstract: Accurate left ventricular segmentation at end-diastole and end-systole is required for echocardiographic chamber quantification. Robustness to missing details at test time due to acquisition limitations is critical to clinical adoption of automatic segmentation of heart…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24249"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24295"/>
+    <id>urn:uuid:2752b9132577b38c</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24295v1 Announce Type: new Abstract: Language-Guided Medical Image Segmentation (LMIS) aims to delineate specific lesions or anatomical structures guided by clinical reports. Existing methods generally encode reports as holistic representations, failing to exploit their inherent anatomical hierarchies.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24295"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning</title>
+    <link href="https://arxiv.org/abs/2612.24306"/>
+    <id>urn:uuid:942074556308e89b</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24306v1 Announce Type: new Abstract: Joint-Embedding Predictive Architectures (JEPAs) learn transferable visual representations through self-supervised prediction in latent space. However, conventional planar masking overlooks the spherical geometry and spatially varying prediction difficulty of 360-degree…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24306"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 AdaHSS: Learning What to Measure for Hyperspectral Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24348"/>
+    <id>urn:uuid:31ce1842c2657d04</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24348v1 Announce Type: new Abstract: Hyperspectral imaging (HSI) records material differences that RGB cameras miss and improves downstream tasks such as camouflaged and salient object segmentation. However, this benefit comes with a high time cost due to HSI acquisition. We ask how much of this improvement…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24348"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 HotSwap-VLM: Adaptive Token Reactivation via Dynamic Masking for Video-LLMs Under Extreme Compute Budgets</title>
+    <link href="https://arxiv.org/abs/2612.24366"/>
+    <id>urn:uuid:ce0cdb4ed856180d</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24366v1 Announce Type: new Abstract: Video large language models process a massive number of visual tokens, incurring high prefill costs. This can be mitigated by pruning less important visual tokens. However, existing training-free compression methods suffer from a large accuracy drop: pre-LLM compression…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24366"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models</title>
+    <link href="https://arxiv.org/abs/2612.24482"/>
+    <id>urn:uuid:7834c18671b1edc1</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24482v1 Announce Type: new Abstract: Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features. While…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24482"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery</title>
+    <link href="https://arxiv.org/abs/2612.24485"/>
+    <id>urn:uuid:eb60907e3c51a862</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24485v1 Announce Type: new Abstract: Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footprint computationally expensive,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing, satellite imagery&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24485"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Vision-Language Instruction Tuning for Potato Blight Classification: From Label-Blind Observation to Differential Reasoning</title>
+    <link href="https://arxiv.org/abs/2612.24496"/>
+    <id>urn:uuid:e69d24f724323d9f</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24496v1 Announce Type: new Abstract: Pretrained vision-language models can be adapted to classify potato leaf images using image-diagnosis pairs. We test whether adding generated visual observations to those pairs improves Early Blight versus Late Blight classification. We fine-tuned Gemma 4 26-a4b, Mistral…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mistral&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24496"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization</title>
+    <link href="https://arxiv.org/abs/2612.24630"/>
+    <id>urn:uuid:85fbe9d0e5a75694</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24630v1 Announce Type: new Abstract: Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported claims. Such…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic, remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24630"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24633"/>
+    <id>urn:uuid:1168b8b031848f90</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24633v1 Announce Type: new Abstract: Instance segmentation is a critical computer vision task for applications ranging from autonomous driving to medical imaging, but existing methods struggle to balance high-quality segmentation with real-time performance. While transformer-based approaches achieve…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation, computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24633"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.24711"/>
+    <id>urn:uuid:dbef647372007fed</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24711v1 Announce Type: new Abstract: Open-Vocabulary Semantic Segmentation (OVSS) is a key perception capability for autonomous mobile robots, yet its accuracy degrades under domain shift, especially indoors, where a robot moves frequently between heterogeneous rooms and scenes. Standard continual test-time…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: lora, segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24711"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Unlocking the Embedding Potential of MLLMs through Causal Reasoning</title>
+    <link href="https://arxiv.org/abs/2612.24726"/>
+    <id>urn:uuid:70f0aec1a81f5995</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24726v1 Announce Type: new Abstract: Reasoning-enhanced multimodal embedding introduces chain-of-thought (CoT) into multimodal encoding to improve embedding quality. However, the semantic plausibility of a reasoning step does not guarantee incremental discriminative utility, leaving critical deductions…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24726"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series</title>
+    <link href="https://arxiv.org/abs/2612.24898"/>
+    <id>urn:uuid:17fb2e931b50e67e</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24898v1 Announce Type: new Abstract: Satellite image time series (SITS) provide rich temporal information, but their spatial resolution is often insufficient to map fine-scale structures such as buildings, roads, and field boundaries. We investigate super-resolved semantic segmentation (SRSS) from SITS,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24898"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation</title>
+    <link href="https://arxiv.org/abs/2612.24963"/>
+    <id>urn:uuid:81ee3333a961c0ac</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24963v1 Announce Type: new Abstract: 3D human pose estimation is a fundamental problem in computer vision that requires effective spatial-temporal reasoning. Most existing approaches follow a factorised paradigm that separately models spatial interactions and temporal dependencies of individual joints.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24963"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning</title>
+    <link href="https://arxiv.org/abs/2612.25035"/>
+    <id>urn:uuid:349f2a003b796b25</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.25035v1 Announce Type: new Abstract: Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25035"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 KAAN: Kolmogorov-Arnold attention network for medical image segmentation</title>
+    <link href="https://arxiv.org/abs/2612.25130"/>
+    <id>urn:uuid:df5c0a49c509ed79</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.25130v1 Announce Type: new Abstract: Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts. These challenges are further…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25130"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</title>
+    <link href="https://arxiv.org/abs/2612.25139"/>
+    <id>urn:uuid:a941bc97dd77d91c</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.25139v1 Announce Type: new Abstract: Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25139"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 ReSight: Agentic Tracking for Referring Video Object Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.25148"/>
+    <id>urn:uuid:62d10bf378dff95e</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.25148v1 Announce Type: new Abstract: Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic, segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25148"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 M$^3$Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design</title>
+    <link href="https://arxiv.org/abs/2612.23037"/>
+    <id>urn:uuid:2ca2b3f481dc0db2</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23037v1 Announce Type: cross Abstract: Metamaterials can exhibit extraordinary properties beyond those of their constituent materials, yet traditional trial-and-error design limits the exploration of vast design spaces. Here, we present M$^3$Sculptor, a multi-agent framework for the automated design of…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agent framework&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23037"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Multimodal Authority Routing for Inference-Time Jailbreak Defense</title>
+    <link href="https://arxiv.org/abs/2612.23209"/>
+    <id>urn:uuid:455e03cf62d892de</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23209v1 Announce Type: cross Abstract: Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual inputs introduce an additional failure mode: images can carry unsafe…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23209"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Searching Places in Historical Photo Archives by Fusing Complementary Visual Features</title>
+    <link href="https://arxiv.org/abs/2612.23898"/>
+    <id>urn:uuid:55b2873a28c54c26</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.23898v1 Announce Type: cross Abstract: Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to match the…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23898"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Reasoning Geometry Guides Agentic Reinforcement Learning</title>
+    <link href="https://arxiv.org/abs/2612.24136"/>
+    <id>urn:uuid:60a306d03f9e54f8</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24136v1 Announce Type: cross Abstract: Reinforcement learning with verifiable outcomes allows language models to learn from task success and failure. Sparse terminal rewards, however, give little indication of which intermediate decisions contributed to either outcome. Step-level supervision provides more…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24136"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models</title>
+    <link href="https://arxiv.org/abs/2612.24609"/>
+    <id>urn:uuid:5a3890c99b601dca</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24609v1 Announce Type: cross Abstract: Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches operate primarily in a shared multimodal embedding space to…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24609"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Mind the Cache: Agentic KV Memory Control for World Action Models</title>
+    <link href="https://arxiv.org/abs/2612.24836"/>
+    <id>urn:uuid:3b505d3470ff5fa3</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.24836v1 Announce Type: cross Abstract: World action models (WAMs) jointly predict future video and actions. Most WAMs act from the current observation or a short history. In memory-dependent manipulation, the information that a later step depends on disappears from view before it is needed. Memory-augmented…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24836"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 BVI-RLV: A Fully Registered Dataset for Low-Light Video Enhancement</title>
+    <link href="https://arxiv.org/abs/2407.03535"/>
+    <id>urn:uuid:2b4acfd019d64716</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2407.03535v4 Announce Type: replace Abstract: Low-light videos often exhibit spatiotemporally incoherent noise, compromising visibility and degrading performance in computer vision applications. A major challenge for enhancing such content using deep learning lies in the scarcity of pixel-aligned, high-quality…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2407.03535"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 nnInteractive: universal 3D segmentation from intuitive 2D prompts</title>
+    <link href="https://arxiv.org/abs/2503.08373"/>
+    <id>urn:uuid:b2c194721ecb75ed</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2503.08373v2 Announce Type: replace Abstract: Quantitative analysis of three-dimensional images usually begins with segmentation. Automated models segment what they were trained on, but each new target, species or imaging setup needs its own annotated dataset and model, or manual segmentation of every image.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2503.08373"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections</title>
+    <link href="https://arxiv.org/abs/2511.20418"/>
+    <id>urn:uuid:65d9fbcb563e8cd0</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2511.20418v2 Announce Type: replace Abstract: Multi-object tracking (MOT) is one of the most challenging tasks in computer vision, where it is important to correctly detect objects and associate these detections across frames. Current approaches mainly focus on tracking objects in each frame of a video stream,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2511.20418"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass</title>
+    <link href="https://arxiv.org/abs/2602.03134"/>
+    <id>urn:uuid:60251a3a3b7248a4</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2602.03134v2 Announce Type: replace Abstract: Visual token pruning is a promising approach for reducing the computational cost of vision-language models (VLMs), and existing methods often rely on early pruning decisions to improve efficiency. While effective on coarse-grained reasoning tasks, they suffer from…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2602.03134"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Adapting Actively on the Fly: Relevance-Guided Sequential with Latent Concepts for Geospatial Discovery</title>
+    <link href="https://arxiv.org/abs/2602.17605"/>
+    <id>urn:uuid:705f5cf646778eac</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2602.17605v3 Announce Type: replace Abstract: In environmental monitoring, data collection is often costly, sparse, and shaped by urgent public-health needs. This is particularly true for cancer-causing PFAS (Per-and polyfluoroalkyl substances) contamination, where discussions with domain experts and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: geospatial&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2602.17605"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Multimodal Dataset Distillation via Phased Teacher Models</title>
+    <link href="https://arxiv.org/abs/2603.25388"/>
+    <id>urn:uuid:566d9c003fe39864</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2603.25388v2 Announce Type: replace Abstract: Multimodal dataset distillation aims to construct compact synthetic datasets that enable efficient compression and knowledge transfer from large-scale image-text data. However, existing approaches often fail to capture the complex, dynamically evolving knowledge…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2603.25388"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 1.x-Distill: Breaking the Diversity, Quality, and Efficiency Barrier in Distribution Matching Distillation</title>
+    <link href="https://arxiv.org/abs/2604.04018"/>
+    <id>urn:uuid:94ff83661c61eb8b</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2604.04018v2 Announce Type: replace Abstract: Diffusion models produce high-quality text-to-image results, but their iterative denoising is computationally expensive.Distribution Matching Distillation (DMD) emerges as a promising path to few-step distillation, but suffers from diversity collapse and fidelity…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.04018"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 TrioPose: Native Triple-Stream Diffusion Transformers for Pose-Guided Text-to-Image Generation</title>
+    <link href="https://arxiv.org/abs/2606.07053"/>
+    <id>urn:uuid:ebf5fb7990ae6375</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2606.07053v2 Announce Type: replace Abstract: Pose-guided text-to-image generation often suffers from limb distortions and feature crosstalk in complex multi-person scenarios. While existing UNet-based adapters struggle with long-range spatial dependencies, emerging Multimodal Diffusion Transformers (MM-DiTs)…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: unet&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.07053"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 SemDINO: Foundation Prior-Guided Cross-Temporal Semantic Alignment Network for Remote Sensing Change Detection</title>
+    <link href="https://arxiv.org/abs/2606.09772"/>
+    <id>urn:uuid:258cc2391d9e6611</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2606.09772v4 Announce Type: replace Abstract: Semantic change detection (SCD) in remote sensing aims to identify land-cover transitions between bi-temporal observations while suppressing pseudo-changes caused by illumination variations, seasonal differences, and registration errors. Although visual foundation…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.09772"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Multimodal Large Language Models for Remote Sensing Image Understanding: Domain-Specific or General-Purpose?</title>
+    <link href="https://arxiv.org/abs/2607.20284"/>
+    <id>urn:uuid:ecd6a85609403eee</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2607.20284v2 Announce Type: replace Abstract: The rapid development of multimodal large language models (MLLMs) has introduced a flexible paradigm for remote sensing image scene understanding (RSISU), enabling natural-language interaction with remote sensing imagery. However, a systematic understanding of the…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.20284"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?</title>
+    <link href="https://arxiv.org/abs/2607.29222"/>
+    <id>urn:uuid:add3cc4cffbca867</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2607.29222v3 Announce Type: replace Abstract: The zero-shot capabilities of multimodal large language models (MLLMs) are pushing salient object detection (SOD) beyond task-specific supervision. To disentangle MLLMs beyond conventional mask-based evaluation, we decompose SOD into localization and segmentation,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.29222"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 What Helps Denoising Can Hurt Memory: Rethinking History in Long Video Generation</title>
+    <link href="https://arxiv.org/abs/2611.00937"/>
+    <id>urn:uuid:db1171400977d504</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2611.00937v3 Announce Type: replace Abstract: Autoregressive video generators produce videos block by block from historical context. They are trained within a bounded horizon, whereas inference can extend far beyond it, causing temporal consistency to gradually decrease. Existing methods focus on eliminating…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.00937"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 SieveVL: Dual-Granularity Evidence Selection with Calibrated Abstention for Multimodal RAG</title>
+    <link href="https://arxiv.org/abs/2611.40413"/>
+    <id>urn:uuid:1e570b942367faa6</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2611.40413v2 Announce Type: replace Abstract: Multimodal retrieval-augmented generation (MRAG) faces a dual-granularity fusion bottleneck: coarse retrievers admit irrelevant distractors on empty pools, while unpruned multi-page documents and dense forms overwhelm downstream readers with redundant visual tokens.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: rag&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.40413"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Self-Improving Agentic Data Generation</title>
+    <link href="https://arxiv.org/abs/2612.09394"/>
+    <id>urn:uuid:954b2950e136f563</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.09394v2 Announce Type: replace Abstract: We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates a growing set of annotated visual examples tailored to improve the…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.09394"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation</title>
+    <link href="https://arxiv.org/abs/2612.13987"/>
+    <id>urn:uuid:a019fdd5f31c82ea</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.13987v2 Announce Type: replace Abstract: Segmenting pulmonary infections from chest radiographs is challenging due to the graded and spatially heterogeneous nature of tissue involvement. We propose Radial Fuzzy (RaF) Network, a multimodal text-guided segmentation method that incorporates fuzzy reasoning to…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.13987"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 TNI-Seg: Textual Non-Interference for Robust Medical Vision-Language Segmentation (Extended Version)</title>
+    <link href="https://arxiv.org/abs/2612.18370"/>
+    <id>urn:uuid:f71624c8777f0bca</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.18370v2 Announce Type: replace Abstract: Medical vision-language segmentation uses textual prompts to guide pixel-level prediction, yet many existing methods encode the entire prompt as a unified condition, allowing het erogeneous textual attributes to jointly affect the predicted mask. When the image and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.18370"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 How Useful Are Vision Foundation Model Features for Out-of-the-Box Disease Progression Prediction?</title>
+    <link href="https://arxiv.org/abs/2503.16842"/>
+    <id>urn:uuid:f47f8b1475c1b90e</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2503.16842v2 Announce Type: replace-cross Abstract: Medical vision foundation models have shown strong performance across a range of tasks, including medical image segmentation and registration. In this work, we investigate their potential for disease progression prediction, a clinically important and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2503.16842"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Semantic Compression via Adaptive Transform Coding</title>
+    <link href="https://arxiv.org/abs/2604.26492"/>
+    <id>urn:uuid:2e0099d235af7af1</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2604.26492v2 Announce Type: replace-cross Abstract: Visual data compression is shifting from human-centered reconstruction to machine-oriented representation coding. In this setting, an image is often mapped to a compact semantic embedding, which is then compressed and transmitted for downstream inference. We…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference, embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.26492"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Agentic-J: An AI Agent for Biological Microscopy Image Analysis</title>
+    <link href="https://arxiv.org/abs/2606.02080"/>
+    <id>urn:uuid:1f390d0d2a4946ff</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2606.02080v2 Announce Type: replace-cross Abstract: Biological image analysis increasingly demands integration across heterogeneous tools, programming environments, and domain knowledge that few researchers can command simultaneously. We present Agentic-J, a containerised, multi-agent AI assistant, primarily for…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.02080"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 Beyond APIs: Probing the Limits of MLLMs in Physical Tool Use</title>
+    <link href="https://arxiv.org/abs/2606.10803"/>
+    <id>urn:uuid:c006f1f962ccea0c</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2606.10803v2 Announce Type: replace-cross Abstract: Multimodal Large Language Models (MLLMs) excel at utilizing digital APIs and increasingly serve as the "brain" of embodied AI, instructing robots to interact with the physical world. In such embodied settings, a central capability is the use of physical tools,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: tool use&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.10803"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📄 When to Adapt: Multi-Signal Domain Shift Detection for Efficient Training-Free Adaptation in Open-Vocabulary Segmentation</title>
+    <link href="https://arxiv.org/abs/2609.37602"/>
+    <id>urn:uuid:a5e78d6d21c17ba7</id>
+    <updated>2026-12-16T05:00:00Z</updated>
+    <published>2026-12-16T05:00:00Z</published>
+    <category term="PAPER"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2609.37602v2 Announce Type: replace-cross Abstract: Robust and reliable perception is essential for autonomous robots operating in real-world environments, particularly in long-term missions where environmental conditions may change significantly over time. Although recent advances in Visual Foundation Models…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.37602"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>🚀 ggml-org/llama.cpp b13360 (pre)</title>
     <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13360"/>
     <id>urn:uuid:d73a8233cbdd54f0</id>
@@ -258,833 +1086,5 @@
     <published>2026-12-16T02:31:39Z</published>
     <category term="REPO"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub Trending — Python&lt;/p&gt;&lt;p&gt;A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent https://oraios.github.io/serena The IDE for Your Coding Agent Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to an IDE's capabilities, operating…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/oraios/serena"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 beenuar/AiSOC</title>
-    <link href="https://github.com/beenuar/AiSOC"/>
-    <id>urn:uuid:4e95b612626e432c</id>
-    <updated>2026-12-16T02:31:39Z</updated>
-    <published>2026-12-16T02:31:39Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub Trending — Python&lt;/p&gt;&lt;p&gt;Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. https://beenuar.github.io/AiSOC/ AiSOC An…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, llm, mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/beenuar/AiSOC"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 anthropics/claude-plugins-official</title>
-    <link href="https://github.com/anthropics/claude-plugins-official"/>
-    <id>urn:uuid:27a529bcd16d86aa</id>
-    <updated>2026-12-16T02:31:39Z</updated>
-    <published>2026-12-16T02:31:39Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub Trending — Python&lt;/p&gt;&lt;p&gt;Official, Anthropic-managed directory of high quality Claude Code Plugins. https://code.claude.com/docs/en/plugins Claude Plugins Important This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, anthropic, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-plugins-official"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 385 · HyunSeob/droidpod (Java)</title>
-    <link href="https://github.com/HyunSeob/droidpod"/>
-    <id>urn:uuid:eb859da1033997ec</id>
-    <updated>2026-12-16T02:22:32Z</updated>
-    <published>2026-12-16T02:22:32Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/HyunSeob/droidpod"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 314 · ConnectChats/ConnectChats (Go)</title>
-    <link href="https://github.com/ConnectChats/ConnectChats"/>
-    <id>urn:uuid:b6973520d14013c0</id>
-    <updated>2026-12-16T01:11:57Z</updated>
-    <published>2026-12-16T01:11:57Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, gemini, mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ConnectChats/ConnectChats"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ultralytics/ultralytics v8.4.240 — v8.4.240 - ultralytics 8.4.240 Release saved-video fix for the Platform SDK and recent training speedups (#27767)</title>
-    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.240"/>
-    <id>urn:uuid:f918e068681a4456</id>
-    <updated>2026-12-16T01:02:31Z</updated>
-    <published>2026-12-16T01:02:31Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary **Ultralytics 8.4.240 fixes saved-video predictions in the Platform SDK and improves training speed, inference reliability, and model compatibility.** ## 📊 Key Changes - 🎥 **Fixed saving predicted videos outside the inference loop.** Frames are now written inline when no inference-loop encoder is available, restoring `save=True` for Platform SDK cloud predictions. - ⚡ **Improved…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.240"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 How Deutsche Telekom turns conversation into connection</title>
-    <link href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
-    <id>urn:uuid:1547af384b7cda7c</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <published>2026-12-16T00:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 How Brex is testing Daybreak to speed up security reviews</title>
-    <link href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"/>
-    <id>urn:uuid:25ccf4e9a9b616f8</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <published>2026-12-16T00:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-    <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
-    <id>urn:uuid:1ff3c1d9ebfb5eb5</id>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <published>2026-12-16T00:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hugging Face Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://huggingface.co/blog/tokenizers-v1-release"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
-    <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"/>
-    <id>urn:uuid:8af9c100c2fdfe8e</id>
-    <updated>2026-12-15T23:54:07Z</updated>
-    <published>2026-12-15T23:54:07Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13358 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13358"/>
-    <id>urn:uuid:9ace44b912b2652f</id>
-    <updated>2026-12-15T23:19:42Z</updated>
-    <published>2026-12-15T23:19:42Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;mtmd : cast F32 K/V to F16 before attention permutation (#34737) * mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex * mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13358"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13357 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13357"/>
-    <id>urn:uuid:fbc6eae83c713a99</id>
-    <updated>2026-12-15T23:00:21Z</updated>
-    <published>2026-12-15T23:00:21Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805) Signed-off-by: ynankani **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13357/llama-b13357-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13357"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 datasette-agent-sandbox-sprites 0.1a0</title>
-    <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"/>
-    <id>urn:uuid:df74bd2c1a62a7bf</id>
-    <updated>2026-12-15T22:58:14Z</updated>
-    <published>2026-12-15T22:58:14Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 datasette-agent-sandbox 0.1a0</title>
-    <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"/>
-    <id>urn:uuid:a783570b2fa8184f</id>
-    <updated>2026-12-15T22:50:58Z</updated>
-    <published>2026-12-15T22:50:58Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13356 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13356"/>
-    <id>urn:uuid:6e706b3245057308</id>
-    <updated>2026-12-15T22:43:51Z</updated>
-    <published>2026-12-15T22:43:51Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ci : split SpacemiT cross-build workflow and enable PR triggers (#34763) * ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does not enable GGML_CPU_RISCV64_SPACEMIT.…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13356"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 datasette-secrets 0.3a1</title>
-    <link href="https://simonwillison.net/2026/Dec/15/datasette-secrets/"/>
-    <id>urn:uuid:10d3d1942d136c4d</id>
-    <updated>2026-12-15T22:27:05Z</updated>
-    <published>2026-12-15T22:27:05Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/datasette-secrets/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13355 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13355"/>
-    <id>urn:uuid:5da012c14a669748</id>
-    <updated>2026-12-15T22:25:14Z</updated>
-    <published>2026-12-15T22:25:14Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ggml-cpu : support quantized and asymmetric KV in tiled flash attention (#33664) Assisted-by: Antigravity (Gemini) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13355/llama-b13355-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13355"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13350 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13350"/>
-    <id>urn:uuid:0445e97ff0cd1552</id>
-    <updated>2026-12-15T21:54:37Z</updated>
-    <published>2026-12-15T21:54:37Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;rpc : erase the cached graphs on the server when a buffer is freed (#34669) * rpc : erase the cached graphs on the server when a buffer is freed Since #34054 the client forgets its graph uids on FREE_BUFFER, but the server only set the graph pointers of its cached entries to nullptr and kept the entries. The server cache then reached GRAPH_CACHE_MAX (1024) long before the client cache, evicted…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13350"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 anthropics/claude-code v2.1.348</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348"/>
-    <id>urn:uuid:0826874ed0e81b01</id>
-    <updated>2026-12-15T20:07:02Z</updated>
-    <published>2026-12-15T20:07:02Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it - Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p`…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Lyria 4: Evolving music generation into co-production</title>
-    <link href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"/>
-    <id>urn:uuid:4919146e15d7ff79</id>
-    <updated>2026-12-15T18:01:30Z</updated>
-    <published>2026-12-15T18:01:30Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Google DeepMind Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"/>
-    <id>urn:uuid:ffe3ee6bcb625fcf</id>
-    <updated>2026-12-15T18:00:53Z</updated>
-    <published>2026-12-15T18:00:53Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hugging Face Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 The judgement bubble</title>
-    <link href="https://openai.com/index/the-judgement-bubble"/>
-    <id>urn:uuid:3aa06c839e030c63</id>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/the-judgement-bubble"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Dynamic Weird Machine Programming</title>
-    <link href="https://openai.com/index/dynamic-weird-machine-programming"/>
-    <id>urn:uuid:1ee962f7584a2d85</id>
-    <updated>2026-12-15T18:00:00Z</updated>
-    <published>2026-12-15T18:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/dynamic-weird-machine-programming"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 langchain-ai/langgraph cli==0.5.2 — langgraph-cli==0.5.2</title>
-    <link href="https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2"/>
-    <id>urn:uuid:d915be8595ed592b</id>
-    <updated>2026-12-15T17:57:10Z</updated>
-    <published>2026-12-15T17:57:10Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Changes since cli==0.5.1 * release(cli): 0.5.2 (#10190) * fix(cli): patch minimatch in JavaScript examples (#10178) * chore(cli): add deprecation warning for`langgraph up` and billing notice (#10110)&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 How Gemini 4 is helping scientists accelerate their research</title>
-    <link href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"/>
-    <id>urn:uuid:418872be491bf385</id>
-    <updated>2026-12-15T17:53:30Z</updated>
-    <published>2026-12-15T17:53:30Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Google DeepMind Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 806 · hejingzhouai/geminidock (Python)</title>
-    <link href="https://github.com/hejingzhouai/geminidock"/>
-    <id>urn:uuid:96ee79e4a3bc5d57</id>
-    <updated>2026-12-15T17:30:56Z</updated>
-    <published>2026-12-15T17:30:56Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp;amp; CLI&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, gemini, mcp, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/hejingzhouai/geminidock"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</title>
-    <link href="https://jo3-l.dev/posts/chonky-sdk/"/>
-    <id>urn:uuid:a7997912d021bfd1</id>
-    <updated>2026-12-15T16:19:24Z</updated>
-    <published>2026-12-15T16:19:24Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 242 # Comments: 123&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: anthropic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://jo3-l.dev/posts/chonky-sdk/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Ask HN: How do I stop getting dumber</title>
-    <link href="https://simonwillison.net/2026/Dec/15/hn-50906511/"/>
-    <id>urn:uuid:0028983ce4ac2a45</id>
-    <updated>2026-12-15T15:58:40Z</updated>
-    <published>2026-12-15T15:58:40Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Simon Willison&lt;/p&gt;&lt;p&gt;My comment on Ask HN: How do I stop getting dumber Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on…&lt;/p&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/hn-50906511/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-    <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"/>
-    <id>urn:uuid:fe2033995dffc2e6</id>
-    <updated>2026-12-15T15:47:52Z</updated>
-    <published>2026-12-15T15:47:52Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hugging Face Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</title>
-    <link href="https://arxiv.org/abs/2612.19018"/>
-    <id>urn:uuid:d60dff76c71601d4</id>
-    <updated>2026-12-15T15:44:26Z</updated>
-    <published>2026-12-15T15:44:26Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 57 # Comments: 3&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19018"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Building Robust and Domain-Adapted Tabular Foundation Models</title>
-    <link href="https://huggingface.co/blog/ibm-research/rad-tfm"/>
-    <id>urn:uuid:f73240c2191bd5a6</id>
-    <updated>2026-12-15T15:13:08Z</updated>
-    <published>2026-12-15T15:13:08Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hugging Face Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://huggingface.co/blog/ibm-research/rad-tfm"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Go Contributions in the LLM Era</title>
-    <link href="https://go.dev/blog/llm-era"/>
-    <id>urn:uuid:e2a173477aa3258b</id>
-    <updated>2026-12-15T14:53:47Z</updated>
-    <published>2026-12-15T14:53:47Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 501 # Comments: 183&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://go.dev/blog/llm-era"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 langfuse/langfuse v4.99.0</title>
-    <link href="https://github.com/langfuse/langfuse/releases/tag/v4.99.0"/>
-    <id>urn:uuid:06dcec4085c03e3f</id>
-    <updated>2026-12-15T13:47:07Z</updated>
-    <published>2026-12-15T13:47:07Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's Changed * feat(authz): resolve authorization contexts for ephemeral credentials by @marksalpeter in https://github.com/langfuse/langfuse/pull/21782 * feat(rbac): resolve signed-in sessions through ContextResolver by @marksalpeter in https://github.com/langfuse/langfuse/pull/21901 * chore(pricing): add gpt-6.3-astra, remove retired gpt-5/o3 models by @langfuse-pr-automation[bot] in…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/langfuse/langfuse/releases/tag/v4.99.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 932 · aporiafox/AI-Xue (Typst)</title>
-    <link href="https://github.com/aporiafox/AI-Xue"/>
-    <id>urn:uuid:03cc619b6bef7a9d</id>
-    <updated>2026-12-15T13:31:22Z</updated>
-    <published>2026-12-15T13:31:22Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp;amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp;amp; scripts MIT.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/aporiafox/AI-Xue"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 koala73/worldmonitor</title>
-    <link href="https://github.com/koala73/worldmonitor"/>
-    <id>urn:uuid:d25c8260bdaa68fd</id>
-    <updated>2026-12-15T13:24:45Z</updated>
-    <published>2026-12-15T13:24:45Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub Trending — TypeScript&lt;/p&gt;&lt;p&gt;Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. https://www.worldmonitor.app World Monitor 简体中文 | 日本語 | Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/koala73/worldmonitor"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 MervinPraison/PraisonAI</title>
-    <link href="https://github.com/MervinPraison/PraisonAI"/>
-    <id>urn:uuid:ccc8d06baf226375</id>
-    <updated>2026-12-15T13:24:44Z</updated>
-    <published>2026-12-15T13:24:44Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub Trending — Python&lt;/p&gt;&lt;p&gt;Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. https://praison.ai PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agent framework&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MervinPraison/PraisonAI"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 49 · svetlovtech/capsa (Go)</title>
-    <link href="https://github.com/svetlovtech/capsa"/>
-    <id>urn:uuid:14b6b651a8aee20b</id>
-    <updated>2026-12-15T13:20:51Z</updated>
-    <published>2026-12-15T13:20:51Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/svetlovtech/capsa"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 77 · nanafy/memhole (TypeScript)</title>
-    <link href="https://github.com/nanafy/memhole"/>
-    <id>urn:uuid:d6ee395e2710af01</id>
-    <updated>2026-12-15T13:05:57Z</updated>
-    <published>2026-12-15T13:05:57Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Your agent knows everything you ever did with it. With receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/nanafy/memhole"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 249 · mirabase/mirabase (TypeScript)</title>
-    <link href="https://github.com/mirabase/mirabase"/>
-    <id>urn:uuid:199e1e52e58cbaa4</id>
-    <updated>2026-12-15T13:04:59Z</updated>
-    <published>2026-12-15T13:04:59Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/mirabase/mirabase"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 unslothai/unsloth v0.1.935-beta — DeepSeek-V4.1-Flash-1214 + New Menu</title>
-    <link href="https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta"/>
-    <id>urn:uuid:a1abf108dbc611ff</id>
-    <updated>2026-12-15T12:08:34Z</updated>
-    <published>2026-12-15T12:08:34Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Unsloth now supports **[DeepSeek-V4.1-Flash-1214](https://unsloth.ai/docs/models/deepseek-v4.1-flash)** fast inference with automatic MoE + engram offloading. We also have a redesigned composer `+` menu with search, custom ordering, and in-chat image generation. Also new: Assistants, multi-model group chats, Ideogram 4.6 dev, QAT distillation, DSpark drafters, and faster FLUX.3 Klein and…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13331 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13331"/>
-    <id>urn:uuid:ad4bb6ca68057806</id>
-    <updated>2026-12-15T11:34:32Z</updated>
-    <published>2026-12-15T11:34:32Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;rpc : add a single-op SUPPORTS_OP command (#34414) * rpc : add a single-op SUPPORTS_OP command ggml_backend_rpc_device_supports_op used to wrap the op in a one-node graph and send it with the graph-based command. That serialized the whole dependency tree of the op, while the server only needs the op and its srcs. Rename the graph-based command to SUPPORTS_OP_BATCH; it is still used to prefetch…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13331"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13327 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13327"/>
-    <id>urn:uuid:2670b4f0ae27e0f0</id>
-    <updated>2026-12-15T10:29:42Z</updated>
-    <published>2026-12-15T10:29:42Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;opencl : do not infer is_causal in ggml_cl_flash_attn_prefill_bin (#34756) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13327/llama-b13327-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13327"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 643 · mingzi206-gh/GemBridge (Python)</title>
-    <link href="https://github.com/mingzi206-gh/GemBridge"/>
-    <id>urn:uuid:9004fa133c4d4353</id>
-    <updated>2026-12-15T10:28:10Z</updated>
-    <published>2026-12-15T10:28:10Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, gemini, mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/mingzi206-gh/GemBridge"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Gemini Decision 2: A frontier decision model</title>
-    <link href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"/>
-    <id>urn:uuid:c7edb7426ad872a2</id>
-    <updated>2026-12-15T09:55:26Z</updated>
-    <published>2026-12-15T09:55:26Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Google DeepMind Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 daijro/camoufox v159.0-beta.49 (pre)</title>
-    <link href="https://github.com/daijro/camoucat/releases/tag/v159.0-beta.49"/>
-    <id>urn:uuid:0af075dc961b5520</id>
-    <updated>2026-12-15T09:13:01Z</updated>
-    <published>2026-12-15T09:13:01Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoucat/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoucat/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoucat/pull/988 * Ship…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/daijro/camoucat/releases/tag/v159.0-beta.49"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 How Meesho lets AI clear low-risk pull requests</title>
-    <link href="https://openai.com/business/customer-stories/meesho-code-review-codex"/>
-    <id>urn:uuid:031425d49eb961fb</id>
-    <updated>2026-12-15T08:00:00Z</updated>
-    <published>2026-12-15T08:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/business/customer-stories/meesho-code-review-codex"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 AI use is accelerating. So is the gap between companies.</title>
-    <link href="https://openai.com/index/enterprise-ai-in-2027"/>
-    <id>urn:uuid:69bda0c71a289395</id>
-    <updated>2026-12-15T06:00:00Z</updated>
-    <published>2026-12-15T06:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/enterprise-ai-in-2027"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 1876 · doorlessai/explainer-video (HTML)</title>
-    <link href="https://github.com/doorlessai/explainer-video"/>
-    <id>urn:uuid:6d796986afb20a01</id>
-    <updated>2026-12-15T05:30:46Z</updated>
-    <published>2026-12-15T05:30:46Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Recreate the visual styles of 100+ viral YouTube 3D &amp;amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp;amp; more) in pure Three.js &amp;amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp;amp; Cursor.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/doorlessai/explainer-video"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Image Detail Lets Models Read What a Table Would Say</title>
-    <link href="https://arxiv.org/abs/2612.19129"/>
-    <id>urn:uuid:4159d7e2e65497aa</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19129v1 Announce Type: new Abstract: A vision-language model can be presented with either a higher quality image or a reasoning prompt when answering a chart-related question. Both increase the computational cost of inference, so it is important to understand whether the reasoning can overcome any loss in…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19129"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Omni Referring Expression Segmentation for Earth Observation</title>
-    <link href="https://arxiv.org/abs/2612.19142"/>
-    <id>urn:uuid:ba0177d35ad027e6</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19142v1 Announce Type: new Abstract: Referring expression segmentation has shown promise as a unified interface for diverse Earth observation tasks. Yet this unification has primarily expanded task coverage, while target specification remains predominantly text-based. This leaves a gap between model…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19142"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Is One Direction Enough? Visual Embedding Rankability for Image Quality Assessment</title>
-    <link href="https://arxiv.org/abs/2612.19151"/>
-    <id>urn:uuid:f251c38606b8cb95</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19151v1 Announce Type: new Abstract: Image quality assessment (IQA) models are evaluated by how well their predicted scores correlate with human mean opinion scores (MOS). This evaluation does not quantify the extent to which their hidden representations are ordered by quality scores. We estimate a single…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19151"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 DIRA: An Agentic Feedback Loop for Earth Mapping</title>
-    <link href="https://arxiv.org/abs/2612.19155"/>
-    <id>urn:uuid:d9783abe9ba3fa98</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19155v1 Announce Type: new Abstract: Earth observation (EO) archives continue to grow rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for important applications like agriculture, urban planning, and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19155"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data</title>
-    <link href="https://arxiv.org/abs/2612.19165"/>
-    <id>urn:uuid:d82fd59dfb5fb0a6</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19165v1 Announce Type: new Abstract: Active fire detection from satellite imagery is critical for environmental monitoring, disaster response, and climate studies. However, existing methods suffer from the lack of interpretability in deep learning models and the rigidity of threshold-based methods,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation, satellite imagery&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19165"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models</title>
-    <link href="https://arxiv.org/abs/2612.19176"/>
-    <id>urn:uuid:b14c59be811447b2</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19176v1 Announce Type: new Abstract: Medical Large Vision-Language Models (Med-LVLMs) have demonstrated promising capabilities in medical image interpretation and clinical reasoning. However, limited visual grounding and overreliance on linguistic priors may lead to unsupported diagnostic inferences that…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19176"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities</title>
-    <link href="https://arxiv.org/abs/2612.19181"/>
-    <id>urn:uuid:32ba4ad088c56797</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19181v1 Announce Type: new Abstract: Characterizing cellular heterogeneity requires resolving the molecular phenotypes, morphology, and spatial organization of individual cells in diverse microscopy images. Precise cell segmentation is fundamental to these analyses, yet the scarcity and limited diversity of…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19181"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Anatomical relation graphs and certified relaxation for structure-consistent multi-class segmentation of tomographic images</title>
-    <link href="https://arxiv.org/abs/2612.19188"/>
-    <id>urn:uuid:5a7702fec4737344</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19188v1 Announce Type: new Abstract: Segmentations of CT and MRI used for volumetry and patient-specific modelling must respect relations between anatomical structures (inclusion, adjacency, separation, order) and topological requirements (connectivity, no cavities or tunnels). Deep networks reach high…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19188"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study</title>
-    <link href="https://arxiv.org/abs/2612.19190"/>
-    <id>urn:uuid:fb8d87197ea7fd9c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19190v1 Announce Type: new Abstract: Segmentation of tumours on cross-sectional imaging underpins volumetric response assessment, radiotherapy planning, and quantitative imaging research, yet automated algorithms see limited clinical adoption owing to narrow scope and lack of expert control. We benchmark…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19190"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation</title>
-    <link href="https://arxiv.org/abs/2612.19192"/>
-    <id>urn:uuid:d52b0e0a32bacd0e</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19192v1 Announce Type: new Abstract: The growing adoption of internally hosted large language models (LLMs) and vision-language models (VLMs) by healthcare institutions points towards a future in which institutionally maintained foundation models become standard clinical AI infrastructure. In this setting,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19192"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 MEATUS: Motion-compensated Ensemble Aggregation for Temporally Unified Segmentation of Purulence in Nasal Endoscopy</title>
-    <link href="https://arxiv.org/abs/2612.19193"/>
-    <id>urn:uuid:388467d2a8a282a6</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19193v1 Announce Type: new Abstract: Chronic rhinosinusitis (CRS) is a common inflammatory disorder of the nose and paranasal sinuses that substantially reduces quality of life. Nasal endoscopy allows clinicians to inspect the sinus drainage pathways for purulence, a visible sign of inflammation that can…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19193"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models</title>
-    <link href="https://arxiv.org/abs/2612.19218"/>
-    <id>urn:uuid:a31c085beaf3a578</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19218v1 Announce Type: new Abstract: Vision-language models (VLMs) remain unreliable on visually grounded physics reasoning in real-world media, and human-labelled physics supervision is expensive. We study whether synthetic simulator scenes alone can supply an effective training signal. We fine-tune…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tune&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19218"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Lessons Learnt and Quantified: Residual Connections, Similarity Losses and Cross-Modality Reuse</title>
-    <link href="https://arxiv.org/abs/2612.19311"/>
-    <id>urn:uuid:71fc47edcd5b63ca</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19311v1 Announce Type: new Abstract: Modular networks with known operators promise reuse across imaging modalities. Fu's full method uses a U-Net-type preprocessing net followed by Frangi-Net for vessel extraction. Treating the identity as a known operator, we relate residual gradient steps and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: u-net&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19311"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning</title>
-    <link href="https://arxiv.org/abs/2612.19398"/>
-    <id>urn:uuid:0bb88e24ad674509</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19398v1 Announce Type: new Abstract: Preparing instance-mask datasets from dense sticky-trap images requires reliable object boundaries and consistent class decisions. We present a candidate-first, human-in-the-loop workflow that connects SAM2 mask proposals, handcrafted and ResNet-derived features, XGBoost…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19398"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems</title>
-    <link href="https://arxiv.org/abs/2612.19433"/>
-    <id>urn:uuid:53a7343f2b492fb5</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19433v1 Announce Type: new Abstract: Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with text localization, and are…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: ocr&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19433"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 SEMix3D: Statistical-Energy Multiscale Mixing for Efficient 3D Medical Image Segmentation</title>
-    <link href="https://arxiv.org/abs/2612.19456"/>
-    <id>urn:uuid:993526889862b4b8</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19456v1 Announce Type: new Abstract: Accurate 3D medical image segmentation requires both fine boundary detail and context across a large volume. Capturing that context, however, can be costly. We present SEMix3D, a volumetric encoder-decoder built around the Statistical-Energy Multiscale Mixer (SEMix).…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19456"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Patch-Shuffle Counterfactual Distillation for Visual Reasoning</title>
-    <link href="https://arxiv.org/abs/2612.19506"/>
-    <id>urn:uuid:d0bd134a5855e95d</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19506v1 Announce Type: new Abstract: Multimodal on-policy distillation (OPD) provides fine-grained, token-level teacher guidance on student-generated reasoning responses. To target guidance that explicitly depends on visual evidence, previous methods contrast teacher predictions on original inputs against…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19506"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size</title>
-    <link href="https://arxiv.org/abs/2612.19554"/>
-    <id>urn:uuid:bbb10d1ce6d6e5ab</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19554v1 Announce Type: new Abstract: Purpose: Virtual imaging trials require virtual patient populations that replicate the anatomical and body-size variability found in real populations. Traditional human modeling relies on a time-consuming process involving scan acquisition, organ segmentation and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19554"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Mask First, Attribute Second: Training-free Joint Salient and Camouflaged Object Detection</title>
-    <link href="https://arxiv.org/abs/2612.19573"/>
-    <id>urn:uuid:32bec54dfc2030be</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19573v1 Announce Type: new Abstract: Joint salient and camouflaged object detection (JSCOD) aims to identify objects with distinct visual attributes using a unified model. However, existing methods typically rely on extensive annotations and require a predefined task during inference to activate…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19573"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding</title>
-    <link href="https://arxiv.org/abs/2612.19628"/>
-    <id>urn:uuid:8ba00e8c40a6209c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19628v1 Announce Type: new Abstract: Video content is highly redundant over time, yet existing Omni models encode frames uniformly, causing visual and audio token sequences to grow linearly with video length. This burdens the language-model context window and, in long-video inference, incurs substantial ViT…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference, context window&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19628"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings</title>
-    <link href="https://arxiv.org/abs/2612.19637"/>
-    <id>urn:uuid:02506c475e795adb</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19637v1 Announce Type: new Abstract: A single embedding that serves many face and body tasks suits settings such as driver monitoring, where one camera must read emotion, gaze, pose and action. Such an embedding is also biometric data. We measure how much identity a multitask face-and-body embedding…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19637"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Tailored Teaching: Parameter-Subset Optimization for Cross-Architecture Knowledge Distillation</title>
-    <link href="https://arxiv.org/abs/2612.19647"/>
-    <id>urn:uuid:95422b7a012592d4</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19647v1 Announce Type: new Abstract: Recent advances in cross-architecture knowledge distillation (CAKD) have primarily focused on what knowledge to transfer and where to align teacher and student representations. However, most methods still optimize the student as a single parameter set, implicitly…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19647"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation</title>
-    <link href="https://arxiv.org/abs/2612.19652"/>
-    <id>urn:uuid:38e7ad02cc63557b</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19652v1 Announce Type: new Abstract: Medical reasoning segmentation requires interpreting clinical queries and delineating corresponding image regions. Our analyses reveal limited linear decodability of spatial attributes from segmentation-token representations and show that continuous losses can decrease…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19652"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer</title>
-    <link href="https://arxiv.org/abs/2612.19728"/>
-    <id>urn:uuid:6a90d22f7a0cbe8c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19728v1 Announce Type: new Abstract: Vision Transformers (ViTs) have achieved remarkable success across a wide range of vision tasks. However, the quadratic computational complexity of self-attention with respect to the token number significantly limits their deployment in resource-constrained or real-time…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19728"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models</title>
-    <link href="https://arxiv.org/abs/2612.19733"/>
-    <id>urn:uuid:7040eb8fc19df0e0</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19733v1 Announce Type: new Abstract: Diffusion models achieve high-quality image and video generation, but their sequential denoising process requires repeated neural network evaluations, resulting in high inference latency. Training-free caching methods exploit redundancy between sampling steps by skipping…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19733"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution</title>
-    <link href="https://arxiv.org/abs/2612.19760"/>
-    <id>urn:uuid:126a3e60b02dc040</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19760v1 Announce Type: new Abstract: While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19760"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Understanding Cross-Modal Interaction in Multimodal Deep Learning: A Study in PET/CT Segmentation</title>
-    <link href="https://arxiv.org/abs/2612.19794"/>
-    <id>urn:uuid:66f629b2d2733b31</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19794v1 Announce Type: new Abstract: Multimodal models can improve by combining modalities, but this does not necessarily mean they learn cross-modal interactions: gains may instead come from adding independent, modality-specific evidence. Although this distinction has been studied in vision-language tasks,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19794"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 What Closes the Gap from PraNet to Polyp-PVT? A Controlled Study of Coarse-to-Fine Polyp Segmentation</title>
-    <link href="https://arxiv.org/abs/2612.19805"/>
-    <id>urn:uuid:07eaaa2f63638343</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19805v1 Announce Type: new Abstract: Polyp-PVT outperforms PraNet by a wide margin on unseen colonoscopy datasets, but it changes the encoder, the decoder and the training recipe at once, so it is unclear what actually closes the gap. We answer this question by retraining both models on one split, scoring…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19805"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 LesionParse: Learning 3D Lesion Segmentation from Masks and Routine Radiology Reports through Visual Understanding</title>
-    <link href="https://arxiv.org/abs/2612.19815"/>
-    <id>urn:uuid:568f1208936f78f7</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19815v1 Announce Type: new Abstract: Delineating lesions in 3D CT underpins cancer staging and treatment monitoring, but models generally learn this task from annotated voxel masks, which are costly and teach models where lesions are without necessarily teaching them what they represent. In contrast,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19815"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 NaCo: Visual Context Compression for Native MLLMs via Atomic Cluster--Singleton Coverage</title>
-    <link href="https://arxiv.org/abs/2612.19903"/>
-    <id>urn:uuid:2bcc66fcad0ece93</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19903v1 Announce Type: new Abstract: Visual context compression is essential for efficient inference in multimodal large language models (MLLMs). However, existing methods are designed for adapter-based MLLMs and rely on stage-specific signals: encoder class-token attention, a learned projector, or shallow…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19903"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Relative Pose and Shift from a Single Affine Correspondence and Monodepth</title>
-    <link href="https://arxiv.org/abs/2612.19920"/>
-    <id>urn:uuid:81d0c2578bcda95c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19920v1 Announce Type: new Abstract: Estimating the relative pose of two cameras is a fundamental problem in computer vision. It is usually solved inside RANSAC, whose iteration count grows exponentially with the sample size, making smaller samples valuable. The calibrated problem requires five point…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19920"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</title>
-    <link href="https://arxiv.org/abs/2612.19935"/>
-    <id>urn:uuid:d074dde48cc7908e</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.19935v1 Announce Type: new Abstract: Audio-visual segmentation (AVS) requires precise pixel-level localization of sounding objects. The emerging vision-centric paradigm improves boundary delineation but remains dependent on static visual saliency, causing salient yet silent objects to be segmented without…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.19935"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation</title>
-    <link href="https://arxiv.org/abs/2612.20098"/>
-    <id>urn:uuid:5dfe6ae39c5acc4c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20098v1 Announce Type: new Abstract: Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20098"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models</title>
-    <link href="https://arxiv.org/abs/2612.20204"/>
-    <id>urn:uuid:17d01b6b49d23c85</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20204v1 Announce Type: new Abstract: A small low-rank correction added to a low-bit vision-language model (VLM) can repair only part of its quantization error. We ask which error directions such a limited correction budget should repair to preserve the answers of the full-precision (FP16) teacher. Starting…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: quantization&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20204"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Curriculum label distribution learning for imbalanced medical image segmentation</title>
-    <link href="https://arxiv.org/abs/2612.20241"/>
-    <id>urn:uuid:42b64cfcb3680779</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20241v1 Announce Type: new Abstract: Label distribution learning (LDL) has the potential to resolve boundary ambiguity in semantic segmentation tasks. However, existing LDL-based segmentation methods suffer from severe label distribution imbalance: the ambiguous label distributions contain a small fraction…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20241"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 A Latte of Physics: Predicting Latte Art from Novel Pouring Motions</title>
-    <link href="https://arxiv.org/abs/2612.20274"/>
-    <id>urn:uuid:83eb412640ecb233</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20274v1 Announce Type: new Abstract: A longstanding goal in computer vision is to build predictive models of the physical world from limited visual observations. Despite progress in reproducing observed dynamics, existing vision-based predictive models often struggle to predict the outcomes of novel…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20274"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 GeoBanana: Unified Generative Learning for Remote Sensing Perception</title>
-    <link href="https://arxiv.org/abs/2612.20380"/>
-    <id>urn:uuid:f3a4bcbf64182b2c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20380v1 Announce Type: new Abstract: Remote sensing perception spans individual objects, extended land-cover regions, continuous geometry, and spatial localization. Unifying these predictions offers an opportunity for annotations at different spatial granularities to jointly train a common predictor and for…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20380"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Harnessing VLM for Enhanced Face Clustering on Connection Discovery</title>
-    <link href="https://arxiv.org/abs/2612.20409"/>
-    <id>urn:uuid:fc7768bd04ebf7fa</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20409v1 Announce Type: new Abstract: Face clustering remains a fundamental yet challenging task in computer vision, often suffering from errors such as false merges due to variations in pose, lighting, occlusion, and expression. Without properly clustered faces, applications, such as connection discovery…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20409"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 MIGPruner: Exploring Adaptive Visual Token Allocation via Marginal Information Gain for Efficient MLLMs</title>
-    <link href="https://arxiv.org/abs/2612.20431"/>
-    <id>urn:uuid:fd0ad86f43ad1d7b</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20431v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) encode images into hundreds or thousands of visual tokens, incurring substantial computational and memory overhead. Pruning visual tokens before the LLM reduces cost across the entire language backbone, yet static budgets struggle…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20431"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 A calibrated mirror contrast-to-noise ratio localizes intracranial hemorrhage on non-contrast CT without labels or fine-tuning</title>
-    <link href="https://arxiv.org/abs/2612.20688"/>
-    <id>urn:uuid:e45c368d8710fed0</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20688v1 Announce Type: new Abstract: Background. Lesion localization on non-contrast head CT (NCCT) requires models trained on pixel or box labels, and medical vision-language models place their boxes poorly. Purpose. To test whether the contralateral hemisphere and the size dependence of CT noise suffice…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20688"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 TAPe for Video Scene Segmentation: A Controlled Comparison with Classical Encodings and Pretrained Vision Models under a Fixed HDBSCAN Protocol</title>
-    <link href="https://arxiv.org/abs/2612.20703"/>
-    <id>urn:uuid:fc45230d27aa9626</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20703v1 Announce Type: new Abstract: Detecting scene boundaries in video is a long-standing problem in video coding and video indexing. We study how the choice of frame representation affects unsupervised scene segmentation when everything else is held fixed. We encode the same film fragment (an episode of…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20703"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Domain-Specific Robustness Evaluation of Vision-Language Models</title>
-    <link href="https://arxiv.org/abs/2612.20727"/>
-    <id>urn:uuid:81de914d1f0256bd</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20727v1 Announce Type: new Abstract: Robustness evaluation of computer vision and vision-language models (VLMs) remains a critical challenge, particularly when models are deployed in domain-specific settings that differ significantly from their training distributions. While existing benchmarks target…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20727"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 DBOD: Drift-Budgeted Source-Free Few-Shot Object Detection</title>
-    <link href="https://arxiv.org/abs/2612.20793"/>
-    <id>urn:uuid:ff899c849dce47bb</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20793v1 Announce Type: new Abstract: This paper studies source-free few-shot object detection: extending a pre-trained object detector to new object classes from a handful of examples, while its pre-training data can no longer be accessed. Fine-tuning on the few new examples can erode what the detector has…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20793"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding</title>
-    <link href="https://arxiv.org/abs/2612.20919"/>
-    <id>urn:uuid:a85f552db679a48c</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20919v1 Announce Type: new Abstract: Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly comparable: differences in sensing…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: remote sensing&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20919"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 DiCa: Displacement-Guided Caching for Multimodal Flow Editing</title>
-    <link href="https://arxiv.org/abs/2612.20972"/>
-    <id>urn:uuid:b565969e38ad8b48</id>
-    <updated>2026-12-15T05:00:00Z</updated>
-    <published>2026-12-15T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20972v1 Announce Type: new Abstract: Training-free flow editing modifies images, videos, and 3D assets from human instructions without model finetuning. Despite its flexibility, simultaneously evaluating coupled source and target trajectories requires substantial computational overhead. While…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: finetuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20972"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
