@@ -1,5 +1,25 @@
 {
  "seen": [
+  "fa78c96c96b6becd",
+  "033673d93afab129",
+  "09778560526cbd6b",
+  "cfa7509be2575acc",
+  "a324b35db27f7178",
+  "d0cf668b38790fd8",
+  "b7dda53f24e43459",
+  "91d111f3a78e8918",
+  "6b6cdc3cd5c07dea",
+  "ed1b484b3cb812d0",
+  "dca219fb4a0104e0",
+  "73a13cb2086fb48b",
+  "ed1bc49436ce52cf",
+  "99899c0717e5ac3a",
+  "f30cb6133665b129",
+  "25e51bf2f2b14ead",
+  "9f3f876b62ea889a",
+  "260a0e43cc23e6f4",
+  "23edde84cf885ccf",
+  "8bb493595d544819",
   "592fadac464fc8be",
   "099c95918632b208",
   "6450ce2b2e286244",
@@ -13,6 +33,9 @@
   "eb859da1033997ec",
   "b6973520d14013c0",
   "f918e068681a4456",
+  "1547af384b7cda7c",
+  "25ccf4e9a9b616f8",
+  "1ff3c1d9ebfb5eb5",
   "8af9c100c2fdfe8e",
   "9ace44b912b2652f",
   "fbc6eae83c713a99",
@@ -30,9 +53,12 @@
   "d915be8595ed592b",
   "418872be491bf385",
   "96ee79e4a3bc5d57",
+  "a7997912d021bfd1",
   "0028983ce4ac2a45",
   "fe2033995dffc2e6",
+  "d60dff76c71601d4",
   "f73240c2191bd5a6",
+  "e2a173477aa3258b",
   "06dcec4085c03e3f",
   "03cc619b6bef7a9d",
   "d25c8260bdaa68fd",
@@ -93,35 +119,258 @@
   "81de914d1f0256bd",
   "ff899c849dce47bb",
   "a85f552db679a48c",
-  "b565969e38ad8b48",
-  "12b7c847e6aecd47",
-  "0bd460a04c609df1",
-  "20f9c8b3f26568b9",
-  "ffe6df3100cbdf09",
-  "2ff1f7f376f7f436",
-  "8a41cacec99fc8e7",
-  "549b803790e3cae8",
-  "bc49fc0aee9f1def",
-  "4c49da10c2e28fed",
-  "623aba652c37d771",
-  "d29a2424d6ec85b1",
-  "fb3e42ee58da09ee",
-  "57e4efb66bfb12fd",
-  "bd9256069ee0e0a9",
-  "953c4bd3b4941ba6",
-  "1c85e170b7db4094",
-  "b7b5197d67e0b620",
-  "19ceae61c8d8369f",
-  "4b22eeba6fac28eb",
-  "be1ed7d3b09c03ec",
-  "747c9a31978b2dda",
-  "7624c1500854a0a4",
-  "d72ac06c3523e127",
-  "7f07066bf2773af3",
-  "15c850d108e3e46f",
-  "30677a82ccd215ff"
+  "b565969e38ad8b48"
  ],
  "items": [
+  {
+   "uid": "fa78c96c96b6becd",
+   "title": "surrealdb/surrealdb",
+   "url": "https://github.com/surrealdb/surrealdb",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-16T17:27:58.080765+00:00",
+   "summary": "A scalable, distributed, collaborative, document-graph database, for the realtime web https://surrealdb.com What is SurrealDB? SurrealDB is a multi-model database built in Rust designed to unify multiple data models into a single engine. SurrealDB combines document, graph, relational, time-series, geospatial and…",
+   "matched": [
+    "geospatial"
+   ]
+  },
+  {
+   "uid": "033673d93afab129",
+   "title": "t8y2/dbx",
+   "url": "https://github.com/t8y2/dbx",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-16T17:27:58.075040+00:00",
+   "summary": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 https://dbxio.com…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "09778560526cbd6b",
+   "title": "promptfoo/promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-16T17:27:57.865640+00:00",
+   "summary": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic. https://promptfoo.dev Promptfoo: LLM evals red teaming promptfoo…",
+   "matched": [
+    "claude",
+    "anthropic",
+    "gemini",
+    "deepseek",
+    "llm"
+   ]
+  },
+  {
+   "uid": "cfa7509be2575acc",
+   "title": "sqfcyily/deva",
+   "url": "https://github.com/sqfcyily/deva",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-16T17:27:57.862387+00:00",
+   "summary": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。 https://deva.chat 简体中文 | English Deva 一个对话，带起一支 AI 团队 下载 · 模型破甲 · 成员协作 · 功能 · 快速开始 · 工作方式 · 工具参考 · 安全模型 · 从源码构建 Deva 是运行在本机的桌面 AI Agent，以对话为唯一入口。交代一个目标，角色即可从调研、动手到交付独立完成；工作需要分工时，主角色在当前对话中添加成员并行处理，完成后汇总交付。角色、定时任务、技能、MCP 服务与工作区挂载均可在对话中发起，经确认后生效。全部数据保存在本机。…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "a324b35db27f7178",
+   "title": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-16T17:27:57.688110+00:00",
+   "summary": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork Knowledge Work Plugins Important This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at…",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "d0cf668b38790fd8",
+   "title": "wshobson/agents",
+   "url": "https://github.com/wshobson/agents",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-16T17:27:57.686319+00:00",
+   "summary": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. https://sethhobson.com Plugins, agents, and skills for AI coding tools New: A deterministic judge…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "b7dda53f24e43459",
+   "title": "jamwithai/production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-16T17:27:57.682286+00:00",
+   "summary": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation) 📖 About This Course This is a…",
+   "matched": [
+    "rag",
+    "agentic"
+   ]
+  },
+  {
+   "uid": "91d111f3a78e8918",
+   "title": "⭐ 2122 · saadkamal/opensky (JavaScript)",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-16T17:26:54+00:00",
+   "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "matched": [
+    "gemini"
+   ]
+  },
+  {
+   "uid": "6b6cdc3cd5c07dea",
+   "title": "langchain-ai/langgraph checkpoint==4.4.1 — langgraph-checkpoint==4.4.1",
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T17:15:24+00:00",
+   "summary": "Changes since checkpoint==4.4.0 * release(checkpoint): 4.4.1 (#10207) * fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ed1b484b3cb812d0",
+   "title": "anthropics/anthropic-sdk-python v2.22.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T16:42:17+00:00",
+   "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "dca219fb4a0104e0",
+   "title": "ggml-org/llama.cpp b13378 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13378",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T16:34:33+00:00",
+   "summary": "tests: read the disk cache log as UTF-8 and order the files (#34907) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the oldest one depends on the directory order and the wrong file is evicted. Give the first file an older time. **Website:** -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "73a13cb2086fb48b",
+   "title": "ggml-org/llama.cpp b13377 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13377",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T16:19:27+00:00",
+   "summary": "server : fix stringop-overflow warning in d1_number_groups (#34908) toks holds exactly one token at this point, so build the group from it instead of copying the vector. GCC 13 and 14 also analyze the multi-element copy path and report a false overflow. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ed1bc49436ce52cf",
+   "title": "ultralytics/ultralytics v8.4.242 — v8.4.242 - Ultralytics 8.4.242 PyTorch 2.16 compatibility (#27783)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.242",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T16:09:23+00:00",
+   "summary": "## 🌟 Summary Ultralytics 8.4.242 restores key CLIP and model-export workflows with PyTorch 2.16—without changing model architectures. ## 📊 Key Changes - **CLIP loading:** Updated how CLIP weights are loaded, supporting downloaded TorchScript archives and local state dictionaries. - **NCNN export:** Updated the PNNX tracing and conversion flow. Intermediate files now stay in a temporary directory,…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "99899c0717e5ac3a",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind Blog",
+   "category": "news",
+   "published": "2026-12-16T16:00:35+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f30cb6133665b129",
+   "title": "⭐ 745 · lymvista/DeskDive (Rust)",
+   "url": "https://github.com/lymvista/DeskDive",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-16T15:58:54+00:00",
+   "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "matched": [
+    "gemini",
+    "deepseek",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "25e51bf2f2b14ead",
+   "title": "ggml-org/llama.cpp b13375 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13375",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T15:30:15+00:00",
+   "summary": "vulkan : keep copy sources valid across device transfers (#34489) Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer. Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9f3f876b62ea889a",
+   "title": "ultralytics/ultralytics v8.4.241 — v8.4.241 - Ultralytics 8.4.241 faster batched prediction and compact SVG training and validation plots (#27777)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.241",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T14:28:34+00:00",
+   "summary": "## 🌟 Summary **Ultralytics 8.4.241 makes batched prediction and validation plotting more efficient, switches training and validation charts to SVG, and reduces optional dependencies—without changing model architectures or weights.** ## 📊 Key Changes - **Faster batched prediction:** Checks candidate counts after the existing NMS cap before importing torchvision. The NMS threshold, kernels, and…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "260a0e43cc23e6f4",
+   "title": "ggml-org/llama.cpp b13373 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13373",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T13:15:57+00:00",
+   "summary": "tests: skip the non-host MoE cache when the device cannot run it (#34829) Experts outside host memory have no fallback without the MoE cache, so the context creation throws when the device rejects MUL_MAT_ID on a view of the cache bank, as Hexagon does. Report the config as SKIP instead. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "23edde84cf885ccf",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-12-16T12:20:44+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8bb493595d544819",
+   "title": "ggml-org/llama.cpp v1.2.0",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T10:52:54+00:00",
+   "summary": "## Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target, adds `llama-server` service mode with a…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "592fadac464fc8be",
    "title": "heygen-com/hyperframes",
@@ -282,6 +531,42 @@
    "category": "release",
    "published": "2026-12-16T01:02:31+00:00",
    "summary": "## 🌟 Summary **Ultralytics 8.4.240 fixes saved-video predictions in the Platform SDK and improves training speed, inference reliability, and model compatibility.** ## 📊 Key Changes - 🎥 **Fixed saving predicted videos outside the inference loop.** Frames are now written inline when no inference-loop encoder is available, restoring `save=True` for Platform SDK cloud predictions. - ⚡ **Improved…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1547af384b7cda7c",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "25ccf4e9a9b616f8",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1ff3c1d9ebfb5eb5",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face Blog",
+   "category": "news",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "",
    "matched": [
     "*"
    ]
@@ -494,6 +779,18 @@
    ]
   },
   {
+   "uid": "a7997912d021bfd1",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-15T16:19:24+00:00",
+   "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 242 # Comments: 123",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
    "uid": "0028983ce4ac2a45",
    "title": "Ask HN: How do I stop getting dumber",
    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
@@ -518,6 +815,18 @@
    ]
   },
   {
+   "uid": "d60dff76c71601d4",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-15T15:44:26+00:00",
+   "summary": "Article URL: https://arxiv.org/abs/2612.19018 Comments URL: https://news.ycombinator.com/item?id=50906326 Points: 57 # Comments: 3",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
    "uid": "f73240c2191bd5a6",
    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
@@ -527,6 +836,18 @@
    "summary": "",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "e2a173477aa3258b",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-15T14:53:47+00:00",
+   "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 501 # Comments: 183",
+   "matched": [
+    "llm"
    ]
   },
   {
@@ -1267,320 +1588,7 @@
    "matched": [
     "finetuning"
    ]
-  },
-  {
-   "uid": "12b7c847e6aecd47",
-   "title": "ReGen: Agentic Video World Modeling with Synergized Reasoning and Generation",
-   "url": "https://arxiv.org/abs/2612.21024",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21024v1 Announce Type: new Abstract: Video world models aim to simulate environmental dynamics under interaction. However, most existing approaches entangle transition reasoning with pixel-level generation within a single model, thereby limiting narrative continuity and long-horizon coherence. We…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "0bd460a04c609df1",
-   "title": "One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.21026",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21026v1 Announce Type: new Abstract: Action-chunk vision-language-action (VLA) models predict multiple future actions per inference, yet dense visual tokens remain costly during closed-loop control. Existing pruning methods typically select a shared token set based on global or aggregate relevance,…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "20f9c8b3f26568b9",
-   "title": "SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation",
-   "url": "https://arxiv.org/abs/2612.21270",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21270v1 Announce Type: new Abstract: Feed-forward 3D Gaussian reconstruction has shown remarkable success by enabling rapid scene reconstruction through the direct prediction of fixed number of Gaussian primitives. Yet the resulting representations scale with the number of input views rather than the…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "ffe6df3100cbdf09",
-   "title": "VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation",
-   "url": "https://arxiv.org/abs/2612.21345",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21345v1 Announce Type: new Abstract: How can we accurately quantize a reusable Vision-Language Encoder (VLE) model? VLEs are image encoders in CLIP-like dual-encoder frameworks trained on paired image-text data, which commonly adopt ViT architectures. Unlike task-specific models, a VLE is reusable across…",
-   "matched": [
-    "quantization"
-   ]
-  },
-  {
-   "uid": "2ff1f7f376f7f436",
-   "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.21380",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21380v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "8a41cacec99fc8e7",
-   "title": "Lost in Translation: Bridging What and Where in Reasoning Segmentation",
-   "url": "https://arxiv.org/abs/2612.21425",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21425v1 Announce Type: new Abstract: Recent reasoning segmentation methods combine multimodal large language models (MLLMs) with promptable segmenters. However, their reasoners often lack direct supervision for query-relevant attributes and relations, while their segmenters can be misled by imprecise box…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "549b803790e3cae8",
-   "title": "Agentic-DocVQA: From Tool Use to Reliable and Evidence-Grounded DocVQA",
-   "url": "https://arxiv.org/abs/2612.21446",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21446v1 Announce Type: new Abstract: Document Visual Question Answering (DocVQA) requires multimodal large language models (MLLMs) to locate and reason over information distributed across document pages and heterogeneous visual elements, including text, tables, charts, and figures. Despite recent advances,…",
-   "matched": [
-    "agentic",
-    "tool use"
-   ]
-  },
-  {
-   "uid": "bc49fc0aee9f1def",
-   "title": "Ontology-Guided Memory for Consequence-Aware Visual Task Planning",
-   "url": "https://arxiv.org/abs/2612.21501",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21501v1 Announce Type: new Abstract: Agentic systems are increasingly used across diverse applications. Among them, memory-augmented agents can retrieve relevant past experience to guide subsequent decisions, yet recalling knowledge and experience does not ensure reliable reasoning about action…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "4c49da10c2e28fed",
-   "title": "One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models",
-   "url": "https://arxiv.org/abs/2612.21623",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21623v1 Announce Type: new Abstract: On-policy distillation (OPD) improves small vision-language models (VLMs) on multimodal reasoning by scoring student-generated rollouts, and visual OPD methods further contrast original and degraded views to upweight visually critical tokens. However, both paradigms…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "623aba652c37d771",
-   "title": "Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation",
-   "url": "https://arxiv.org/abs/2612.21705",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21705v1 Announce Type: new Abstract: Open-vocabulary segmentation (OVS) assigns semantic labels to pixels beyond categories fixed during training. Although retrieval-based OVS improves query-specific adaptation with pixel-annotated examples, treating retrieved support as complete supervision can suppress…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "d29a2424d6ec85b1",
-   "title": "CLUE-ReID: Benchmarking Investigative Person Re-Identification with Agentic Deep Search",
-   "url": "https://arxiv.org/abs/2612.21718",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21718v1 Announce Type: new Abstract: Person Re-Identification (ReID) plays a vital role in intelligent surveillance by matching individuals across non-overlapping cameras. However, existing paradigms typically assume that targets can be directly specified via visual descriptions or progressively clarified…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "fb3e42ee58da09ee",
-   "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion",
-   "url": "https://arxiv.org/abs/2612.21763",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21763v1 Announce Type: new Abstract: Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially varying blur, elevation errors,…",
-   "matched": [
-    "remote sensing"
-   ]
-  },
-  {
-   "uid": "57e4efb66bfb12fd",
-   "title": "Aligning Box Coordinates with Geometry for Generative Oriented Object Detection",
-   "url": "https://arxiv.org/abs/2612.21767",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21767v1 Announce Type: new Abstract: Recent studies have explored new generative formulations of object detection based on diffusion or Flow Matching (FM), offering notable flexibility during inference. However, when extended to oriented object detection, diffusion- and FM-based detectors exhibit limited…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "bd9256069ee0e0a9",
-   "title": "Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling",
-   "url": "https://arxiv.org/abs/2612.21802",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21802v1 Announce Type: new Abstract: Long-form audiovisual storytelling requires generated shots to convey the actions and dialogue that later events depend on. When a shot omits such information, the agent must decide how to revise the current shot and whether to adapt the remaining story plan. We present…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "953c4bd3b4941ba6",
-   "title": "Countering Unauthorized Inpainting: Generating Unlearnable Examples Against Personalized Diffusion Inpainting",
-   "url": "https://arxiv.org/abs/2612.21817",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21817v1 Announce Type: new Abstract: Diffusion inpainting enables localized image reconstruction, while personalized fine-tuning allows binding a specific subject from a few reference images. Their combination introduces a new privacy risk, where an adversary exploits public personal images to synthesize…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "1c85e170b7db4094",
-   "title": "GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency",
-   "url": "https://arxiv.org/abs/2612.21923",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21923v1 Announce Type: new Abstract: Layout-conditioned remote sensing image generation synthesizes scenes with specified object categories, locations, and orientations, requiring consistency in both object shape and surrounding shadows. Geometry determines object form, whereas shadows connect objects to…",
-   "matched": [
-    "remote sensing"
-   ]
-  },
-  {
-   "uid": "b7b5197d67e0b620",
-   "title": "Swin-TransKalman: a Kalman-filter decoder for abdominal multi-organ segmentation in CT",
-   "url": "https://arxiv.org/abs/2612.21940",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.21940v1 Announce Type: new Abstract: U-shaped segmentation networks merge encoder skip features into the decoder by concatenation, without estimating how reliable each source is. We propose Swin-TransKalman (Swin-TK), which replaces the five concatenation blocks of the SwinUNETR decoder with Kalman-filter…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "19ceae61c8d8369f",
-   "title": "SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation",
-   "url": "https://arxiv.org/abs/2612.22110",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22110v1 Announce Type: new Abstract: Video diffusion models (VDMs) have achieved remarkable progress in generating high-quality videos, but the quadratic cost of attention over long spatiotemporal sequences limits inference efficiency. Sparse attention methods reduce this cost by skipping less important…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "4b22eeba6fac28eb",
-   "title": "Med-SeNaTra: Content-Adaptive Grouping for Generalizable Medical Image Segmentation",
-   "url": "https://arxiv.org/abs/2612.22310",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22310v1 Announce Type: new Abstract: Accurate delineation of anatomical boundaries is critical in medical image segmentation, yet most segmentation architectures progressively downsample features on a fixed spatial grid and rely on a decoder to recover fine spatial detail. Native Segmentation Vision…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "be1ed7d3b09c03ec",
-   "title": "CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation",
-   "url": "https://arxiv.org/abs/2612.22325",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22325v1 Announce Type: new Abstract: Achieving robust pixel-level crack segmentation with limited annotated multimodal data and low computational cost remains challenging in structural inspection. Existing semi-supervised methods propagate pseudo labels from a single fused prediction, making them vulnerable…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "747c9a31978b2dda",
-   "title": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.22363",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22363v1 Announce Type: new Abstract: Robotic manipulation with vision-language-action (VLA) models requires efficient inference over multimodal inputs, yet processing dense visual tokens increases computational cost. Existing training-free pruning methods often rely on model-internal computations, such as…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "7624c1500854a0a4",
-   "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
-   "url": "https://arxiv.org/abs/2612.22376",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22376v1 Announce Type: new Abstract: Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral patterns present in multispectral data.…",
-   "matched": [
-    "satellite imagery"
-   ]
-  },
-  {
-   "uid": "d72ac06c3523e127",
-   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-   "url": "https://arxiv.org/abs/2612.22396",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22396v1 Announce Type: new Abstract: Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "7f07066bf2773af3",
-   "title": "CLASP: Lightly Annotated Support Collages for Insulator Segmentation",
-   "url": "https://arxiv.org/abs/2612.22481",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22481v1 Announce Type: new Abstract: Power utility inspection campaigns generate large volumes of imagery, placing a substantial workload on experts responsible for defect assessment and maintenance prioritization. This motivates AI-assisted inspection methods that can support defect recognition while…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "15c850d108e3e46f",
-   "title": "Scene by Scene: A Dataset and Novel Multimodal Models for Movie Scene Segmentation",
-   "url": "https://arxiv.org/abs/2612.22523",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22523v1 Announce Type: new Abstract: Scene segmentation, the task of partitioning a movie into coherent narrative units, is an important step in film analysis and benefits various downstream tasks. However, existing datasets for training and evaluating scene segmentation are limited in scale and often…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "30677a82ccd215ff",
-   "title": "HOIster: Subject-conditioned Transferable Embedding Reasoning for Open-Vocabulary HOI Detection",
-   "url": "https://arxiv.org/abs/2612.22541",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22541v1 Announce Type: new Abstract: Open-vocabulary Human-Object Interaction (OV-HOI) detection localises people and interaction targets while recognising interactions beyond those seen during training. Existing approaches are typically evaluated within one dataset and model complete verb-object couples as…",
-   "matched": [
-    "embedding"
-   ]
   }
  ],
- "last_run": "2026-12-16T08:07:40.146771+00:00"
+ "last_run": "2026-12-16T17:28:11.889208+00:00"
 }
