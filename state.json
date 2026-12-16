@@ -1,5 +1,12 @@
 {
  "seen": [
+  "592fadac464fc8be",
+  "099c95918632b208",
+  "6450ce2b2e286244",
+  "a5094aabeee9d80b",
+  "874e8a6682f690f7",
+  "d73a8233cbdd54f0",
+  "a02b83d21e7158de",
   "1f7c82e0379fc25b",
   "4e95b612626e432c",
   "27a529bcd16d86aa",
@@ -112,16 +119,95 @@
   "d72ac06c3523e127",
   "7f07066bf2773af3",
   "15c850d108e3e46f",
-  "30677a82ccd215ff",
-  "5492c40e363da06c",
-  "38e5a6140f98a189",
-  "0d86785d39a206ac",
-  "9c70da08faf38c21",
-  "74d6711d89765545",
-  "bcfeb65d83e91508",
-  "573e8a05b14d87d2"
+  "30677a82ccd215ff"
  ],
  "items": [
+  {
+   "uid": "592fadac464fc8be",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-16T08:07:23.807484+00:00",
+   "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. https://hyperframes.studio The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart · Showcase ·…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "099c95918632b208",
+   "title": "VectifyAI/PageIndex",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-16T08:07:23.341389+00:00",
+   "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG https://pageindex.ai PageIndex: Vectorless, Reasoning-based RAG Reasoning-based RAG ◦ No Vector DB, No Chunking ◦ Context-Aware Retrieval ◦ Reads Like a Human 🌐 Website • ☁️ Cloud • 📖 Docs • 📝 Blog • ✉️ Contact Updates [Dec '26] Page Split API splits a…",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "6450ce2b2e286244",
+   "title": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-16T08:07:23.333018+00:00",
+   "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Quick Start · Providers ·…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "a5094aabeee9d80b",
+   "title": "ggml-org/llama.cpp b13361 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T06:00:33+00:00",
+   "summary": "cuda : fuse a BF16 residual into MMVQ/MMVF (#33381) * cuda : fuse a BF16 residual into MMVQ/MMVF * cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13361/llama-b13361-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "874e8a6682f690f7",
+   "title": "datasette 1.0a49",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-16T05:30:37+00:00",
+   "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d73a8233cbdd54f0",
+   "title": "ggml-org/llama.cpp b13360 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T04:34:03+00:00",
+   "summary": "sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core (#32733) Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13360/llama-b13360-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "a02b83d21e7158de",
+   "title": "ggml-org/llama.cpp b13359 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-16T04:04:54+00:00",
+   "summary": "sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 (#34435) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13359/llama-b13359-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "1f7c82e0379fc25b",
    "title": "oraios/serena",
@@ -1494,92 +1580,7 @@
    "matched": [
     "embedding"
    ]
-  },
-  {
-   "uid": "5492c40e363da06c",
-   "title": "YoDAN: Non-autoregressive Handwritten Paragraph Recognition with Line-level Queries",
-   "url": "https://arxiv.org/abs/2612.22602",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22602v1 Announce Type: new Abstract: The handwritten text recognition task is traditionally handled by a line-level two-stage pipeline, combining a segmentation stage and a recognition stage. A recent trend has focused on end-to-end page-level recognition by relying on autoregressive decoding strategies.…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "38e5a6140f98a189",
-   "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
-   "url": "https://arxiv.org/abs/2612.22626",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22626v1 Announce Type: new Abstract: In this work, we contribute a comprehensive and standardized comparison of deep learning methods for object detection and instance segmentation with a focus on model robustness and out-of-distribution (ood) generalization. More specifically, we are interested in the…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "0d86785d39a206ac",
-   "title": "CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation",
-   "url": "https://arxiv.org/abs/2612.22630",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22630v1 Announce Type: new Abstract: Recent advances in Semi-Supervised Semantic Segmentation (S4) combine ideas from consistency regularization, pseudo-labeling, and contrastive learning, but still struggle in scenarios of extreme data scarcity, e.g., 1% labeled data. This is primarily because existing…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "9c70da08faf38c21",
-   "title": "YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO",
-   "url": "https://arxiv.org/abs/2612.22727",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22727v1 Announce Type: new Abstract: YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YOLO11 (You Only Look Once) computer vision models. The application guides users through three independent workflows, including dataset…",
-   "matched": [
-    "inference",
-    "computer vision"
-   ]
-  },
-  {
-   "uid": "74d6711d89765545",
-   "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
-   "url": "https://arxiv.org/abs/2612.22925",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22925v1 Announce Type: new Abstract: Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "bcfeb65d83e91508",
-   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-   "url": "https://arxiv.org/abs/2612.22951",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.22951v1 Announce Type: new Abstract: We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "573e8a05b14d87d2",
-   "title": "Haemorrhagic Transformation Segmentation Under Multicentre Heterogeneity in the ESCAPE-NA1 Trial",
-   "url": "https://arxiv.org/abs/2612.19203",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-15T05:00:00+00:00",
-   "summary": "arXiv:2612.19203v1 Announce Type: cross Abstract: Haemorrhagic transformation (HT) following endovascular treatment for ischaemic stroke is typically assessed using computed tomography (CT) or magnetic resonance imaging (MRI) approximately 24 hours post-treatment, but manual lesion outlining is time-consuming. We…",
-   "matched": [
-    "segmentation"
-   ]
   }
  ],
- "last_run": "2026-12-16T02:31:53.401968+00:00"
+ "last_run": "2026-12-16T08:07:40.146771+00:00"
 }
