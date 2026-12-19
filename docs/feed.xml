@@ -5,8 +5,80 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-12-19T12:39:00Z</updated>
+  <updated>2026-12-19T20:25:58Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13525 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13525"/>
+    <id>urn:uuid:7630f95056ee524d</id>
+    <updated>2026-12-19T19:33:49Z</updated>
+    <published>2026-12-19T19:33:49Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ggml : fix 1 + erf cancellation in the exact GELU (#35117) * ggml : fix 1 + erf cancellation in the exact GELU Assisted-by: Claude Opus 5 * ggml : take erfcf only in the cancelling tail erfcf costs 1.27x erff in this loop, which makes a FFN layer 10-13% slower on CPU. The cancellation only happens below x = -5.54, so take erfcf under a threshold and keep the current expression above it: same…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13525"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13524 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13524"/>
+    <id>urn:uuid:94626b22ee650649</id>
+    <updated>2026-12-19T19:14:16Z</updated>
+    <published>2026-12-19T19:14:16Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;CUDA: MMQ re-quant of q2_k to q8_0 on load (#35103) * cuda: convert Q2_K to Q8_0 on load for MMQ MMA path * hip: use ggml_hip_perm for Q2_K MMQ tile load to avoid scratch spills * hip: always prefer MMQ for Q2_K on MFMA and WMMA * cuda: optimize Q2_K to Q8_0 tile load with Q8.8 fixed-point, pow2 scale, and byte_perm * cuda: document Q2_K to Q8_0 MMQ MMA tile load * hip: use hipBLAS for Q2_K on…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13524"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13523 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13523"/>
+    <id>urn:uuid:9cf60d79b973f9d8</id>
+    <updated>2026-12-19T17:43:34Z</updated>
+    <published>2026-12-19T17:43:34Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: support MUL_MAT/MUL_MAT_ID with bfloat16 activations/dst and bfloat16 SET_ROWS (#34878) * vulkan: add mat-vec bfloat16 activation + output support * support bfloat16 output for MUL_MAT and MUL_MAT_ID * support bfloat16 activations in mmq * support scaled matmul with bfloat16 output * support BF16 activations for non-MMQ MUL_MAT_ID * allow bfloat16 path without hardware support * allow…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13523"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13522 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13522"/>
+    <id>urn:uuid:c07ccacd4cd429e3</id>
+    <updated>2026-12-19T17:18:45Z</updated>
+    <published>2026-12-19T17:18:45Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: fused MoE expert kernels (gate+up, down + expert sum) (#33745) * vulkan: fused MoE expert kernels (gate+up, down + expert sum) New shader mul_mat_vec_moe.comp for MoE decode, for any weight type with dequantize4, with its own block layouts for q4_K, q5_K and q6_K: - MOE_GATE_UP: the gate and up MUL_MAT_IDs and their GLU (optional ADD_ID biases) for up to 2 tokens, and the same for a dense…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13522"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13521 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13521"/>
+    <id>urn:uuid:e0f2836526313285</id>
+    <updated>2026-12-19T16:58:09Z</updated>
+    <published>2026-12-19T16:58:09Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: capture and reuse command buffers (#34011) * vulkan: reuse recorded command buffers for repeated graphs Port of PR 24720 (command buffer reuse) onto current master. The second graph_compute of a graph is captured into reusable command buffers, and later calls with the same graph replay them. The graph is identified by its first node, with its uid as a fast path and a comparison of all…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13521"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 90 · Zonghang-FU/Meeting-Me (Swift)</title>
+    <link href="https://github.com/Zonghang-FU/Meeting-Me"/>
+    <id>urn:uuid:b58fa23d153b01f2</id>
+    <updated>2026-12-19T16:54:58Z</updated>
+    <published>2026-12-19T16:54:58Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Tiny native macOS Swift AI meeting assistant &amp;amp; free Cluely alternative — near-human local real-time bilingual translation, GPU transcription, local Micro-RAG &amp;amp; live web-search Q&amp;amp;A.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: rag&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Zonghang-FU/Meeting-Me"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.250 — v8.4.250 - Ultralytics 8.4.250 Run Core AI models with val and predict on macOS 27.3 (#27852)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.250"/>
+    <id>urn:uuid:ba877bc6a2138f19</id>
+    <updated>2026-12-19T15:48:07Z</updated>
+    <published>2026-12-19T15:48:07Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary **Ultralytics 8.4.250 fixes Core AI inference on macOS 27.3**, making validation and prediction work reliably for Apple Core AI models installed through Ultralytics. ## 📊 Key Changes - 🍎 **macOS Core AI fix:** On macOS 27 and newer, Ultralytics now selects the operating system’s Core AI framework by default, avoiding a bundled runtime issue that caused FP16 models to fail on macOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.250"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 pydantic/pydantic-ai v2.83.0 — v2.83.0 (2026-12-19)</title>
+    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0"/>
+    <id>urn:uuid:c14ac00bf4fcedd1</id>
+    <updated>2026-12-19T13:25:09Z</updated>
+    <published>2026-12-19T13:25:09Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's Changed ### 🚀 Features * Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in https://github.com/pydantic/pydantic-ai/pull/14249 * Name Pax as the coding agent in the version check's User-Agent by @DouweM in https://github.com/pydantic/pydantic-ai/pull/18307 * Append `ManagedPrompt` changes via `InstructionPart(on_change='append')`…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 akitaonrails/ai-memory</title>
     <link href="https://github.com/akitaonrails/ai-memory"/>
@@ -1014,77 +1086,5 @@
     <published>2026-12-18T05:00:00Z</published>
     <category term="PAPER"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28010v1 Announce Type: new Abstract: A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. Existing agents such as vanilla CodeAct satisfy this dependency only implicitly:…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28010"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents</title>
-    <link href="https://arxiv.org/abs/2612.28038"/>
-    <id>urn:uuid:c09ca83d842ebc3c</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28038v1 Announce Type: new Abstract: LLM agents process their full context on each call, and prefix caching makes this affordable: a token behind an unchanged prefix costs 10-50x less than a recomputed one. Agent harnesses still replace old tool results with stubs, but every edit forces the context after it…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28038"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation</title>
-    <link href="https://arxiv.org/abs/2612.28076"/>
-    <id>urn:uuid:6c38941bd58f0124</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28076v1 Announce Type: new Abstract: Text-based LLM judges have become a standard evaluation mechanism for voice AI, yet transcript-only evaluation cannot directly verify evidence carried by the waveform. We introduce Prosodic Contrast Sets (PCS), lexically matched audio variants whose pragmatic meaning…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28076"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes</title>
-    <link href="https://arxiv.org/abs/2612.28080"/>
-    <id>urn:uuid:69bf38e4d195663f</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28080v1 Announce Type: new Abstract: LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly what the judge was meant to replace. Classical crowdsourcing offers a way out: when several judges label the same items,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28080"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Faithful or Silent? Evaluating Retrieval Design and Abstention Behavior in Medical Retrieval-Augmented Generation</title>
-    <link href="https://arxiv.org/abs/2612.28091"/>
-    <id>urn:uuid:d139fa4504401ee9</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28091v1 Announce Type: new Abstract: Medical retrieval-augmented generation (RAG) systems answer clinical questions from a trusted corpus; when the corpus does not contain the answer, a safe system abstains, and a dangerous one fabricates. Existing evaluation measures accuracy, which retrieval design barely…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: rag&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28091"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents</title>
-    <link href="https://arxiv.org/abs/2612.28109"/>
-    <id>urn:uuid:0105868b83dc52da</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28109v1 Announce Type: new Abstract: A large language model (LLM) agent is a model coupled to a harness: parametric weights that hold knowledge and reasoning ability, wrapped in an external apparatus of memory, tools, and orchestration through which the model perceives and acts. Progress has come from…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28109"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Ownership by label: what production language models use to decide whether they wrote a turn</title>
-    <link href="https://arxiv.org/abs/2612.28125"/>
-    <id>urn:uuid:c21a0e8748f59ebd</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28125v1 Announce Type: new Abstract: When a language model is asked whether it wrote a turn in its own transcript, what does the answer depend on? We place chosen text in the assistant role of a production model's real context with no API access: the Claude Code and Codex command-line agents resume sessions…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28125"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation</title>
-    <link href="https://arxiv.org/abs/2612.28156"/>
-    <id>urn:uuid:59f01dcab32070aa</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28156v1 Announce Type: new Abstract: Knowledge distillation is an effective approach for compressing large language models, but most existing methods assume that teacher and student share the same tokenizer. When tokenizers differ, the same text is segmented differently, making token-level transfer…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28156"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Identifiable but Not Followed: History-Based Source Reliance in LLM Agents</title>
-    <link href="https://arxiv.org/abs/2612.28206"/>
-    <id>urn:uuid:0c3f179707123a6c</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.28206v1 Announce Type: new Abstract: Large Language Model agents using multiple information sources must infer source usefulness from past outcomes and rely on the more useful ones (history-based source reliance). Previous studies indicate that this ability degrades in current models, but at which stage and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.28206"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
