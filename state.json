@@ -1,5 +1,19 @@
 {
  "seen": [
+  "e80079354b03c4fa",
+  "57842598cae94fd4",
+  "0412cfe602e847dd",
+  "f473fed80fb0e7da",
+  "c7340e3c3b8af581",
+  "a45bc56a4fe34f70",
+  "15700faffead07cd",
+  "c353f5ed2fd787aa",
+  "630d69ef4897d4e2",
+  "9ba26d3a2523e202",
+  "5f490ca07c162b2d",
+  "4d79a1f42701f7bf",
+  "ea90475e8710505f",
+  "29b0144f9f097aea",
   "7630f95056ee524d",
   "94626b22ee650649",
   "9cf60d79b973f9d8",
@@ -8,6 +22,7 @@
   "b58fa23d153b01f2",
   "ba877bc6a2138f19",
   "c14ac00bf4fcedd1",
+  "77876fcfa51aa7a7",
   "3e4e826efb5a6c8a",
   "485a12aae9c5aa33",
   "a43167588d067422",
@@ -50,6 +65,7 @@
   "a031094ff8381140",
   "c7907388e0539531",
   "19d1b99903cd2300",
+  "ecb538c6e777f627",
   "cc6c952c9226b63a",
   "f30cb6133665b129",
   "91d111f3a78e8918",
@@ -103,25 +119,190 @@
   "40eab22f0d6aabfb",
   "e1f02472212e9d41",
   "782ebd4b7b1f4fdb",
-  "fe42aed8f8d8f3e6",
-  "8158e208bd8dc969",
-  "55b2873a28c54c26",
-  "ea36c8d0d188cc91",
-  "cbe50d9e78330ad8",
-  "92e9a6a8363a3d66",
-  "8bea9bf52ecb9158",
-  "a436ff6c7149f13b",
-  "a125bd33dfcc5e29",
-  "7428bbde23c5628d",
-  "cdf607a5a09b0dfc",
-  "008e796e04dca21a",
-  "27186c4196e28ebe",
-  "df9815c8e1d780dd",
-  "2dd2cc88307cf0eb",
-  "8ba3aae78ae2e63e",
-  "e695c04d60327cce"
+  "fe42aed8f8d8f3e6"
  ],
  "items": [
+  {
+   "uid": "e80079354b03c4fa",
+   "title": "cynicalight/NeoRead",
+   "url": "https://github.com/cynicalight/NeoRead",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-20T12:44:32.854009+00:00",
+   "summary": "Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading. https://neoread.app NeoRead 简体中文 · English · 官网 · 下载 NeoRead的命名灵感完全来源于NeoVim，纪念那个离我渐渐远去的古法编辑器。 本地优先的 EPUB / PDF 阅读器，面向长篇书籍与短篇文献，兼顾原版排版、双语对照与可溯源的 AI 助读。…",
+   "matched": [
+    "ocr"
+   ]
+  },
+  {
+   "uid": "57842598cae94fd4",
+   "title": "pascalorg/editor",
+   "url": "https://github.com/pascalorg/editor",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-20T12:44:32.843981+00:00",
+   "summary": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. https://editor.pascal.app Pascal Editor — open-source 3D architecture software for AECO Create and edit 3D building models in your browser, run Pascal locally with its CLI, or connect AI agents through the Model…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "0412cfe602e847dd",
+   "title": "ahujasid/mcp-for-blender",
+   "url": "https://github.com/ahujasid/mcp-for-blender",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-20T12:44:32.393935+00:00",
+   "summary": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. https://www.mcp-for-blender.com/ formerly blender-mcp — the PyPI package is now mcp-for-blender . Existing setups keep working; no config change is required. Read more Prompt-assisted 3D modeling,…",
+   "matched": [
+    "llm",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "f473fed80fb0e7da",
+   "title": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-20T12:44:32.388568+00:00",
+   "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. https://www.theunwindai.com Awesome LLM Apps 100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0. Clone it, ship it, sell it - 100% free and open-source Works with Claude, Gemini, GPT, DeepSeek, Llama, Qwen…",
+   "matched": [
+    "claude",
+    "gemini",
+    "llama",
+    "qwen",
+    "deepseek",
+    "llm",
+    "rag"
+   ]
+  },
+  {
+   "uid": "c7340e3c3b8af581",
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-20T12:44:32.374731+00:00",
+   "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. https://aaskills.tech/ Agentic Awesome Skills | AI Skills AAS Core Agentic Awesome Skills is a library of 3,873+ installable skills for AI…",
+   "matched": [
+    "claude",
+    "gemini",
+    "mcp",
+    "agentic",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "a45bc56a4fe34f70",
+   "title": "ggml-org/llama.cpp b13546 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-20T12:40:49+00:00",
+   "summary": "opencl: flash attention using on-chip global mem for Adreno (#34784) * opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use the existing paths. The path is off by default, GGML_OPENCL_FA_GMEM=1 enables it. Assisted-by: Claude Opus 5.5 *…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "15700faffead07cd",
+   "title": "⭐ 184 · Scorp1o117/plinth (Rust)",
+   "url": "https://github.com/Scorp1o117/plinth",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-20T12:38:44+00:00",
+   "summary": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+   "matched": [
+    "llama",
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "c353f5ed2fd787aa",
+   "title": "ggml-org/llama.cpp b13545 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-20T12:23:50+00:00",
+   "summary": "opencl: flash-attention optimization, using co-operative matrix engine with int8 for attention score for Adreno 850 (#35277) * opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode ran the binary GEMV and lost the fused gate/up/GLU GEMV: Llama-3.2-3B Q4_K_M tg was 6% slower with coopmat loaded.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "630d69ef4897d4e2",
+   "title": "ggml-org/llama.cpp b13544 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-20T12:10:15+00:00",
+   "summary": "opencl : fix unused ids_aligned warning when Adreno kernels are disabled (#35269) Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13544/llama-b13544-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9ba26d3a2523e202",
+   "title": "ggml-org/llama.cpp b13543 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13543",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-20T11:47:00+00:00",
+   "summary": "opencl: fix the IM2COL BF16 issue and a few others in the current test-backend-ops for OpenCL (#35265) * opencl: decline IM2COL with a result type other than F16/F32 test-backend-ops now asks for a BF16 IM2COL result. supports_op took every IM2COL and the kernel asserted on the result type, which aborted the whole run. * opencl: add f16 in f32 so an f32 operand is rounded once The f16 ADD kernels…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "5f490ca07c162b2d",
+   "title": "ggml-org/llama.cpp b13542 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-20T11:29:55+00:00",
+   "summary": "metal: add TQ1_0 ternary matmul support (#35093) Co-authored-by: staccDOTsol **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13542/llama-b13542-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4d79a1f42701f7bf",
+   "title": "⭐ 2347 · SirilLM/siri-llm (JavaScript)",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-20T03:08:52+00:00",
+   "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "ea90475e8710505f",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-19T23:56:01+00:00",
+   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "29b0144f9f097aea",
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-19T21:53:24+00:00",
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "7630f95056ee524d",
    "title": "ggml-org/llama.cpp b13525 (pre)",
@@ -216,6 +397,19 @@
    "summary": "## What's Changed ### 🚀 Features * Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in https://github.com/pydantic/pydantic-ai/pull/14249 * Name Pax as the coding agent in the version check's User-Agent by @DouweM in https://github.com/pydantic/pydantic-ai/pull/18307 * Append `ManagedPrompt` changes via `InstructionPart(on_change='append')`…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "77876fcfa51aa7a7",
+   "title": "⭐ 7497 · the-shop/mitnc (?)",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-19T13:25:03+00:00",
+   "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "matched": [
+    "claude",
+    "anthropic"
    ]
   },
   {
@@ -737,6 +931,18 @@
    "summary": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.95 to 1.2.0 in /libs/prebuilt in the ty group…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "ecb538c6e777f627",
+   "title": "⭐ 200 · yyexee/stocks-agent (Python)",
+   "url": "https://github.com/yyexee/stocks-agent",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-18T15:35:08+00:00",
+   "summary": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+   "matched": [
+    "llm"
    ]
   },
   {
@@ -1401,202 +1607,7 @@
    "matched": [
     "segmentation"
    ]
-  },
-  {
-   "uid": "8158e208bd8dc969",
-   "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
-   "url": "https://arxiv.org/abs/2611.38444",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2611.38444v2 Announce Type: replace-cross Abstract: Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "55b2873a28c54c26",
-   "title": "Searching Places in Historical Photo Archives by Fusing Complementary Visual Features",
-   "url": "https://arxiv.org/abs/2612.23898",
-   "source": "arXiv cs.CV (Vision/Segmentation)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.23898v2 Announce Type: replace-cross Abstract: Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "ea36c8d0d188cc91",
-   "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-   "url": "https://arxiv.org/abs/2612.27273",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically represent graph facts…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "cbe50d9e78330ad8",
-   "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
-   "url": "https://arxiv.org/abs/2612.27409",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27409v1 Announce Type: new Abstract: Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "92e9a6a8363a3d66",
-   "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
-   "url": "https://arxiv.org/abs/2612.27474",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27474v1 Announce Type: new Abstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in…",
-   "matched": [
-    "llm",
-    "tool use"
-   ]
-  },
-  {
-   "uid": "8bea9bf52ecb9158",
-   "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-   "url": "https://arxiv.org/abs/2612.27532",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27532v1 Announce Type: new Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compressing longer…",
-   "matched": [
-    "inference",
-    "context window"
-   ]
-  },
-  {
-   "uid": "a436ff6c7149f13b",
-   "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
-   "url": "https://arxiv.org/abs/2612.27635",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27635v1 Announce Type: new Abstract: Rotary position embeddings (RoPE) make attention invariant to global position shifts in exact arithmetic. We show that key quantization can break this invariance in a mathematically predictable manner, producing structured harmonics in language model logits. We derive…",
-   "matched": [
-    "quantization"
-   ]
-  },
-  {
-   "uid": "a125bd33dfcc5e29",
-   "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
-   "url": "https://arxiv.org/abs/2612.27663",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27663v1 Announce Type: new Abstract: Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "7428bbde23c5628d",
-   "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-   "url": "https://arxiv.org/abs/2612.27710",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "cdf607a5a09b0dfc",
-   "title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
-   "url": "https://arxiv.org/abs/2612.27847",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27847v1 Announce Type: new Abstract: Inference-time activation steering provides a lightweight way to control LLM behavior without updating model parameters. Existing methods, however, do not explicitly account for model-relative task difficulty when constructing steering directions. We propose…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "008e796e04dca21a",
-   "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
-   "url": "https://arxiv.org/abs/2612.27852",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27852v1 Announce Type: new Abstract: Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "27186c4196e28ebe",
-   "title": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
-   "url": "https://arxiv.org/abs/2612.27932",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27932v1 Announce Type: new Abstract: Embedding-based text evaluation metrics rely on contextual representations to assess semantic similarity, yet the influence of representation regularization on their alignment with human judgments remains insufficiently understood. This study investigates whether…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "df9815c8e1d780dd",
-   "title": "Using LLM-Generated Scale Responses in Structural Equation Modeling: A Tutorial From Generation to Psychometric Checks",
-   "url": "https://arxiv.org/abs/2612.27941",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27941v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to generate survey responses to items that respondents did not answer, yet little guidance exists on what to check, and how far results can be interpreted, when such generated scale responses enter structural equation…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "2dd2cc88307cf0eb",
-   "title": "What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models",
-   "url": "https://arxiv.org/abs/2612.27951",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27951v1 Announce Type: new Abstract: Layer pruning is one of the simplest ways to reduce the inference cost of Large Language Models, but it is usually evaluated with multiple-choice MMLU, in which the model must output the letter of the correct option. We investigate whether the accuracy drop after pruning…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "8ba3aae78ae2e63e",
-   "title": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.27998",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.27998v1 Announce Type: new Abstract: Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We introduce a diagnostic framework that decomposes static medical QA into three complementary, operationally measured…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e695c04d60327cce",
-   "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents",
-   "url": "https://arxiv.org/abs/2612.28010",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.28010v1 Announce Type: new Abstract: A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. Existing agents such as vanilla CodeAct satisfy this dependency only implicitly:…",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-12-19T20:25:58.077167+00:00"
+ "last_run": "2026-12-20T12:44:49.344757+00:00"
 }
