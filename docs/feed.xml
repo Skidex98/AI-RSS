@@ -5,8 +5,80 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-12-20T12:44:49Z</updated>
+  <updated>2026-12-20T20:38:32Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13554 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13554"/>
+    <id>urn:uuid:3a361483a3b9c3b0</id>
+    <updated>2026-12-20T20:33:01Z</updated>
+    <published>2026-12-20T20:33:01Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;opencl: fuse the residual add into the following rms_norm * w (#30184) Every pre-norm in a transformer block is add(residual) -&amp;gt; rms_norm -&amp;gt; mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsnorm(s) * w. The matcher requires the norm to feed only the mul and all operands contiguous f32 rows of one shape.…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13554"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13552 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13552"/>
+    <id>urn:uuid:06cd641b3470366f</id>
+    <updated>2026-12-20T20:14:44Z</updated>
+    <published>2026-12-20T20:14:44Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;hexagon: utilize a ggml toolchain manifest (#34965) * feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/install and shared manifest checks passed; HTP ADD correctness passed…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13552"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 334 · getcheap-dev/get-cheap-claude (Astro)</title>
+    <link href="https://github.com/getcheap-dev/get-cheap-claude"/>
+    <id>urn:uuid:bba351f4019fd8cd</id>
+    <updated>2026-12-20T20:09:25Z</updated>
+    <published>2026-12-20T20:09:25Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Claude API 中转测评｜AI中转站分组对比&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/getcheap-dev/get-cheap-claude"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13551 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13551"/>
+    <id>urn:uuid:84162527020b22db</id>
+    <updated>2026-12-20T19:56:37Z</updated>
+    <published>2026-12-20T19:56:37Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;CUDA: MMQ re-quant iq2_s to q8_0 on load (#35307) * cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path * cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13551/llama-b13551-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13551"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13550 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13550"/>
+    <id>urn:uuid:3dcab9b94542ebad</id>
+    <updated>2026-12-20T18:16:26Z</updated>
+    <published>2026-12-20T18:16:26Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ggml-cuda : simplify MMVQ kernel launches (#35142) Compute the grid and block dimensions once and pass the kernel arguments through a single launch site. Share the fusion check with the multi-token MoE path and keep the existing small-K and GB10 specializations. Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13550"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13549 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13549"/>
+    <id>urn:uuid:54ffb0ca3c3faafe</id>
+    <updated>2026-12-20T17:21:14Z</updated>
+    <published>2026-12-20T17:21:14Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;model : default GPT-NeoX to GELU_ERF and save/load hidden activation metadata (#33441) * default gpt-neox to gelu_erf and save/load hidden activation metadata * add warning **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13549/llama-b13549-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13549"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 daijro/camoufox v159.0-beta.51 (pre)</title>
+    <link href="https://github.com/daijro/camoucat/releases/tag/v159.0-beta.51"/>
+    <id>urn:uuid:c9237c37c11db587</id>
+    <updated>2026-12-20T14:15:46Z</updated>
+    <published>2026-12-20T14:15:46Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Bundles uBlock Origin 1.75.4. ## What's Changed * Firefox 159: stock parity for a driven browser by @JWriter20 in https://github.com/daijro/camoucat/pull/997 * Report the software renderer on a host that renders in software by @JWriter20 in https://github.com/daijro/camoucat/pull/1006 * Read current WebSocket close arguments by @coffeegrind123 in https://github.com/daijro/camoucat/pull/988 * Ship…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/daijro/camoucat/releases/tag/v159.0-beta.51"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 625 · Sudhendra/pretrain-index (TypeScript)</title>
+    <link href="https://github.com/Sudhendra/pretrain-index"/>
+    <id>urn:uuid:bb92e02353ac9a36</id>
+    <updated>2026-12-20T14:14:18Z</updated>
+    <published>2026-12-20T14:14:18Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Markdown-first pre-training knowledge base &amp;amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;amp; MCP&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Sudhendra/pretrain-index"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 cynicalight/NeoRead</title>
     <link href="https://github.com/cynicalight/NeoRead"/>
@@ -1014,77 +1086,5 @@
     <published>2026-12-18T05:00:00Z</published>
     <category term="PAPER"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2611.04409v3 Announce Type: replace Abstract: Accurate lesion segmentation underpins automated dermoscopic analysis: masks enable measurements of asymmetry, border and size. Deployment in primary care or on mobile devices requires a compact network. Existing ultra-light Mamba U-Nets offer global context, but…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation, unet&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.04409"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 WordPin: Putting Words Back on the Page for VLM-Based Document OCR</title>
-    <link href="https://arxiv.org/abs/2612.16237"/>
-    <id>urn:uuid:5c72c9cec08bb558</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.16237v2 Announce Type: replace Abstract: VLM-based OCR systems transcribe documents into clean, layout-aware text, but the resulting transcript is unanchored, as word locations are discarded during generation. Many uses of a transcript, including verification, redaction, and evidence highlighting, require…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: ocr&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.16237"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 A Latte of Physics: Predicting Latte Art from Novel Pouring Motions</title>
-    <link href="https://arxiv.org/abs/2612.20274"/>
-    <id>urn:uuid:83eb412640ecb233</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.20274v2 Announce Type: replace Abstract: A longstanding goal in computer vision is to build predictive models of the physical world from limited visual observations. Despite progress in reproducing observed dynamics, existing vision-based predictive models often struggle to predict the outcomes of novel…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.20274"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 ANuC: An Annotated Dataset of Historical Nuclear Test Imagery for Explosion Cloud Detection and Analysis</title>
-    <link href="https://arxiv.org/abs/2612.26751"/>
-    <id>urn:uuid:b3e4c64004f98a5d</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.26751v2 Announce Type: replace Abstract: Film records of nuclear tests can be a useful source of data to inform vision models regarding the existence and analysis of such rare events. Computer vision techniques have the potential to expedite the analysis of those records, yet there is a scarcity of properly…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: computer vision&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26751"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning</title>
-    <link href="https://arxiv.org/abs/2612.27115"/>
-    <id>urn:uuid:31ec0bec19e9bd45</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2612.27115v2 Announce Type: replace Abstract: Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: tool use&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.27115"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Task-Oriented Communication for Human Action Understanding via Edge-Cloud Co-Inference</title>
-    <link href="https://arxiv.org/abs/2605.07354"/>
-    <id>urn:uuid:40eab22f0d6aabfb</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2605.07354v4 Announce Type: replace-cross Abstract: The expanding application of smart sensing has created a growing demand for the accurate understanding of human action at the network edge. Traditional approaches require massive video data to be transmitted from resource-constrained edge devices to powerful…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.07354"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Optimization in Sparse 2D to Dense 3D Weakly Supervised Learning: Application to Multi-Label Segmentation of Large ex vivo MRI Data</title>
-    <link href="https://arxiv.org/abs/2605.12753"/>
-    <id>urn:uuid:e1f02472212e9d41</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2605.12753v2 Announce Type: replace-cross Abstract: INTRODUCTION | Fully supervised segmentation of high-resolution ex vivo MRI is limited by the cost of volumetric annotation, so researchers often annotate only sparse 2D slices. A weakly supervised Sparse-to-Dense framework can add across-slice context, but…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.12753"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies</title>
-    <link href="https://arxiv.org/abs/2610.00317"/>
-    <id>urn:uuid:782ebd4b7b1f4fdb</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2610.00317v2 Announce Type: replace-cross Abstract: Vision-Language-Action (VLA) models increasingly rely on action experts that generate short action chunks under receding-horizon control. While chunk-level training is convenient across robot embodiments, it optimizes local action likelihood without explicitly…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: distillation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.00317"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Benchmark Prompt Leakage in Text-Guided Medical Image Segmentation: Counterfactual Audit and Evaluation Protocol</title>
-    <link href="https://arxiv.org/abs/2611.13970"/>
-    <id>urn:uuid:fe42aed8f8d8f3e6</id>
-    <updated>2026-12-18T05:00:00Z</updated>
-    <published>2026-12-18T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CV (Vision/Segmentation)&lt;/p&gt;&lt;p&gt;arXiv:2611.13970v2 Announce Type: replace-cross Abstract: Vision-language segmentation models condition lesion delineation on a text prompt paired with each medical image, and public benchmark evaluations attribute their gains over image-only networks to cross-modal language grounding. By auditing prompt provenance…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: segmentation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.13970"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
