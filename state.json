@@ -1,5 +1,19 @@
 {
  "seen": [
+  "91d111f3a78e8918",
+  "aa5f53d67361afb1",
+  "01c5235170e7929e",
+  "e6e62a0909fb1e2b",
+  "140cfc59124a3dbb",
+  "5fd0df80cce6ddfc",
+  "74a407484539795c",
+  "22365d56ab61b4d3",
+  "85c62fe95bea47f2",
+  "9d8903bbd4b194c2",
+  "bc335f5ce2b99607",
+  "89e4e9251ecc56c0",
+  "962fdaf3158c1205",
+  "ea56b247b454a67d",
   "e193e2b2f5df3b24",
   "b18b533efd4deb94",
   "57842598cae94fd4",
@@ -12,6 +26,7 @@
   "0d16cffa92a9e335",
   "2d88475540a6a1d0",
   "49ac7602cdd1fe65",
+  "542ff4acf720eaa6",
   "fc1f23610da6b230",
   "845a015f7611c79e",
   "82509ceba3bc8ec1",
@@ -25,6 +40,7 @@
   "40cd2c5e7704012f",
   "3fd6a5a26928b353",
   "fbfcb963d8f0ce1f",
+  "d06eb705dac89fa5",
   "f39c28966c8a5390",
   "d2af06b96eb041c5",
   "a7a4b8dae3131374",
@@ -34,6 +50,7 @@
   "7175360eb45eec58",
   "d78a7468c04bed4b",
   "6f873ea9567573ca",
+  "e2c50533d18ce888",
   "82d3b3686697ce5f",
   "eb1f040dfbb35aaf",
   "373413a4982b741d",
@@ -72,6 +89,7 @@
   "943f0c8bbced2b82",
   "bc759732ef1d72be",
   "368d89f8b13a4e5b",
+  "b62d047fb449f51c",
   "cb3ac631d04fbf9b",
   "96ee79e4a3bc5d57",
   "4e1f7ad0fb40dc0d",
@@ -101,27 +119,177 @@
   "5503d7ac51f23f52",
   "7c1a0e5e6966073b",
   "dcfd262506ff7c8b",
-  "300db2a10e399d83",
-  "fac946262fb97102",
-  "b67696487c240c2b",
-  "f44d36b1f0f739af",
-  "bcff0a52ebb20a1a",
-  "b9f34fb2d233d823",
-  "cc5e7c4bdc0d1837",
-  "772ca5a64aab36d4",
-  "1675f065da9db70b",
-  "2581beb51234059c",
-  "2288dfc6be930f6d",
-  "8802ef0764ae1d72",
-  "086bb0bf069c8efb",
-  "d8cd0ea76bb04a5d",
-  "0d828c3369c5720b",
-  "591334e3f3323b7b",
-  "9d11bd3dec38f2a3",
-  "7b1bead65b9c218c",
-  "819df049f4e061e0"
+  "300db2a10e399d83"
  ],
  "items": [
+  {
+   "uid": "91d111f3a78e8918",
+   "title": "⭐ 7419 · saadkamal/opensky (JavaScript)",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-22T22:02:29+00:00",
+   "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "matched": [
+    "gemini"
+   ]
+  },
+  {
+   "uid": "aa5f53d67361afb1",
+   "title": "ggml-org/llama.cpp b13638 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T21:04:11+00:00",
+   "summary": "inkling: use OUT_PROD for depth mix (#35255) * ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of rows. With one column or one row the stride in that dimension is never used,…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "01c5235170e7929e",
+   "title": "ggml-org/llama.cpp b13637 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T20:47:53+00:00",
+   "summary": "vulkan: add a mul_mat path for very small K (#35102) * vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 * vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the offset push constants were dead), pass MAX_K as a specialization…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "e6e62a0909fb1e2b",
+   "title": "ggml-org/llama.cpp b13636 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T19:54:02+00:00",
+   "summary": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported (#35377) * vulkan: support fp8 kv * code improvements and fixes * support native fp8 FA * support native fp8 in FA flip shader * enable flip generally on fp8 AMD, relax precision for FP8 native in test-backend-ops * add kv_rows support for fp8 FA * add cm2 support * adapt test-fp8 kv error…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "140cfc59124a3dbb",
+   "title": "anthropics/claude-agent-sdk-python v0.2.203",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T19:29:39+00:00",
+   "summary": "--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.203/ ```bash pip install claude-agent-sdk==0.2.203 ```",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "5fd0df80cce6ddfc",
+   "title": "ultralytics/ultralytics v8.4.254 — v8.4.254 - Ultralytics 8.4.254 Export YOLO models for Axelera Europa and fix RKNN INT8 accuracy (#27894)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T19:21:39+00:00",
+   "summary": "## 🌟 Summary Ultralytics 8.4.254 expands edge deployment support for Axelera Europa and improves RKNN INT8 accuracy, alongside fixes for validation and tracking edge cases. ## 📊 Key Changes - **Axelera Europa support:** Export YOLO models for Europa with `name=\"europa\"`; Metis remains the default. Exports and inference now use Voyager SDK 1.10.0. Europa support is **pre-production**, and models…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "74a407484539795c",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-22T19:00:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "22365d56ab61b4d3",
+   "title": "langchain-ai/langgraph 1.3.6 — langgraph==1.3.6",
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T18:54:43+00:00",
+   "summary": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "85c62fe95bea47f2",
+   "title": "ggml-org/llama.cpp b13633 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T18:51:06+00:00",
+   "summary": "CUDA: group MMVQ mat-vecs that share src1 (#34307) Co-authored-by: praneshgo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13633/llama-b13633-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9d8903bbd4b194c2",
+   "title": "anthropics/claude-code v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T18:45:18+00:00",
+   "summary": "## What's changed - Bug fixes and reliability improvements",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "bc335f5ce2b99607",
+   "title": "langchain-ai/langgraph checkpoint==4.4.2 — langgraph-checkpoint==4.4.2",
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T18:40:04+00:00",
+   "summary": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "89e4e9251ecc56c0",
+   "title": "anthropics/anthropic-sdk-python v2.25.0",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T18:33:11+00:00",
+   "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit.…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "962fdaf3158c1205",
+   "title": "ggml-org/llama.cpp b13630 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T18:32:05+00:00",
+   "summary": "ui: keep Llama Chat's settings in ~/.config/llama/ui.json (#34711) * ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settings store reads it at start and on focus, and writes it shortly after a setting changes; the first time, the file starts…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ea56b247b454a67d",
+   "title": "⭐ 293 · casoukmilert/strata (Python)",
+   "url": "https://github.com/casoukmilert/strata",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-22T16:45:05+00:00",
+   "summary": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.",
+   "matched": [
+    "inference"
+   ]
+  },
   {
    "uid": "e193e2b2f5df3b24",
    "title": "JimLiu/baoyu-skills",
@@ -270,6 +438,18 @@
    "category": "release",
    "published": "2026-12-22T12:38:59+00:00",
    "summary": "## What's Changed * chore(deps): bump the rust-dependencies group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/langfuse/langfuse/pull/22465 * fix(web): show API key expiry errors inline and gate forbidden label/member actions (LFE-17647) by @nkabardin in https://github.com/langfuse/langfuse/pull/22455 * test(web): anchor topics result windows to now by @nkabardin in…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "542ff4acf720eaa6",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "matched": [
     "*"
    ]
@@ -434,6 +614,18 @@
    ]
   },
   {
+   "uid": "d06eb705dac89fa5",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-22T00:00:00+00:00",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
    "uid": "f39c28966c8a5390",
    "title": "Quoting Artificial Analysis",
    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -543,6 +735,18 @@
    "summary": "ggml: name split host weight copies # #s (#34482) Since #33256 the per-split copies of host weights are named s # # . Eval callbacks that read the weight name between the first two '#' get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight under CUDA0 and stops on an inconsistent size. Move the split index to the suffix, so all the scheduler copies share the…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "e2c50533d18ce888",
+   "title": "⭐ 64 · flufy3d/MemKernel (C++)",
+   "url": "https://github.com/flufy3d/MemKernel",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-21T21:00:43+00:00",
+   "summary": "Memory as an operating system. Fixed-byte memory for frontier LLM agents.",
+   "matched": [
+    "llm"
    ]
   },
   {
@@ -1024,6 +1228,18 @@
    ]
   },
   {
+   "uid": "b62d047fb449f51c",
+   "title": "⭐ 630 · JoasASantos/artex-arsenal-kit (Python)",
+   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-21T12:32:58+00:00",
+   "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
    "uid": "cb3ac631d04fbf9b",
    "title": "⭐ 914 · huizhi-ai/AI-IAM (Java)",
    "url": "https://github.com/huizhi-ai/AI-IAM",
@@ -1389,224 +1605,7 @@
    "matched": [
     "embedding"
    ]
-  },
-  {
-   "uid": "fac946262fb97102",
-   "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
-   "url": "https://arxiv.org/abs/2612.29495",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29495v1 Announce Type: cross Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "b67696487c240c2b",
-   "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-   "url": "https://arxiv.org/abs/2612.29685",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29685v1 Announce Type: cross Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f44d36b1f0f739af",
-   "title": "Defense Against Latent Adversarial Behaviors In Open-Weight LLMs",
-   "url": "https://arxiv.org/abs/2612.29727",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29727v1 Announce Type: cross Abstract: Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets. However, recent papers break that assumption by…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "bcff0a52ebb20a1a",
-   "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-   "url": "https://arxiv.org/abs/2612.29776",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29776v1 Announce Type: cross Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b9f34fb2d233d823",
-   "title": "DuoGate: Action and Context Control for Reliable Language Agents",
-   "url": "https://arxiv.org/abs/2612.29806",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29806v1 Announce Type: cross Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "cc5e7c4bdc0d1837",
-   "title": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
-   "url": "https://arxiv.org/abs/2612.29847",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29847v1 Announce Type: cross Abstract: The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading handwriting from pen movements, recovering typed text…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "772ca5a64aab36d4",
-   "title": "ForgeLM: a solver-grounded language model for steel frame design",
-   "url": "https://arxiv.org/abs/2612.29850",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29850v1 Announce Type: cross Abstract: Language-model design agents can return a structural design that fails the code check with no sign that it does. Borrowing the world-model idea from model-based reinforcement learning, we fine-tune an 8B language model on finite-element results to predict, before any…",
-   "matched": [
-    "fine-tune"
-   ]
-  },
-  {
-   "uid": "1675f065da9db70b",
-   "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
-   "url": "https://arxiv.org/abs/2612.29911",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29911v1 Announce Type: cross Abstract: AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "2581beb51234059c",
-   "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.30089",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30089v1 Announce Type: cross Abstract: For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "2288dfc6be930f6d",
-   "title": "Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning",
-   "url": "https://arxiv.org/abs/2612.30147",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30147v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories:…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "8802ef0764ae1d72",
-   "title": "The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation",
-   "url": "https://arxiv.org/abs/2612.30229",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30229v1 Announce Type: cross Abstract: Pairwise evaluation of language models consumes resources both to generate responses and to judge their quality. Coupled sampling offers a way to reduce this cost by sharing randomness across generators. We study how to use this shared randomness to estimate the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "086bb0bf069c8efb",
-   "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
-   "url": "https://arxiv.org/abs/2612.30616",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30616v1 Announce Type: cross Abstract: We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "d8cd0ea76bb04a5d",
-   "title": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
-   "url": "https://arxiv.org/abs/2612.30824",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30824v1 Announce Type: cross Abstract: Test-time computation strengthens large language model reasoning only when the additional work changes the answer that the system ultimately returns, so deciding where and how much to recompute is central to compute-efficient inference. Existing methods face two…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "0d828c3369c5720b",
-   "title": "The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs",
-   "url": "https://arxiv.org/abs/2612.30868",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30868v1 Announce Type: cross Abstract: As agentic AI systems built on foundation models become widely adopted, the interests of their users and providers can diverge, giving rise to a principal-agent problem. For example, providers may benefit from outputs that are unnecessarily long or deceptive, while…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "591334e3f3323b7b",
-   "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
-   "url": "https://arxiv.org/abs/2612.30897",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30897v1 Announce Type: cross Abstract: Ultrasound examination is a sequential decision-making process: a sonographer interprets the evidence acquired so far, decides where to scan next, and stops once the evidence is sufficient. Previous work on ultrasound AI has largely overlooked this decision loop. In…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "9d11bd3dec38f2a3",
-   "title": "Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.30995",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30995v1 Announce Type: cross Abstract: Post-training compression via low-rank matrix factorizations and tensor networks offers an efficient way to reduce the memory and inference costs of large language models (LLMs) without retraining. However, standard decompositions minimize unweighted reconstruction…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "7b1bead65b9c218c",
-   "title": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
-   "url": "https://arxiv.org/abs/2612.30999",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30999v1 Announce Type: cross Abstract: Adaptive red teaming trains an attacker to find failures in a defender. A previous experiment showed that successful attacker training can narrow the generated attack distribution. This work includes providing a reward to the attacker to maintain a broad attack array.…",
-   "matched": [
-    "lora"
-   ]
-  },
-  {
-   "uid": "819df049f4e061e0",
-   "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
-   "url": "https://arxiv.org/abs/2612.31103",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.31103v1 Announce Type: cross Abstract: Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-device large language model inference. However, their large memory footprint necessitates expert offloading on memory-constrained devices,…",
-   "matched": [
-    "inference"
-   ]
   }
  ],
- "last_run": "2026-12-22T14:28:19.102982+00:00"
+ "last_run": "2026-12-22T22:17:27.313081+00:00"
 }

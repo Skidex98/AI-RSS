@@ -5,8 +5,134 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-12-22T14:28:19Z</updated>
+  <updated>2026-12-22T22:17:27Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>📦 ⭐ 7419 · saadkamal/opensky (JavaScript)</title>
+    <link href="https://github.com/saadkamal/opensky"/>
+    <id>urn:uuid:91d111f3a78e8918</id>
+    <updated>2026-12-22T22:02:29Z</updated>
+    <published>2026-12-22T22:02:29Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: gemini&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/saadkamal/opensky"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13638 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13638"/>
+    <id>urn:uuid:aa5f53d67361afb1</id>
+    <updated>2026-12-22T21:04:11Z</updated>
+    <published>2026-12-22T21:04:11Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;inkling: use OUT_PROD for depth mix (#35255) * ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of rows. With one column or one row the stride in that dimension is never used,…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13638"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13637 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13637"/>
+    <id>urn:uuid:01c5235170e7929e</id>
+    <updated>2026-12-22T20:47:53Z</updated>
+    <published>2026-12-22T20:47:53Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: add a mul_mat path for very small K (#35102) * vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 * vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the offset push constants were dead), pass MAX_K as a specialization…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13637"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13636 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13636"/>
+    <id>urn:uuid:e6e62a0909fb1e2b</id>
+    <updated>2026-12-22T19:54:02Z</updated>
+    <published>2026-12-22T19:54:02Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported (#35377) * vulkan: support fp8 kv * code improvements and fixes * support native fp8 FA * support native fp8 in FA flip shader * enable flip generally on fp8 AMD, relax precision for FP8 native in test-backend-ops * add kv_rows support for fp8 FA * add cm2 support * adapt test-fp8 kv error…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13636"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-agent-sdk-python v0.2.203</title>
+    <link href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203"/>
+    <id>urn:uuid:140cfc59124a3dbb</id>
+    <updated>2026-12-22T19:29:39Z</updated>
+    <published>2026-12-22T19:29:39Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.203/ ```bash pip install claude-agent-sdk==0.2.203 ```&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.254 — v8.4.254 - Ultralytics 8.4.254 Export YOLO models for Axelera Europa and fix RKNN INT8 accuracy (#27894)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254"/>
+    <id>urn:uuid:5fd0df80cce6ddfc</id>
+    <updated>2026-12-22T19:21:39Z</updated>
+    <published>2026-12-22T19:21:39Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary Ultralytics 8.4.254 expands edge deployment support for Axelera Europa and improves RKNN INT8 accuracy, alongside fixes for validation and tracking edge cases. ## 📊 Key Changes - **Axelera Europa support:** Export YOLO models for Europa with `name="europa"`; Metis remains the default. Exports and inference now use Voyager SDK 1.10.0. Europa support is **pre-production**, and models…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.254"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+    <link href="https://openai.com/index/chatgpt-financial-services-updates"/>
+    <id>urn:uuid:74a407484539795c</id>
+    <updated>2026-12-22T19:00:00Z</updated>
+    <published>2026-12-22T19:00:00Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/chatgpt-financial-services-updates"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 langchain-ai/langgraph 1.3.6 — langgraph==1.3.6</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.6"/>
+    <id>urn:uuid:22365d56ab61b4d3</id>
+    <updated>2026-12-22T18:54:43Z</updated>
+    <published>2026-12-22T18:54:43Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.6"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13633 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13633"/>
+    <id>urn:uuid:85c62fe95bea47f2</id>
+    <updated>2026-12-22T18:51:06Z</updated>
+    <published>2026-12-22T18:51:06Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;CUDA: group MMVQ mat-vecs that share src1 (#34307) Co-authored-by: praneshgo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13633/llama-b13633-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13633"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/claude-code v2.1.356</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356"/>
+    <id>urn:uuid:9d8903bbd4b194c2</id>
+    <updated>2026-12-22T18:45:18Z</updated>
+    <published>2026-12-22T18:45:18Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's changed - Bug fixes and reliability improvements&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 langchain-ai/langgraph checkpoint==4.4.2 — langgraph-checkpoint==4.4.2</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2"/>
+    <id>urn:uuid:bc335f5ce2b99607</id>
+    <updated>2026-12-22T18:40:04Z</updated>
+    <published>2026-12-22T18:40:04Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 anthropics/anthropic-sdk-python v2.25.0</title>
+    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0"/>
+    <id>urn:uuid:89e4e9251ecc56c0</id>
+    <updated>2026-12-22T18:33:11Z</updated>
+    <published>2026-12-22T18:33:11Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit.…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13630 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13630"/>
+    <id>urn:uuid:962fdaf3158c1205</id>
+    <updated>2026-12-22T18:32:05Z</updated>
+    <published>2026-12-22T18:32:05Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ui: keep Llama Chat's settings in ~/.config/llama/ui.json (#34711) * ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settings store reads it at start and on focus, and writes it shortly after a setting changes; the first time, the file starts…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13630"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 293 · casoukmilert/strata (Python)</title>
+    <link href="https://github.com/casoukmilert/strata"/>
+    <id>urn:uuid:ea56b247b454a67d</id>
+    <updated>2026-12-22T16:45:05Z</updated>
+    <published>2026-12-22T16:45:05Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/casoukmilert/strata"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 JimLiu/baoyu-skills</title>
     <link href="https://github.com/JimLiu/baoyu-skills"/>
@@ -114,6 +240,15 @@
     <published>2026-12-22T12:38:59Z</published>
     <category term="RELEASE"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's Changed * chore(deps): bump the rust-dependencies group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/langfuse/langfuse/pull/22465 * fix(web): show API key expiry errors inline and gate forbidden label/member actions (LFE-17647) by @nkabardin in https://github.com/langfuse/langfuse/pull/22455 * test(web): anchor topics result windows to now by @nkabardin in…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/langfuse/langfuse/releases/tag/v4.102.0"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 An update on OpenAI’s approach to safety cases</title>
+    <link href="https://openai.com/index/openai-safety-cases-update"/>
+    <id>urn:uuid:542ff4acf720eaa6</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <published>2026-12-22T12:00:00Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/openai-safety-cases-update"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>🚀 ggml-org/llama.cpp b13604 (pre)</title>
@@ -233,6 +368,15 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary YOLO 8.4.253 adds **native YOLO26-OCR** for multilingual text recognition and direct PDF input, while simplifying the OCR experience and tightening a couple of Jetson-related fixes. ## 📊 Key Changes - 🔤 **One model detects and reads text:** YOLO26-OCR is available in five sizes, from `yolo26n-ocr.pt` to `yolo26x-ocr.pt`. Its crop-free design handles nine scripts, including Latin,…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.253"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>📰 Opening an OpenAI Office in Canada</title>
+    <link href="https://openai.com/index/opening-an-openai-office-in-canada"/>
+    <id>urn:uuid:d06eb705dac89fa5</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <published>2026-12-22T00:00:00Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/opening-an-openai-office-in-canada"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>📰 Quoting Artificial Analysis</title>
     <link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/"/>
     <id>urn:uuid:f39c28966c8a5390</id>
@@ -312,6 +456,15 @@
     <published>2026-12-21T21:23:16Z</published>
     <category term="RELEASE"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ggml: name split host weight copies # #s (#34482) Since #33256 the per-split copies of host weights are named s # # . Eval callbacks that read the weight name between the first two '#' get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight under CUDA0 and stops on an inconsistent size. Move the split index to the suffix, so all the scheduler copies share the…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13584"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 64 · flufy3d/MemKernel (C++)</title>
+    <link href="https://github.com/flufy3d/MemKernel"/>
+    <id>urn:uuid:e2c50533d18ce888</id>
+    <updated>2026-12-21T21:00:43Z</updated>
+    <published>2026-12-21T21:00:43Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Memory as an operating system. Fixed-byte memory for frontier LLM agents.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/flufy3d/MemKernel"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>📦 ⭐ 208 · Carm1ne6/jailbreak-every-ai (PowerShell)</title>
@@ -656,6 +809,15 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, rag, vector search, langgraph, langchain&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/henryk149/langchain-ai-sdk-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>📦 ⭐ 630 · JoasASantos/artex-arsenal-kit (Python)</title>
+    <link href="https://github.com/JoasASantos/artex-arsenal-kit"/>
+    <id>urn:uuid:b62d047fb449f51c</id>
+    <updated>2026-12-21T12:32:58Z</updated>
+    <published>2026-12-21T12:32:58Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/JoasASantos/artex-arsenal-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>📦 ⭐ 914 · huizhi-ai/AI-IAM (Java)</title>
     <link href="https://github.com/huizhi-ai/AI-IAM"/>
     <id>urn:uuid:cb3ac631d04fbf9b</id>
@@ -924,167 +1086,5 @@
     <published>2026-12-21T05:00:00Z</published>
     <category term="PAPER"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.31221v1 Announce Type: new Abstract: We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.31221"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly</title>
-    <link href="https://arxiv.org/abs/2612.29495"/>
-    <id>urn:uuid:fac946262fb97102</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29495v1 Announce Type: cross Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29495"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics</title>
-    <link href="https://arxiv.org/abs/2612.29685"/>
-    <id>urn:uuid:b67696487c240c2b</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29685v1 Announce Type: cross Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29685"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Defense Against Latent Adversarial Behaviors In Open-Weight LLMs</title>
-    <link href="https://arxiv.org/abs/2612.29727"/>
-    <id>urn:uuid:f44d36b1f0f739af</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29727v1 Announce Type: cross Abstract: Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets. However, recent papers break that assumption by…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29727"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates</title>
-    <link href="https://arxiv.org/abs/2612.29776"/>
-    <id>urn:uuid:bcff0a52ebb20a1a</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29776v1 Announce Type: cross Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM "gate" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29776"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 DuoGate: Action and Context Control for Reliable Language Agents</title>
-    <link href="https://arxiv.org/abs/2612.29806"/>
-    <id>urn:uuid:b9f34fb2d233d823</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29806v1 Announce Type: cross Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29806"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models</title>
-    <link href="https://arxiv.org/abs/2612.29847"/>
-    <id>urn:uuid:cc5e7c4bdc0d1837</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29847v1 Announce Type: cross Abstract: The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading handwriting from pen movements, recovering typed text…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29847"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 ForgeLM: a solver-grounded language model for steel frame design</title>
-    <link href="https://arxiv.org/abs/2612.29850"/>
-    <id>urn:uuid:772ca5a64aab36d4</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29850v1 Announce Type: cross Abstract: Language-model design agents can return a structural design that fails the code check with no sign that it does. Borrowing the world-model idea from model-based reinforcement learning, we fine-tune an 8B language model on finite-element results to predict, before any…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tune&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29850"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents</title>
-    <link href="https://arxiv.org/abs/2612.29911"/>
-    <id>urn:uuid:1675f065da9db70b</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.29911v1 Announce Type: cross Abstract: AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29911"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents</title>
-    <link href="https://arxiv.org/abs/2612.30089"/>
-    <id>urn:uuid:2581beb51234059c</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30089v1 Announce Type: cross Abstract: For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30089"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning</title>
-    <link href="https://arxiv.org/abs/2612.30147"/>
-    <id>urn:uuid:2288dfc6be930f6d</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30147v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories:…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30147"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation</title>
-    <link href="https://arxiv.org/abs/2612.30229"/>
-    <id>urn:uuid:8802ef0764ae1d72</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30229v1 Announce Type: cross Abstract: Pairwise evaluation of language models consumes resources both to generate responses and to judge their quality. Coupled sampling offers a way to reduce this cost by sharing randomness across generators. We study how to use this shared randomness to estimate the…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30229"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules</title>
-    <link href="https://arxiv.org/abs/2612.30616"/>
-    <id>urn:uuid:086bb0bf069c8efb</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30616v1 Announce Type: cross Abstract: We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30616"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning</title>
-    <link href="https://arxiv.org/abs/2612.30824"/>
-    <id>urn:uuid:d8cd0ea76bb04a5d</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30824v1 Announce Type: cross Abstract: Test-time computation strengthens large language model reasoning only when the additional work changes the answer that the system ultimately returns, so deciding where and how much to recompute is central to compute-efficient inference. Existing methods face two…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30824"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs</title>
-    <link href="https://arxiv.org/abs/2612.30868"/>
-    <id>urn:uuid:0d828c3369c5720b</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30868v1 Announce Type: cross Abstract: As agentic AI systems built on foundation models become widely adopted, the interests of their users and providers can diverge, giving rise to a principal-agent problem. For example, providers may benefit from outputs that are unnecessarily long or deceptive, while…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30868"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination</title>
-    <link href="https://arxiv.org/abs/2612.30897"/>
-    <id>urn:uuid:591334e3f3323b7b</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30897v1 Announce Type: cross Abstract: Ultrasound examination is a sequential decision-making process: a sonographer interprets the evidence acquired so far, decides where to scan next, and stops once the evidence is sufficient. Previous work on ultrasound AI has largely overlooked this decision loop. In…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: agentic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30897"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models</title>
-    <link href="https://arxiv.org/abs/2612.30995"/>
-    <id>urn:uuid:9d11bd3dec38f2a3</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30995v1 Announce Type: cross Abstract: Post-training compression via low-rank matrix factorizations and tensor networks offers an efficient way to reduce the memory and inference costs of large language models (LLMs) without retraining. However, standard decompositions minimize unweighted reconstruction…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30995"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters</title>
-    <link href="https://arxiv.org/abs/2612.30999"/>
-    <id>urn:uuid:7b1bead65b9c218c</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.30999v1 Announce Type: cross Abstract: Adaptive red teaming trains an attacker to find failures in a defender. A previous experiment showed that successful attacker training can narrow the generated attack distribution. This work includes providing a reward to the attacker to maintain a broad attack array.…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30999"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference</title>
-    <link href="https://arxiv.org/abs/2612.31103"/>
-    <id>urn:uuid:819df049f4e061e0</id>
-    <updated>2026-12-21T05:00:00Z</updated>
-    <published>2026-12-21T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2612.31103v1 Announce Type: cross Abstract: Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-device large language model inference. However, their large memory footprint necessitates expert offloading on memory-constrained devices,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.31103"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
