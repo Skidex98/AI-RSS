@@ -5,8 +5,89 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2026-12-23T14:11:44Z</updated>
+  <updated>2026-12-23T22:02:27Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13671 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13671"/>
+    <id>urn:uuid:e40194a56cadfbb4</id>
+    <updated>2026-12-23T21:50:33Z</updated>
+    <published>2026-12-23T21:50:33Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;server : move mtmd embeddings to llama_batch_ext directly (#35273) * server : move mtmd embeddings to llama_batch_ext directly * server : release the previous mtmd batch before encoding the next one **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13671/llama-b13671-bin-macos-arm64.tar.gz) - macOS Apple…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13671"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13669 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13669"/>
+    <id>urn:uuid:08a0f97a84783344</id>
+    <updated>2026-12-23T21:08:33Z</updated>
+    <published>2026-12-23T21:08:33Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ggml-et: propagate non-positive norm scale instead of early return (#34817) rms_norm_f32, rms_norm_mul_f32, and norm_f32 returned -1 early when !(scale &amp;gt; 0.0f) (such as a NaN row or an overflowing row where et_powf(+Inf, -0.5f) == 0.0f). Inside uberkernel.c, a non-zero return exits the fused segment immediately, so threads hitting a bad row skip the next global barrier while threads on other rows…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13669"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 63 · galihteixeira/langchain (Rust)</title>
+    <link href="https://github.com/galihteixeira/langchain"/>
+    <id>urn:uuid:cdeefe75dfe2bfe6</id>
+    <updated>2026-12-23T21:02:29Z</updated>
+    <published>2026-12-23T21:02:29Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Builds context-aware LLM applications with chains, agents, retrieval and memory primitives in LangChain.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, langchain&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/galihteixeira/langchain"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13668 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13668"/>
+    <id>urn:uuid:85c0122f48d192e5</id>
+    <updated>2026-12-23T20:52:01Z</updated>
+    <published>2026-12-23T20:52:01Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;ggml: compute GLU in place (#34944) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13668/llama-b13668-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13668"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13667 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13667"/>
+    <id>urn:uuid:5ecc7c1aec3225cb</id>
+    <updated>2026-12-23T20:36:23Z</updated>
+    <published>2026-12-23T20:36:23Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;cuda : overlap MoE shared expert with in-graph cache fills in graph_optimize (#35512) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13667/llama-b13667-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13667"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13666 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13666"/>
+    <id>urn:uuid:94dba7ebdab827d7</id>
+    <updated>2026-12-23T20:17:06Z</updated>
+    <published>2026-12-23T20:17:06Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns (#35594) Remap the reserved UE4M3 value 0x7F before decoding on GCN and CDNA. Zero already decodes to zero. Avoiding the early return lets LLVM reuse the weight permutations and scales across columns. Refs #27 Assisted-by: ChatGPT **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13666"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 301 · erfanzar/inferrax (Rust)</title>
+    <link href="https://github.com/erfanzar/inferrax"/>
+    <id>urn:uuid:ebbc0b4da929c61e</id>
+    <updated>2026-12-23T19:35:01Z</updated>
+    <published>2026-12-23T19:35:01Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/erfanzar/inferrax"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 23397 · the-shop/mitnc (?)</title>
+    <link href="https://github.com/the-shop/mitnc"/>
+    <id>urn:uuid:77876fcfa51aa7a7</id>
+    <updated>2026-12-23T15:41:27Z</updated>
+    <published>2026-12-23T15:41:27Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, anthropic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/the-shop/mitnc"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 unslothai/unsloth v0.1.941-beta — Git in Chat + New Side Panel + Folders</title>
+    <link href="https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta"/>
+    <id>urn:uuid:1cde6e150cd7a899</id>
+    <updated>2026-12-23T14:12:48Z</updated>
+    <published>2026-12-23T14:12:48Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming! https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de ## Highlights - **Git in chat**…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 NVIDIA/hyperflare-inference</title>
     <link href="https://github.com/NVIDIA/hyperflare-inference"/>
@@ -215,6 +296,15 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.204/ ```bash pip install claude-agent-sdk==0.2.204 ```&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>📦 ⭐ 847 · huizhi-ai/AI-IAM (Java)</title>
+    <link href="https://github.com/huizhi-ai/AI-IAM"/>
+    <id>urn:uuid:cb3ac631d04fbf9b</id>
+    <updated>2026-12-23T03:15:13Z</updated>
+    <published>2026-12-23T03:15:13Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Enterprise Identity, RBAC &amp;amp; Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX &amp;amp; MCP Gateway)&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/huizhi-ai/AI-IAM"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>🚀 anthropics/claude-code v2.1.357</title>
     <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.357"/>
     <id>urn:uuid:ad3f0c1f4566ce15</id>
@@ -222,6 +312,51 @@
     <published>2026-12-23T03:05:04Z</published>
     <category term="RELEASE"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## What's changed - Bug fixes and reliability improvements&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.357"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 62 · krivera44/portkey-ai (Rust)</title>
+    <link href="https://github.com/krivera44/portkey-ai"/>
+    <id>urn:uuid:14b22a21756b5c2a</id>
+    <updated>2026-12-23T00:09:26Z</updated>
+    <published>2026-12-23T00:09:26Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/krivera44/portkey-ai"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 61 · eko-reddy/vectara (Rust)</title>
+    <link href="https://github.com/eko-reddy/vectara"/>
+    <id>urn:uuid:6bab7716cbbf1ac9</id>
+    <updated>2026-12-23T00:09:19Z</updated>
+    <published>2026-12-23T00:09:19Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: rag&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/eko-reddy/vectara"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 63 · deshmukhsheng74/koboldcpp (Rust)</title>
+    <link href="https://github.com/deshmukhsheng74/koboldcpp"/>
+    <id>urn:uuid:3f6763a94c03204d</id>
+    <updated>2026-12-23T00:07:54Z</updated>
+    <published>2026-12-23T00:07:54Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/deshmukhsheng74/koboldcpp"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 66 · catherineverma3159/cerebras-cloud (Rust)</title>
+    <link href="https://github.com/catherineverma3159/cerebras-cloud"/>
+    <id>urn:uuid:c6c4ad2e91c6503f</id>
+    <updated>2026-12-23T00:07:07Z</updated>
+    <published>2026-12-23T00:07:07Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Cerebras Cloud, from Cerebras Systems, provides hosted inference access to Wafer Scale Engine models for Windows developers, with streaming token endpoints and per-request usage tracking.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/catherineverma3159/cerebras-cloud"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Animating worlds</title>
+    <link href="https://openai.com/index/animating-worlds"/>
+    <id>urn:uuid:84d5c7fa274e7642</id>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-23T00:00:00Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;A deeper preview of how artists can use AI to create and refine fully editable animations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/animating-worlds"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>📰 Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
@@ -474,6 +609,15 @@
     <published>2026-12-22T14:28:04Z</published>
     <category term="REPO"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub Trending — Python&lt;/p&gt;&lt;p&gt;3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. https://aaskills.tech/ Agentic Awesome Skills | AI Skills AAS Core Agentic Awesome Skills is a library of 3,899+ installable skills for AI…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, gemini, mcp, agentic, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/sickn33/agentic-awesome-skills"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 973 · hejingzhouai/geminidock (Python)</title>
+    <link href="https://github.com/hejingzhouai/geminidock"/>
+    <id>urn:uuid:96ee79e4a3bc5d57</id>
+    <updated>2026-12-22T14:17:25Z</updated>
+    <published>2026-12-22T14:17:25Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp;amp; CLI&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, gemini, mcp, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/hejingzhouai/geminidock"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>🚀 langfuse/langfuse v4.103.0</title>
@@ -942,149 +1086,5 @@
     <published>2026-12-21T15:32:00Z</published>
     <category term="REPO"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/HyunSeob/droidpod"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13574 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13574"/>
-    <id>urn:uuid:0a7273c3b7c9ee02</id>
-    <updated>2026-12-21T15:24:57Z</updated>
-    <published>2026-12-21T15:24:57Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vocab : split digits individually for DeepSeek LLM (#35304) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13574/llama-b13574-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13574"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 daijro/camoufox v159.0-beta.52 (pre)</title>
-    <link href="https://github.com/daijro/camoucat/releases/tag/v159.0-beta.52"/>
-    <id>urn:uuid:eec71b4b35d46358</id>
-    <updated>2026-12-21T15:22:13Z</updated>
-    <published>2026-12-21T15:22:13Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;Bundles uBlock Origin 1.75.4. ## What's Changed * Resolve an unknown font family to the default sans on Windows and macOS by @JWriter20 in https://github.com/daijro/camoucat/pull/1281 * Report real Firefox font lists, and render an alias only when it is claimed by @JWriter20 in https://github.com/daijro/camoucat/pull/1283 **Full Changelog**:…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/daijro/camoucat/releases/tag/v159.0-beta.52"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13572 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13572"/>
-    <id>urn:uuid:b90268f09a02cca6</id>
-    <updated>2026-12-21T14:14:47Z</updated>
-    <published>2026-12-21T14:14:47Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;vocab : fix AFMOE, SUPERBPE, TINY_AYA and LAGUNA pre-tokenization (Laguna based on #30996 by @tkran2) (#35303) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13572/llama-b13572-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13572"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13571 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13571"/>
-    <id>urn:uuid:43fbc5a3812e721e</id>
-    <updated>2026-12-21T14:01:37Z</updated>
-    <published>2026-12-21T14:01:37Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;server : guard router requests against eviction and separate child cleanup from model status (#35268) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13571/llama-b13571-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13571"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📰 Introducing OpenAI Voyager</title>
-    <link href="https://openai.com/index/voyager"/>
-    <id>urn:uuid:addc6027e1d203be</id>
-    <updated>2026-12-21T14:00:00Z</updated>
-    <published>2026-12-21T14:00:00Z</published>
-    <category term="NEWS"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; OpenAI News&lt;/p&gt;&lt;p&gt;OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.&lt;/p&gt;&lt;p&gt;&lt;a href="https://openai.com/index/voyager"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 modelcontextprotocol/python-sdk v2.4.1 — v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging</title>
-    <link href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1"/>
-    <id>urn:uuid:d874ade0a1041bb9</id>
-    <updated>2026-12-21T13:12:47Z</updated>
-    <published>2026-12-21T13:12:47Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## ⚡ Bounded JSON decoding, elicitation lists, and Rich logging `mcp` 2.4.1 tightens request parsing and logging bounds on the `2.x` line and refreshes the getting-started documentation. ```console pip install --upgrade mcp==2.4.1 ``` - **Decode `2026-07-28` Streamable HTTP bodies with `pydantic_core.from_json()`** ([#4170](https://github.com/modelcontextprotocol/python-sdk/pull/4170)). Modern…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 ggml-org/llama.cpp b13569 (pre)</title>
-    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13569"/>
-    <id>urn:uuid:5a986575c0808b3b</id>
-    <updated>2026-12-21T13:10:16Z</updated>
-    <published>2026-12-21T13:10:16Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;cuda : fix nvcc build with GCC AMX intrinsics (#34991) Assisted-by: Codex Co-authored-by: Christoph Schmidt-Hieber **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13569/llama-b13569-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13569"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 unslothai/unsloth v0.1.940-beta — Compaction Improvements</title>
-    <link href="https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta"/>
-    <id>urn:uuid:3c2179b4db241e7b</id>
-    <updated>2026-12-21T13:07:47Z</updated>
-    <published>2026-12-21T13:07:47Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;You can now choose auto-compaction thresholds, and compaction has greately improved allowing graceful recovery across running tool calls, file edits and reasoning,. Also connect Claude Desktop and Claude CLI to your local model via Unsloth ## Highlights - **More accurate + adjustable Auto-compact**: tools, writes, reasoning resumes smoothly + set manually - **Claude Desktop**: Settings &amp;gt; Agents…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>🚀 modelcontextprotocol/python-sdk v1.30.1 — v1.30.1 - Validation, OAuth, logging, and error handling fixes</title>
-    <link href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1"/>
-    <id>urn:uuid:7e50a78a20c807f8</id>
-    <updated>2026-12-21T13:05:29Z</updated>
-    <published>2026-12-21T13:05:29Z</published>
-    <category term="RELEASE"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## ⚡ Maintenance fixes for validation, OAuth, logging, and error handling `mcp` 1.30.1 is a maintenance release of the `1.x` line (`2.x` is the current stable line; `1.x` docs live at https://py.sdk.modelcontextprotocol.io/v1/). It speeds up Pydantic and OAuth scope validation, binds stored OAuth tokens to their issuing authorization server, avoids leaking unhandled server exception messages on…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 355 · vault8849/agents-animation-kit (JavaScript)</title>
-    <link href="https://github.com/vault8849/agents-animation-kit"/>
-    <id>urn:uuid:75f192628212d79c</id>
-    <updated>2026-12-21T13:01:25Z</updated>
-    <published>2026-12-21T13:01:25Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Production Agent Skills for Agents &amp;amp; Animation Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/vault8849/agents-animation-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 355 · louiesantiago/landing-page-macos-kit (JavaScript)</title>
-    <link href="https://github.com/louiesantiago/landing-page-macos-kit"/>
-    <id>urn:uuid:f1d4b45fcdef9581</id>
-    <updated>2026-12-21T13:01:22Z</updated>
-    <published>2026-12-21T13:01:22Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Production Agent Skills for Landing Page &amp;amp; Macos Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/louiesantiago/landing-page-macos-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 355 · scree5909/openapi-rest-design-kit (JavaScript)</title>
-    <link href="https://github.com/scree5909/openapi-rest-design-kit"/>
-    <id>urn:uuid:afccfb8e17c3009f</id>
-    <updated>2026-12-21T13:01:13Z</updated>
-    <published>2026-12-21T13:01:13Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;OpenAPI 3.1 Specification, REST Pagination &amp;amp; SDK Codegen Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/scree5909/openapi-rest-design-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 356 · falconer1340/vector-search-rag-kit (JavaScript)</title>
-    <link href="https://github.com/falconer1340/vector-search-rag-kit"/>
-    <id>urn:uuid:943f0c8bbced2b82</id>
-    <updated>2026-12-21T13:01:12Z</updated>
-    <published>2026-12-21T13:01:12Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Hybrid Vector Search, Reranking, pgvector &amp;amp; Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, rag, vector search, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/falconer1340/vector-search-rag-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 355 · mullen48/bun-hono-kit (JavaScript)</title>
-    <link href="https://github.com/mullen48/bun-hono-kit"/>
-    <id>urn:uuid:bc759732ef1d72be</id>
-    <updated>2026-12-21T13:01:07Z</updated>
-    <published>2026-12-21T13:01:07Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Bun Runtime, Hono Edge API &amp;amp; WebSockets Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: claude, claude code&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/mullen48/bun-hono-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 355 · henryk149/langchain-ai-sdk-kit (JavaScript)</title>
-    <link href="https://github.com/henryk149/langchain-ai-sdk-kit"/>
-    <id>urn:uuid:368d89f8b13a4e5b</id>
-    <updated>2026-12-21T13:01:05Z</updated>
-    <published>2026-12-21T13:01:05Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, rag, vector search, langgraph, langchain&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/henryk149/langchain-ai-sdk-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📦 ⭐ 630 · JoasASantos/artex-arsenal-kit (Python)</title>
-    <link href="https://github.com/JoasASantos/artex-arsenal-kit"/>
-    <id>urn:uuid:b62d047fb449f51c</id>
-    <updated>2026-12-21T12:32:58Z</updated>
-    <published>2026-12-21T12:32:58Z</published>
-    <category term="REPO"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/JoasASantos/artex-arsenal-kit"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,5 +1,14 @@
 {
  "seen": [
+  "e40194a56cadfbb4",
+  "08a0f97a84783344",
+  "cdeefe75dfe2bfe6",
+  "85c0122f48d192e5",
+  "5ecc7c1aec3225cb",
+  "94dba7ebdab827d7",
+  "ebbc0b4da929c61e",
+  "77876fcfa51aa7a7",
+  "1cde6e150cd7a899",
   "1c60911de4ecca0b",
   "f2b88e20e9f39d48",
   "1f76e18e93c3adee",
@@ -23,7 +32,13 @@
   "083206a36b23d910",
   "3ccd92ccccb3e86b",
   "7efae8b23096c027",
+  "cb3ac631d04fbf9b",
   "ad3f0c1f4566ce15",
+  "14b22a21756b5c2a",
+  "6bab7716cbbf1ac9",
+  "3f6763a94c03204d",
+  "c6c4ad2e91c6503f",
+  "84d5c7fa274e7642",
   "296d81f0b569f138",
   "6c475eb6db336d7a",
   "226c8f731bfd2e80",
@@ -52,6 +67,7 @@
   "c8d3f740f442348d",
   "829d270024e972f5",
   "c7340e3c3b8af581",
+  "96ee79e4a3bc5d57",
   "8ddeb896f897739a",
   "0d16cffa92a9e335",
   "2d88475540a6a1d0",
@@ -103,25 +119,120 @@
   "ffcc81d2f093620e",
   "c443ff4fba94d795",
   "0a400095948a542f",
-  "eb859da1033997ec",
-  "0a7273c3b7c9ee02",
-  "eec71b4b35d46358",
-  "b90268f09a02cca6",
-  "43fbc5a3812e721e",
-  "addc6027e1d203be",
-  "d874ade0a1041bb9",
-  "5a986575c0808b3b",
-  "3c2179b4db241e7b",
-  "7e50a78a20c807f8",
-  "75f192628212d79c",
-  "f1d4b45fcdef9581",
-  "afccfb8e17c3009f",
-  "943f0c8bbced2b82",
-  "bc759732ef1d72be",
-  "368d89f8b13a4e5b",
-  "b62d047fb449f51c"
+  "eb859da1033997ec"
  ],
  "items": [
+  {
+   "uid": "e40194a56cadfbb4",
+   "title": "ggml-org/llama.cpp b13671 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13671",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T21:50:33+00:00",
+   "summary": "server : move mtmd embeddings to llama_batch_ext directly (#35273) * server : move mtmd embeddings to llama_batch_ext directly * server : release the previous mtmd batch before encoding the next one **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13671/llama-b13671-bin-macos-arm64.tar.gz) - macOS Apple…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "08a0f97a84783344",
+   "title": "ggml-org/llama.cpp b13669 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13669",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T21:08:33+00:00",
+   "summary": "ggml-et: propagate non-positive norm scale instead of early return (#34817) rms_norm_f32, rms_norm_mul_f32, and norm_f32 returned -1 early when !(scale > 0.0f) (such as a NaN row or an overflowing row where et_powf(+Inf, -0.5f) == 0.0f). Inside uberkernel.c, a non-zero return exits the fused segment immediately, so threads hitting a bad row skip the next global barrier while threads on other rows…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "cdeefe75dfe2bfe6",
+   "title": "⭐ 63 · galihteixeira/langchain (Rust)",
+   "url": "https://github.com/galihteixeira/langchain",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T21:02:29+00:00",
+   "summary": "Builds context-aware LLM applications with chains, agents, retrieval and memory primitives in LangChain.",
+   "matched": [
+    "llm",
+    "langchain"
+   ]
+  },
+  {
+   "uid": "85c0122f48d192e5",
+   "title": "ggml-org/llama.cpp b13668 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13668",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T20:52:01+00:00",
+   "summary": "ggml: compute GLU in place (#34944) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13668/llama-b13668-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "5ecc7c1aec3225cb",
+   "title": "ggml-org/llama.cpp b13667 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13667",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T20:36:23+00:00",
+   "summary": "cuda : overlap MoE shared expert with in-graph cache fills in graph_optimize (#35512) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13667/llama-b13667-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "94dba7ebdab827d7",
+   "title": "ggml-org/llama.cpp b13666 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13666",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T20:17:06+00:00",
+   "summary": "HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns (#35594) Remap the reserved UE4M3 value 0x7F before decoding on GCN and CDNA. Zero already decodes to zero. Avoiding the early return lets LLVM reuse the weight permutations and scales across columns. Refs #27 Assisted-by: ChatGPT **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ebbc0b4da929c61e",
+   "title": "⭐ 301 · erfanzar/inferrax (Rust)",
+   "url": "https://github.com/erfanzar/inferrax",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T19:35:01+00:00",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "77876fcfa51aa7a7",
+   "title": "⭐ 23397 · the-shop/mitnc (?)",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T15:41:27+00:00",
+   "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "1cde6e150cd7a899",
+   "title": "unslothai/unsloth v0.1.941-beta — Git in Chat + New Side Panel + Folders",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T14:12:48+00:00",
+   "summary": "You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming! https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de ## Highlights - **Git in chat**…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "1c60911de4ecca0b",
    "title": "NVIDIA/hyperflare-inference",
@@ -408,6 +519,18 @@
    ]
   },
   {
+   "uid": "cb3ac631d04fbf9b",
+   "title": "⭐ 847 · huizhi-ai/AI-IAM (Java)",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T03:15:13+00:00",
+   "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
    "uid": "ad3f0c1f4566ce15",
    "title": "anthropics/claude-code v2.1.357",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
@@ -415,6 +538,67 @@
    "category": "release",
    "published": "2026-12-23T03:05:04+00:00",
    "summary": "## What's changed - Bug fixes and reliability improvements",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "14b22a21756b5c2a",
+   "title": "⭐ 62 · krivera44/portkey-ai (Rust)",
+   "url": "https://github.com/krivera44/portkey-ai",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T00:09:26+00:00",
+   "summary": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "6bab7716cbbf1ac9",
+   "title": "⭐ 61 · eko-reddy/vectara (Rust)",
+   "url": "https://github.com/eko-reddy/vectara",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T00:09:19+00:00",
+   "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "3f6763a94c03204d",
+   "title": "⭐ 63 · deshmukhsheng74/koboldcpp (Rust)",
+   "url": "https://github.com/deshmukhsheng74/koboldcpp",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T00:07:54+00:00",
+   "summary": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "c6c4ad2e91c6503f",
+   "title": "⭐ 66 · catherineverma3159/cerebras-cloud (Rust)",
+   "url": "https://github.com/catherineverma3159/cerebras-cloud",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T00:07:07+00:00",
+   "summary": "Cerebras Cloud, from Cerebras Systems, provides hosted inference access to Wafer Scale Engine models for Windows developers, with streaming token endpoints and per-request usage tracking.",
+   "matched": [
+    "inference"
+   ]
+  },
+  {
+   "uid": "84d5c7fa274e7642",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI News",
+   "category": "news",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "matched": [
     "*"
    ]
@@ -759,6 +943,21 @@
     "gemini",
     "mcp",
     "agentic",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "96ee79e4a3bc5d57",
+   "title": "⭐ 973 · hejingzhouai/geminidock (Python)",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-22T14:17:25+00:00",
+   "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "matched": [
+    "claude",
+    "gemini",
+    "mcp",
     "claude code"
    ]
   },
@@ -1404,210 +1603,7 @@
    "matched": [
     "mcp"
    ]
-  },
-  {
-   "uid": "0a7273c3b7c9ee02",
-   "title": "ggml-org/llama.cpp b13574 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T15:24:57+00:00",
-   "summary": "vocab : split digits individually for DeepSeek LLM (#35304) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13574/llama-b13574-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "eec71b4b35d46358",
-   "title": "daijro/camoufox v159.0-beta.52 (pre)",
-   "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.52",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T15:22:13+00:00",
-   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Resolve an unknown font family to the default sans on Windows and macOS by @JWriter20 in https://github.com/daijro/camoucat/pull/1281 * Report real Firefox font lists, and render an alias only when it is claimed by @JWriter20 in https://github.com/daijro/camoucat/pull/1283 **Full Changelog**:…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "b90268f09a02cca6",
-   "title": "ggml-org/llama.cpp b13572 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13572",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T14:14:47+00:00",
-   "summary": "vocab : fix AFMOE, SUPERBPE, TINY_AYA and LAGUNA pre-tokenization (Laguna based on #30996 by @tkran2) (#35303) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13572/llama-b13572-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "43fbc5a3812e721e",
-   "title": "ggml-org/llama.cpp b13571 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13571",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T14:01:37+00:00",
-   "summary": "server : guard router requests against eviction and separate child cleanup from model status (#35268) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13571/llama-b13571-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "addc6027e1d203be",
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "source": "OpenAI News",
-   "category": "news",
-   "published": "2026-12-21T14:00:00+00:00",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "d874ade0a1041bb9",
-   "title": "modelcontextprotocol/python-sdk v2.4.1 — v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T13:12:47+00:00",
-   "summary": "## ⚡ Bounded JSON decoding, elicitation lists, and Rich logging `mcp` 2.4.1 tightens request parsing and logging bounds on the `2.x` line and refreshes the getting-started documentation. ```console pip install --upgrade mcp==2.4.1 ``` - **Decode `2026-07-28` Streamable HTTP bodies with `pydantic_core.from_json()`** ([#4170](https://github.com/modelcontextprotocol/python-sdk/pull/4170)). Modern…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "5a986575c0808b3b",
-   "title": "ggml-org/llama.cpp b13569 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13569",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T13:10:16+00:00",
-   "summary": "cuda : fix nvcc build with GCC AMX intrinsics (#34991) Assisted-by: Codex Co-authored-by: Christoph Schmidt-Hieber **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13569/llama-b13569-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "3c2179b4db241e7b",
-   "title": "unslothai/unsloth v0.1.940-beta — Compaction Improvements",
-   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T13:07:47+00:00",
-   "summary": "You can now choose auto-compaction thresholds, and compaction has greately improved allowing graceful recovery across running tool calls, file edits and reasoning,. Also connect Claude Desktop and Claude CLI to your local model via Unsloth ## Highlights - **More accurate + adjustable Auto-compact**: tools, writes, reasoning resumes smoothly + set manually - **Claude Desktop**: Settings > Agents…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "7e50a78a20c807f8",
-   "title": "modelcontextprotocol/python-sdk v1.30.1 — v1.30.1 - Validation, OAuth, logging, and error handling fixes",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T13:05:29+00:00",
-   "summary": "## ⚡ Maintenance fixes for validation, OAuth, logging, and error handling `mcp` 1.30.1 is a maintenance release of the `1.x` line (`2.x` is the current stable line; `1.x` docs live at https://py.sdk.modelcontextprotocol.io/v1/). It speeds up Pydantic and OAuth scope validation, binds stored OAuth tokens to their issuing authorization server, avoids leaking unhandled server exception messages on…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "75f192628212d79c",
-   "title": "⭐ 355 · vault8849/agents-animation-kit (JavaScript)",
-   "url": "https://github.com/vault8849/agents-animation-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T13:01:25+00:00",
-   "summary": "Production Agent Skills for Agents & Animation Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "f1d4b45fcdef9581",
-   "title": "⭐ 355 · louiesantiago/landing-page-macos-kit (JavaScript)",
-   "url": "https://github.com/louiesantiago/landing-page-macos-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T13:01:22+00:00",
-   "summary": "Production Agent Skills for Landing Page & Macos Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "afccfb8e17c3009f",
-   "title": "⭐ 355 · scree5909/openapi-rest-design-kit (JavaScript)",
-   "url": "https://github.com/scree5909/openapi-rest-design-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T13:01:13+00:00",
-   "summary": "OpenAPI 3.1 Specification, REST Pagination & SDK Codegen Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "943f0c8bbced2b82",
-   "title": "⭐ 356 · falconer1340/vector-search-rag-kit (JavaScript)",
-   "url": "https://github.com/falconer1340/vector-search-rag-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T13:01:12+00:00",
-   "summary": "Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-   "matched": [
-    "claude",
-    "rag",
-    "vector search",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "bc759732ef1d72be",
-   "title": "⭐ 355 · mullen48/bun-hono-kit (JavaScript)",
-   "url": "https://github.com/mullen48/bun-hono-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T13:01:07+00:00",
-   "summary": "Bun Runtime, Hono Edge API & WebSockets Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-   "matched": [
-    "claude",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "368d89f8b13a4e5b",
-   "title": "⭐ 355 · henryk149/langchain-ai-sdk-kit (JavaScript)",
-   "url": "https://github.com/henryk149/langchain-ai-sdk-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T13:01:05+00:00",
-   "summary": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
-   "matched": [
-    "llm",
-    "rag",
-    "vector search",
-    "langgraph",
-    "langchain"
-   ]
-  },
-  {
-   "uid": "b62d047fb449f51c",
-   "title": "⭐ 630 · JoasASantos/artex-arsenal-kit (Python)",
-   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T12:32:58+00:00",
-   "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-   "matched": [
-    "mcp"
-   ]
   }
  ],
- "last_run": "2026-12-23T14:11:44.411620+00:00"
+ "last_run": "2026-12-23T22:02:27.858619+00:00"
 }
