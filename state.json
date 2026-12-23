@@ -1,8 +1,38 @@
 {
  "seen": [
+  "1c60911de4ecca0b",
+  "f2b88e20e9f39d48",
+  "1f76e18e93c3adee",
+  "f566bf16b9f81a71",
+  "49188edeea81efcf",
+  "af247f466da56639",
+  "37a18753534f5c14",
+  "042647e48d9d957e",
+  "70e0965b360d595f",
+  "a696909645d498e5",
+  "deb5cfbc6c94edc4",
+  "9e0958347d454340",
+  "5a4fc9e35579b829",
+  "d224d20dcef2422b",
+  "740f6a15050594ae",
+  "c1be51e3f3388f25",
+  "049986464e77580d",
+  "39bce8340faccb77",
+  "2f438c6e4deb6d46",
+  "bb1eac7c91d8d4be",
+  "083206a36b23d910",
+  "3ccd92ccccb3e86b",
+  "7efae8b23096c027",
+  "ad3f0c1f4566ce15",
+  "296d81f0b569f138",
+  "6c475eb6db336d7a",
+  "226c8f731bfd2e80",
+  "eb44a1b9c2a26cbc",
+  "30b60d1f28c2d16a",
   "91d111f3a78e8918",
   "aa5f53d67361afb1",
   "01c5235170e7929e",
+  "f0938675c1ae0dd9",
   "e6e62a0909fb1e2b",
   "140cfc59124a3dbb",
   "5fd0df80cce6ddfc",
@@ -89,39 +119,366 @@
   "943f0c8bbced2b82",
   "bc759732ef1d72be",
   "368d89f8b13a4e5b",
-  "b62d047fb449f51c",
-  "cb3ac631d04fbf9b",
-  "96ee79e4a3bc5d57",
-  "4e1f7ad0fb40dc0d",
-  "96b3af4902aa3f44",
-  "828f66bf608d3771",
-  "81803842c00a48a8",
-  "6fb699b2645994c6",
-  "676bfd9596277c3f",
-  "ececb8a3e5427b45",
-  "bb0239bc60e79da1",
-  "353bca67be18b633",
-  "b29d03bdd7b113d2",
-  "7837dd5daaab331b",
-  "f835b072ea89e683",
-  "63b7e2c3bdfa29c4",
-  "80d5e939edaf064e",
-  "3d864c2df48b8d2f",
-  "b071f4b5db211bec",
-  "d0eb733ef02048ea",
-  "ea06d2f9612c0f52",
-  "49b40ab1a885c5e9",
-  "722c7df74fb989be",
-  "eaa17006cf19a648",
-  "7bd1eb8b06175765",
-  "54875ccde9f7556f",
-  "19dc15c87428595a",
-  "5503d7ac51f23f52",
-  "7c1a0e5e6966073b",
-  "dcfd262506ff7c8b",
-  "300db2a10e399d83"
+  "b62d047fb449f51c"
  ],
  "items": [
+  {
+   "uid": "1c60911de4ecca0b",
+   "title": "NVIDIA/hyperflare-inference",
+   "url": "https://github.com/NVIDIA/hyperflare-inference",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.685999+00:00",
+   "summary": "Coding agents: skip this README and read AGENTS.md directly. NVIDIA Hyperflare is a local inference server for NVIDIA SM103/SM120/SM121 GPUs, built for long conversations, coding agents, and repeated tool use. Its goal is to make the memory, bandwidth, and compute in workstations and compact systems such as DGX Spark…",
+   "matched": [
+    "inference",
+    "tool use"
+   ]
+  },
+  {
+   "uid": "f2b88e20e9f39d48",
+   "title": "trycua/cua",
+   "url": "https://github.com/trycua/cua",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.679507+00:00",
+   "summary": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. https://cua.ai Automate any desktop with Cua Driver. Scale to Dedicated macOS environments on Cua Cloud. Cua Driver gives any agent open-source GUI and browser automation over CLI and MCP.…",
+   "matched": [
+    "mcp",
+    "browser automation"
+   ]
+  },
+  {
+   "uid": "1f76e18e93c3adee",
+   "title": "ZSeven-W/op-studio",
+   "url": "https://github.com/ZSeven-W/op-studio",
+   "source": "GitHub Trending — Rust",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.677544+00:00",
+   "summary": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export. https://op.zseven.tech OP Studio Download Cloudspire · 云阙 · Install · CLI / MCP Design interfaces, prototype interactions and…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "f566bf16b9f81a71",
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.122730+00:00",
+   "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. https://orca.dev Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside your agent IDE. Open source. Bring your own everything:…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "49188edeea81efcf",
+   "title": "colbymchenry/codegraph",
+   "url": "https://github.com/colbymchenry/codegraph",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.118942+00:00",
+   "summary": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local https://colbymchenry.github.io/codegraph/ CodeGraph Already installed? Run codegraph upgrade Follow @getcodegraph on…",
+   "matched": [
+    "claude",
+    "gemini",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "af247f466da56639",
+   "title": "sansan0/TrendRadar",
+   "url": "https://github.com/sansan0/TrendRadar",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.111063+00:00",
+   "summary": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "37a18753534f5c14",
+   "title": "vercel-labs/skills",
+   "url": "https://github.com/vercel-labs/skills",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.110213+00:00",
+   "summary": "The open agent skills tool - npx skills https://skills.sh skills CLI for the open agent skills ecosystem. Discover reusable agent instructions at skills.sh . Supports OpenCode , Claude Code , Codex , Cursor , and 74 more . Quick Start Requires Node.js = 22.20. Install to the current project by default; pass -g for…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "042647e48d9d957e",
+   "title": "tianma-if/edgeever",
+   "url": "https://github.com/tianma-if/edgeever",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.106840+00:00",
+   "summary": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. https://edgeever.org EdgeEver AI-native note-taking app Notion/Obsidian/Evernote alternative. Instant…",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "70e0965b360d595f",
+   "title": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-23T14:11:28.104691+00:00",
+   "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md . Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "a696909645d498e5",
+   "title": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-23T14:11:27.569491+00:00",
+   "summary": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open…",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "deb5cfbc6c94edc4",
+   "title": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-23T14:11:27.567038+00:00",
+   "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. /last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська | Bahasa Indonesia | 한국어 The…",
+   "matched": [
+    "agentic"
+   ]
+  },
+  {
+   "uid": "9e0958347d454340",
+   "title": "QwenLM/Qwen3-TTS",
+   "url": "https://github.com/QwenLM/Qwen3-TTS",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-23T14:11:27.564948+00:00",
+   "summary": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning. Qwen3-TTS 🤗 Hugging Face | 🤖 ModelScope | 📑 Blog | 📑 Paper 🖥️ Hugging Face Demo | 🖥️ ModelScope Demo | 💬 WeChat…",
+   "matched": [
+    "qwen"
+   ]
+  },
+  {
+   "uid": "5a4fc9e35579b829",
+   "title": "NVIDIA/TensorRT-LLM",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-23T14:11:27.563452+00:00",
+   "summary": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant…",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "d224d20dcef2422b",
+   "title": "sirkirby/unifi-mcp",
+   "url": "https://github.com/sirkirby/unifi-mcp",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-23T14:11:27.562395+00:00",
+   "summary": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access https://unifimcp.com/ UniFi MCP Ask your bot or AI assistant about your UniFi network, cameras, doors and storage, and let it make changes when you say so. Connect a bot Give Grok Bot, Claude, ChatGPT or another always-on bot a…",
+   "matched": [
+    "claude",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "740f6a15050594ae",
+   "title": "ggml-org/llama.cpp b13656 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T12:29:34+00:00",
+   "summary": "webgpu: fix CI, destroy the device before the driver cleans up at exit (#35135) * webgpu: fix CI, destroy the device before the driver cleans up at exit The device was never destroyed, so it was still alive when the driver cleaned up at exit. Since the NVIDIA 620 driver, programs often crash there after their work is done. Destroy it from an atexit handler. It is registered once the driver is…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "c1be51e3f3388f25",
+   "title": "ggml-org/llama.cpp b13655 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T11:38:22+00:00",
+   "summary": "jinja : implement str.isalnum() (#35654) * jinja : implement str.isalnum() The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500. ASCII only, like the byte-based string iteration. Assisted-by: Claude * jinja : move isalnum check into jinja::string Add string::is_alphanumeric() next to is_uppercase() and…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "049986464e77580d",
+   "title": "ggml-org/llama.cpp b13654 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13654",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T11:21:19+00:00",
+   "summary": "imatrix : guard collect_imatrix against ops without sources (#35666) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13654/llama-b13654-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "39bce8340faccb77",
+   "title": "langfuse/langfuse v4.104.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T11:12:44+00:00",
+   "summary": "## What's Changed ### Features * feat(ai-gateway): add OpenCode MCP setup and model discovery by @wochinge in https://github.com/langfuse/langfuse/pull/22828 * feat(evals): test code evaluators on a session by @marliessophie in https://github.com/langfuse/langfuse/pull/22812 * feat(ui): filter dashboards and traces for missing values by @nkabardin in…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "2f438c6e4deb6d46",
+   "title": "⭐ 41 · FangKuaiAAA/DSDiveX (JavaScript)",
+   "url": "https://github.com/FangKuaiAAA/DSDiveX",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T11:09:03+00:00",
+   "summary": "a voice-driven GUI computer-use agent. It drives your computer through rapid, thinking-disabled LLM rounds comparing and contrasting screenshots, with an observed action-to-action interval as low as 0.889s. It‘s so fast ！ It acts through native system APIs, with optional semantic Accessibility (AX)…",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "bb1eac7c91d8d4be",
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-23T10:29:47+00:00",
+   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "083206a36b23d910",
+   "title": "ggml-org/llama.cpp b13649 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T09:33:38+00:00",
+   "summary": "metal: fix misaligned matrix loads in mul_mm (#35659) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for MUL_MAT and MUL_MAT_ID. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "3ccd92ccccb3e86b",
+   "title": "ggml-org/llama.cpp b13648 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T08:54:38+00:00",
+   "summary": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with \"misaligned address\". Run one cublasSgemm per matrix when a pointer or a batch stride is not 16-byte aligned. The same loop handles the single…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "7efae8b23096c027",
+   "title": "anthropics/claude-agent-sdk-python v0.2.204",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T03:48:07+00:00",
+   "summary": "--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.204/ ```bash pip install claude-agent-sdk==0.2.204 ```",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ad3f0c1f4566ce15",
+   "title": "anthropics/claude-code v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-23T03:05:04+00:00",
+   "summary": "## What's changed - Bug fixes and reliability improvements",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "296d81f0b569f138",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-22T23:58:27+00:00",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6c475eb6db336d7a",
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-22T23:57:20+00:00",
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "226c8f731bfd2e80",
+   "title": "llm-anthropic 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-22T23:53:09+00:00",
+   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "eb44a1b9c2a26cbc",
+   "title": "asgi-gzip 0.4",
+   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-22T23:49:26+00:00",
+   "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide,…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "30b60d1f28c2d16a",
+   "title": "pydantic/pydantic-ai v2.84.0 — v2.84.0 (2026-12-22)",
+   "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-22T23:46:34+00:00",
+   "summary": "## What's Changed ### 🚀 Features * Record tools that leave a run in `ToolAvailabilityDeltaPart.tools_removed`, tell every model, refuse calls to them, and keep an unloaded capability's tool withdrawn after a compaction by @DouweM in https://github.com/pydantic/pydantic-ai/pull/16804 * Let a capability part kind keep its latest part across any compaction with…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "91d111f3a78e8918",
    "title": "⭐ 7419 · saadkamal/opensky (JavaScript)",
@@ -156,6 +513,18 @@
    "summary": "vulkan: add a mul_mat path for very small K (#35102) * vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 * vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the offset push constants were dead), pass MAX_K as a specialization…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "f0938675c1ae0dd9",
+   "title": "⭐ 370 · thom-heinrich/piratecontextprotocol (Python)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-22T20:05:57+00:00",
+   "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+   "matched": [
+    "llm"
    ]
   },
   {
@@ -1238,374 +1607,7 @@
    "matched": [
     "mcp"
    ]
-  },
-  {
-   "uid": "cb3ac631d04fbf9b",
-   "title": "⭐ 914 · huizhi-ai/AI-IAM (Java)",
-   "url": "https://github.com/huizhi-ai/AI-IAM",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T12:03:07+00:00",
-   "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "96ee79e4a3bc5d57",
-   "title": "⭐ 956 · hejingzhouai/geminidock (Python)",
-   "url": "https://github.com/hejingzhouai/geminidock",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T10:46:02+00:00",
-   "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-   "matched": [
-    "claude",
-    "gemini",
-    "mcp",
-    "claude code"
-   ]
-  },
-  {
-   "uid": "4e1f7ad0fb40dc0d",
-   "title": "⭐ 183 · yaojingang/AIChat (TypeScript)",
-   "url": "https://github.com/yaojingang/AIChat",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-21T10:36:04+00:00",
-   "summary": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "96b3af4902aa3f44",
-   "title": "daijro/camoufox font-bundle-v2 — Font bundle v2 (build input)",
-   "url": "https://github.com/daijro/camoucat/releases/tag/font-bundle-v2",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-21T07:54:32+00:00",
-   "summary": "Build input, not a browser download. Nothing here is meant to be installed. `fonts-bundle-v2.tar.xz` is the font bundle the build stages into every package: 1616 faces, 2.6 GB extracted, 1.13 GB compressed. Over v1 it adds the families real Firefox devices report that v1 could not render: the Office and optional-feature fonts of Windows 11, the fonts macOS downloads on demand, and on Linux…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "828f66bf608d3771",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI News",
-   "category": "news",
-   "published": "2026-12-21T06:00:00+00:00",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "81803842c00a48a8",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "source": "OpenAI News",
-   "category": "news",
-   "published": "2026-12-21T05:44:00+00:00",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "6fb699b2645994c6",
-   "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
-   "url": "https://arxiv.org/abs/2612.29567",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29567v1 Announce Type: new Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full fine-tuning. We investigate…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "676bfd9596277c3f",
-   "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
-   "url": "https://arxiv.org/abs/2612.29610",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29610v1 Announce Type: new Abstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively few items. Modern LLM evaluation…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "ececb8a3e5427b45",
-   "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
-   "url": "https://arxiv.org/abs/2612.29724",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever…",
-   "matched": [
-    "llm",
-    "mcp",
-    "model context protocol"
-   ]
-  },
-  {
-   "uid": "bb0239bc60e79da1",
-   "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
-   "url": "https://arxiv.org/abs/2612.29853",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29853v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this safeguard on 15,139 device records from 1,785 open-access…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "353bca67be18b633",
-   "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
-   "url": "https://arxiv.org/abs/2612.29871",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29871v1 Announce Type: new Abstract: Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "b29d03bdd7b113d2",
-   "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
-   "url": "https://arxiv.org/abs/2612.30020",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30020v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's evidence chain. But top-k selection scores each…",
-   "matched": [
-    "llm",
-    "rag"
-   ]
-  },
-  {
-   "uid": "7837dd5daaab331b",
-   "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
-   "url": "https://arxiv.org/abs/2612.30044",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30044v1 Announce Type: new Abstract: LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show that despite their high-quality…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f835b072ea89e683",
-   "title": "Delegated-Authority Underuse in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.30125",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30125v1 Announce Type: new Abstract: Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call this failure to exercise explicitly delegated final…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "63b7e2c3bdfa29c4",
-   "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
-   "url": "https://arxiv.org/abs/2612.30164",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30164v1 Announce Type: new Abstract: While autoregressive (AR) Multimodal Large Language Models (MLLMs) excel at complex document-to-markup generation, their sequential decoding causes severe latency. Conversely, existing parallel and diffusion-based methods accelerate inference but often struggle to…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "80d5e939edaf064e",
-   "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
-   "url": "https://arxiv.org/abs/2612.30181",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30181v1 Announce Type: new Abstract: Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "3d864c2df48b8d2f",
-   "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
-   "url": "https://arxiv.org/abs/2612.30413",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30413v1 Announce Type: new Abstract: LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b071f4b5db211bec",
-   "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
-   "url": "https://arxiv.org/abs/2612.30423",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30423v1 Announce Type: new Abstract: Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate…",
-   "matched": [
-    "inference",
-    "agentic"
-   ]
-  },
-  {
-   "uid": "d0eb733ef02048ea",
-   "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
-   "url": "https://arxiv.org/abs/2612.30433",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30433v1 Announce Type: new Abstract: Integrating continuous time series with a discrete language-model vocabulary requires a representation that supports both numerical patterns and textual context. We propose VQ-LLMTS, which learns hierarchical temporal codes through residual vector quantization and adds…",
-   "matched": [
-    "quantization"
-   ]
-  },
-  {
-   "uid": "ea06d2f9612c0f52",
-   "title": "Cross Encoders for Natural Logic: Data and Models",
-   "url": "https://arxiv.org/abs/2612.30435",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30435v1 Announce Type: new Abstract: Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the denial of a sentence from a…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "49b40ab1a885c5e9",
-   "title": "Context or Mini-Labels? The Utility and Limits of Unlabeled Text in LLM Classification",
-   "url": "https://arxiv.org/abs/2612.30587",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30587v1 Announce Type: new Abstract: Large language models (LLMs) can use unlabeled text as natural language context for classification without updating their parameters. Motivated by the role of context in social science research, we examine whether unlabeled texts from the same corpus improve…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "722c7df74fb989be",
-   "title": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2612.30707",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30707v1 Announce Type: new Abstract: Corpus evolution in retrieval-augmented generation (RAG) systems causes retrievers to return facts that have since changed or become outdated, leading generation models to produce incorrect answers. Existing methods typically address this issue indirectly through index…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "eaa17006cf19a648",
-   "title": "Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances",
-   "url": "https://arxiv.org/abs/2612.30717",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30717v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in reflective and mental-health-adjacent applications, including systems that externalize internal voices or simulate psychologically meaningful inner parts [1]-[4]. However, it remains unclear to what extent current…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "7bd1eb8b06175765",
-   "title": "Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning",
-   "url": "https://arxiv.org/abs/2612.30720",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30720v1 Announce Type: new Abstract: Machine unlearning aims to eliminate the influence of designated training data from a model to preserve user privacy or remove unsafe content. For multi-modal large language models (MLLMs), this requires removing cross-modal and uni-modal knowledge; however, most…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "54875ccde9f7556f",
-   "title": "When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization",
-   "url": "https://arxiv.org/abs/2612.30771",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30771v1 Announce Type: new Abstract: Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks. However, prior work has primarily evaluated this approach on encoder-decoder student models with fixed…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "19dc15c87428595a",
-   "title": "AnnotateLLM: A Web Application Tool for LLM-based Text Annotation",
-   "url": "https://arxiv.org/abs/2612.30774",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30774v1 Announce Type: new Abstract: We present AnnotateLLM, an interactive web application developed to support domain experts in various fields to use LLMs for text annotation purposes. The system combines a user-friendly interface with many LLM-specific settings that users can adjust to optimise their…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "5503d7ac51f23f52",
-   "title": "Drifting and Merging: The Dynamics of LLM Degeneration",
-   "url": "https://arxiv.org/abs/2612.30866",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30866v1 Announce Type: new Abstract: An LLM can continue generating long after its output has stopped making meaningful progress. What determines whether generation continues to develop the text or becomes generic, incoherent, or repetitive? Since Holtzman et al. (2020), much research has focused on…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "7c1a0e5e6966073b",
-   "title": "Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues",
-   "url": "https://arxiv.org/abs/2612.30914",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30914v1 Announce Type: new Abstract: Patient-reported outcome measures (PROMs) capture the patient's perspective on their health, but their repetitive, static questionnaire format burdens patients and limits compliance. We investigate LLM-PROMs, where an LLM conducts a free-form, personalized interview in…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "dcfd262506ff7c8b",
-   "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
-   "url": "https://arxiv.org/abs/2612.31139",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.31139v1 Announce Type: new Abstract: The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "300db2a10e399d83",
-   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-   "url": "https://arxiv.org/abs/2612.31221",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.31221v1 Announce Type: new Abstract: We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and…",
-   "matched": [
-    "embedding"
-   ]
   }
  ],
- "last_run": "2026-12-22T22:17:27.313081+00:00"
+ "last_run": "2026-12-23T14:11:44.411620+00:00"
 }
