@@ -1,5 +1,19 @@
 {
  "seen": [
+  "3b5a65a45e271d9b",
+  "8abc7927b95e3fc8",
+  "b2e0e13bafb8720c",
+  "e72d8b1427229cab",
+  "b3f1195cbab9a8d1",
+  "148bc18bdf3b15fe",
+  "0804dfeb1a789f2c",
+  "9c27436a9eb1d440",
+  "4e803397fd8ad36f",
+  "94fc67d9fb0be257",
+  "9c0b9ae9dec77e2f",
+  "0f0ac53f85f8c74e",
+  "4afbf255eea47449",
+  "7bdd4b2463bc5a7b",
   "7730a8c581de5fce",
   "a5e3e40bd2f1f61d",
   "0d145aef720c5c7f",
@@ -7,6 +21,7 @@
   "805e47eb13ff409c",
   "ed2aaebe039dd7a0",
   "928214a8a9432c90",
+  "f30cb6133665b129",
   "914443c12023e5ae",
   "78812509480291af",
   "e6b9a72a696292b5",
@@ -18,6 +33,7 @@
   "75674955c62b3012",
   "e40194a56cadfbb4",
   "08a0f97a84783344",
+  "e2c50533d18ce888",
   "cdeefe75dfe2bfe6",
   "86616a63e51f2421",
   "85c0122f48d192e5",
@@ -103,25 +119,184 @@
   "8ddeb896f897739a",
   "0d16cffa92a9e335",
   "2d88475540a6a1d0",
-  "49ac7602cdd1fe65",
-  "542ff4acf720eaa6",
-  "fc1f23610da6b230",
-  "845a015f7611c79e",
-  "82509ceba3bc8ec1",
-  "6ad83925b89865fd",
-  "c6f433a544360eba",
-  "42ae01641d2d543d",
-  "bb92e02353ac9a36",
-  "b5272d4de092e872",
-  "314861b436e41cd7",
-  "53e7bfb561bbb5c9",
-  "40cd2c5e7704012f",
-  "3fd6a5a26928b353",
-  "fbfcb963d8f0ce1f",
-  "d06eb705dac89fa5",
-  "f39c28966c8a5390"
+  "49ac7602cdd1fe65"
  ],
  "items": [
+  {
+   "uid": "3b5a65a45e271d9b",
+   "title": "ggml-org/llama.cpp b13705 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-24T21:00:40+00:00",
+   "summary": "opencl : add F32 POOL_2D support (#35763) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8abc7927b95e3fc8",
+   "title": "⭐ 1500 · rustyardorg/rustyard (Rust)",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T20:56:09+00:00",
+   "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "b2e0e13bafb8720c",
+   "title": "ggml-org/llama.cpp b13704 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-24T20:27:38+00:00",
+   "summary": "ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE (#33543) The NEON nrc == 2 path used vmlsq_f32/vmlaq_f32. GCC keeps them as separate fmul + fadd/fsub, Clang fuses them, so NEON results depended on the compiler and did not match the fused SVE path. Use explicit vfmaq_f32/vfmsq_f32 in the same order as the SVE path (isum * scale first, then bias * dmin). NEON now gives…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "e72d8b1427229cab",
+   "title": "ggml-org/llama.cpp b13703 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-24T20:10:47+00:00",
+   "summary": "ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and quantize_row_q8_1 (#35399) Switch __riscv_vfncvt_x_f_w_i16m4 to __riscv_vfncvt_x_f_w_i16m4_rm(..., __RISCV_FRM_RMM, vl) so both kernels match the scalar roundf reference regardless of the caller's frm CSR. Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "b3f1195cbab9a8d1",
+   "title": "⭐ 2457 · nexu-io/opentv (TypeScript)",
+   "url": "https://github.com/nexu-io/opentv",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T20:00:36+00:00",
+   "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama,…",
+   "matched": [
+    "claude",
+    "deepseek",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "148bc18bdf3b15fe",
+   "title": "ggml-org/llama.cpp b13702 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-24T19:43:00+00:00",
+   "summary": "Build: add Haiku support (#33168) Fix compilation to enable Haiku support. Assisted-by: Claude and GLM **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13702/llama-b13702-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "0804dfeb1a789f2c",
+   "title": "ggml-org/llama.cpp b13701 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-24T19:27:18+00:00",
+   "summary": "mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends (#35380) * mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends Assisted-by: Claude Opus 5.5 * mtmd: phonon - split long text on \"...\" again, test the sentence splitting The list of sentence ends dropped \"...\", which master splits on: a text whose sentences…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9c27436a9eb1d440",
+   "title": "⭐ 1434 · web-casa/divemakeup (Go)",
+   "url": "https://github.com/web-casa/divemakeup",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T17:25:40+00:00",
+   "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "matched": [
+    "gemini",
+    "qwen",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "4e803397fd8ad36f",
+   "title": "ultralytics/ultralytics v8.4.255 — v8.4.255 - ultralytics 8.4.255 Export OpenVINO models with torch.export (#27942)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.255",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-24T15:32:09+00:00",
+   "summary": "## 🌟 Summary **v8.4.255 makes OpenVINO exports faster and more future-ready, alongside improvements to tracking, training data handling, and deployment reliability.** ## 📊 Key Changes - **🚀 Faster OpenVINO export — current PR #27942:** On PyTorch 2.9+ with OpenVINO 2026.5+, exports use `torch.export` and OpenVINO’s native converter instead of legacy TorchScript tracing. Static exports are roughly…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "94fc67d9fb0be257",
+   "title": "⭐ 196 · amiralewis774/h2ogpt (Rust)",
+   "url": "https://github.com/amiralewis774/h2ogpt",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T14:17:03+00:00",
+   "summary": "For teams running private chatbots, H2ogpt is a local LLM server that answers questions from your own documents with embeddings and retrieval.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "9c0b9ae9dec77e2f",
+   "title": "⭐ 195 · Ilhamyildiz62/make-mcp (Rust)",
+   "url": "https://github.com/Ilhamyildiz62/make-mcp",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T14:16:29+00:00",
+   "summary": "Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.",
+   "matched": [
+    "mcp",
+    "model context protocol"
+   ]
+  },
+  {
+   "uid": "0f0ac53f85f8c74e",
+   "title": "⭐ 194 · nugroho-jose/mcp-hub (Rust)",
+   "url": "https://github.com/nugroho-jose/mcp-hub",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T14:16:26+00:00",
+   "summary": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+   "matched": [
+    "mcp",
+    "model context protocol"
+   ]
+  },
+  {
+   "uid": "4afbf255eea47449",
+   "title": "⭐ 196 · AbhishekLabs6585/supabase-vector (Rust)",
+   "url": "https://github.com/AbhishekLabs6585/supabase-vector",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T14:16:15+00:00",
+   "summary": "Supabase Vector; vector database toolkit for embedding storage and similarity search; pgvector indexing, metadata filtering and hybrid queries. AI application developers.",
+   "matched": [
+    "embedding",
+    "vector database"
+   ]
+  },
+  {
+   "uid": "7bdd4b2463bc5a7b",
+   "title": "⭐ 194 · Cli-red/autogen (Rust)",
+   "url": "https://github.com/Cli-red/autogen",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T14:15:24+00:00",
+   "summary": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
+   "matched": [
+    "llm"
+   ]
+  },
   {
    "uid": "7730a8c581de5fce",
    "title": "ggml-org/llama.cpp b13689 (pre)",
@@ -206,6 +381,19 @@
    "summary": "## What's Changed * fix(web): show ClickHouse progress on multi-query charts by @nkabardin in https://github.com/langfuse/langfuse/pull/22868 * feat(web): persist environment filter selection in the URL by @nkabardin in https://github.com/langfuse/langfuse/pull/22871 * fix(dashboards): top lists use one colour by @nmtrang29 in https://github.com/langfuse/langfuse/pull/22873 * fix(charts): label…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "f30cb6133665b129",
+   "title": "⭐ 6113 · lymvista/DeskDive (Rust)",
+   "url": "https://github.com/lymvista/DeskDive",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T09:08:51+00:00",
+   "summary": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+   "matched": [
+    "deepseek",
+    "mcp"
    ]
   },
   {
@@ -338,6 +526,18 @@
    "summary": "ggml-et: propagate non-positive norm scale instead of early return (#34817) rms_norm_f32, rms_norm_mul_f32, and norm_f32 returned -1 early when !(scale > 0.0f) (such as a NaN row or an overflowing row where et_powf(+Inf, -0.5f) == 0.0f). Inside uberkernel.c, a non-zero return exits the fused segment immediately, so threads hitting a bad row skip the next global barrier while threads on other rows…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "e2c50533d18ce888",
+   "title": "⭐ 242 · flufy3d/MemKernel (C++)",
+   "url": "https://github.com/flufy3d/MemKernel",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-23T21:06:45+00:00",
+   "summary": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
+   "matched": [
+    "deepseek"
    ]
   },
   {
@@ -1403,202 +1603,7 @@
    "matched": [
     "*"
    ]
-  },
-  {
-   "uid": "542ff4acf720eaa6",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI News",
-   "category": "news",
-   "published": "2026-12-22T12:00:00+00:00",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "fc1f23610da6b230",
-   "title": "ggml-org/llama.cpp b13604 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13604",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T11:45:41+00:00",
-   "summary": "vulkan : enable multi_add fusion without RTE fp16 support (#34494) Assisted-by: Claude **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13604/llama-b13604-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "845a015f7611c79e",
-   "title": "ggml-org/llama.cpp b13603 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T11:08:59+00:00",
-   "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (#35489) Assisted-by: Muse Code Co-authored-by: richwomanbtc **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13603/llama-b13603-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "82509ceba3bc8ec1",
-   "title": "ggml-org/llama.cpp b13602 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T10:06:46+00:00",
-   "summary": "llama : accept ACCEL devices for CPU layers in the fused op probe (#35519) Signed-off-by: Aaron Teo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13602/llama-b13602-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "6ad83925b89865fd",
-   "title": "ggml-org/llama.cpp b13599 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T08:47:19+00:00",
-   "summary": "vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs (#34423) * vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs * clean up code and comments, add mask flag to xe fa key --------- Co-authored-by: Ruben Ortlam **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "c6f433a544360eba",
-   "title": "⭐ 349 · ftooling/fcode (Rust)",
-   "url": "https://github.com/ftooling/fcode",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-22T07:46:17+00:00",
-   "summary": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "42ae01641d2d543d",
-   "title": "anthropics/claude-agent-sdk-python v0.2.202",
-   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T06:45:51+00:00",
-   "summary": "--- **PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.202/ ```bash pip install claude-agent-sdk==0.2.202 ```",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "bb92e02353ac9a36",
-   "title": "⭐ 1716 · Sudhendra/pretrain-index (TypeScript)",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-22T06:44:40+00:00",
-   "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "b5272d4de092e872",
-   "title": "⭐ 1357 · yushu-ing/MacOverseas (Swift)",
-   "url": "https://github.com/yushu-ing/MacOverseas",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-22T06:15:36+00:00",
-   "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
-   "matched": [
-    "claude",
-    "gemini",
-    "deepseek",
-    "llm"
-   ]
-  },
-  {
-   "uid": "314861b436e41cd7",
-   "title": "⭐ 81 · QuarkLocksmithDetect/AI-Engineering-Lab (?)",
-   "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-22T06:14:57+00:00",
-   "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "53e7bfb561bbb5c9",
-   "title": "ggml-org/llama.cpp b13598 (pre)",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T05:59:07+00:00",
-   "summary": "metal : remove MetalKit framework from ggml-metal (#34287) This commit removes the MetalKit framework from the ggml-metal backend. The motivation for this is that nothing from MetalKit is used in the backend as far as I can tell. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "40cd2c5e7704012f",
-   "title": "anthropics/claude-code v2.1.355",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T05:55:45+00:00",
-   "summary": "## What's changed - Bug fixes and reliability improvements",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "3fd6a5a26928b353",
-   "title": "⭐ 394 · biomklfasery/decepticon (Python)",
-   "url": "https://github.com/biomklfasery/decepticon",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-22T05:20:51+00:00",
-   "summary": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
-   "matched": [
-    "langgraph"
-   ]
-  },
-  {
-   "uid": "fbfcb963d8f0ce1f",
-   "title": "ultralytics/ultralytics v8.4.253 — v8.4.253 - ultralytics 8.4.253 Native YOLO26-OCR and hybrid PDF support (#27863)",
-   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.253",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-22T02:10:10+00:00",
-   "summary": "## 🌟 Summary YOLO 8.4.253 adds **native YOLO26-OCR** for multilingual text recognition and direct PDF input, while simplifying the OCR experience and tightening a couple of Jetson-related fixes. ## 📊 Key Changes - 🔤 **One model detects and reads text:** YOLO26-OCR is available in five sizes, from `yolo26n-ocr.pt` to `yolo26x-ocr.pt`. Its crop-free design handles nine scripts, including Latin,…",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "d06eb705dac89fa5",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "source": "OpenAI News",
-   "category": "news",
-   "published": "2026-12-22T00:00:00+00:00",
-   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "f39c28966c8a5390",
-   "title": "Quoting Artificial Analysis",
-   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-   "source": "Simon Willison",
-   "category": "news",
-   "published": "2026-12-21T23:59:32+00:00",
-   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10…",
-   "matched": [
-    "*"
-   ]
   }
  ],
- "last_run": "2026-12-24T14:13:56.647471+00:00"
+ "last_run": "2026-12-24T22:06:55.978937+00:00"
 }
