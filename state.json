@@ -1,5 +1,17 @@
 {
  "seen": [
+  "b18b533efd4deb94",
+  "91d111f3a78e8918",
+  "b35585ef9425569a",
+  "4e2525632f8881c8",
+  "4ab2432281872e1f",
+  "ea56b247b454a67d",
+  "d0b13f28e4cf72b9",
+  "bf47a4563fa468b5",
+  "b941dc8e439d9600",
+  "2dd3d1cdb3f3b6f5",
+  "d5a46180a7ed0ecd",
+  "1f0a5d53cf6d09e0",
   "3a9f572d412c4820",
   "c4008fb515454f27",
   "eb7b572c54a110c9",
@@ -38,6 +50,7 @@
   "148bc18bdf3b15fe",
   "0804dfeb1a789f2c",
   "9c27436a9eb1d440",
+  "f0938675c1ae0dd9",
   "4e803397fd8ad36f",
   "4dcf6f3e53c00945",
   "94fc67d9fb0be257",
@@ -106,22 +119,158 @@
   "3ccd92ccccb3e86b",
   "aeb5ad38ae9cac34",
   "b1b4779587267139",
-  "7efae8b23096c027",
-  "cb3ac631d04fbf9b",
-  "ad3f0c1f4566ce15",
-  "14b22a21756b5c2a",
-  "6bab7716cbbf1ac9",
-  "2435dc89e5c189e2",
-  "6d3016d8e5bf0577",
-  "e5571267ee3eb9c2",
-  "8a9bf319f02be228",
-  "3f6763a94c03204d",
-  "c6c4ad2e91c6503f",
-  "914ef9228d55ba4f",
-  "b95c1019a0dba9bf",
-  "1a4dce01745d9cde"
+  "7efae8b23096c027"
  ],
  "items": [
+  {
+   "uid": "b18b533efd4deb94",
+   "title": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-25T22:02:49.243769+00:00",
+   "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. https://code.claude.com/docs/en/overview Claude Code Claude Code is an agentic…",
+   "matched": [
+    "claude",
+    "agentic",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "91d111f3a78e8918",
+   "title": "⭐ 8488 · saadkamal/opensky (JavaScript)",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-25T22:02:03+00:00",
+   "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "matched": [
+    "gemini"
+   ]
+  },
+  {
+   "uid": "b35585ef9425569a",
+   "title": "ggml-org/llama.cpp b13714 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-25T21:42:37+00:00",
+   "summary": "opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs (#35464) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13714/llama-b13714-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4e2525632f8881c8",
+   "title": "ggml-org/llama.cpp b13713 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-25T20:38:53+00:00",
+   "summary": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp (#35710) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13713/llama-b13713-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4ab2432281872e1f",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-25T19:58:31+00:00",
+   "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 85 # Comments: 69",
+   "matched": [
+    "anthropic",
+    "opus"
+   ]
+  },
+  {
+   "uid": "ea56b247b454a67d",
+   "title": "⭐ 373 · casoukmilert/strata (Python)",
+   "url": "https://github.com/casoukmilert/strata",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-25T19:50:15+00:00",
+   "summary": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.",
+   "matched": [
+    "inference"
+   ]
+  },
+  {
+   "uid": "d0b13f28e4cf72b9",
+   "title": "ultralytics/ultralytics v8.4.258 — v8.4.258 - Ultralytics 8.4.258: Read HEIC images with pillow-heif (#27968)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.258",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-25T18:42:02+00:00",
+   "summary": "## 🌟 Summary YOLO 8.4.258 replaces the discontinued `pi-heif` dependency with `pillow-heif` for HEIC/HEIF images and improves export documentation consistency—without changing model architectures or predictions. ## 📊 Key Changes - 🖼️ **HEIC/HEIF image support:** Ultralytics now installs `pillow-heif` on demand when Pillow can’t open an image. It keeps the Pillow version already loaded, helping…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "bf47a4563fa468b5",
+   "title": "ggml-org/llama.cpp b13712 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-25T16:03:21+00:00",
+   "summary": "opencl : use subgroups for 128-wide max pooling (#35794) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13712/llama-b13712-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "b941dc8e439d9600",
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "source": "Simon Willison",
+   "category": "news",
+   "published": "2026-12-25T15:45:33+00:00",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "2dd3d1cdb3f3b6f5",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-25T15:34:21+00:00",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If…",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "d5a46180a7ed0ecd",
+   "title": "ultralytics/ultralytics v8.4.257 — v8.4.257 - Ultralytics 8.4.257: Faster TensorRT engines with optimize=True and OBB boundary clipping fix (#27965)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.257",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-25T15:27:21+00:00",
+   "summary": "## 🌟 Summary **Ultralytics 8.4.257 adds an optional higher-optimization TensorRT build for potentially faster inference and fixes edge-case clipping that could make oriented boxes expand to the full image.** ## 📊 Key Changes - 🚀 **TensorRT `optimize=True` is now supported in exports.** On TensorRT 8.6+, it uses a higher builder optimization level to search for faster engine configurations. Builds…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "1f0a5d53cf6d09e0",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-25T14:59:14+00:00",
+   "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 65 # Comments: 12",
+   "matched": [
+    "llm",
+    "mcp"
+   ]
+  },
   {
    "uid": "3a9f572d412c4820",
    "title": "farion1231/cc-switch",
@@ -597,6 +746,18 @@
     "gemini",
     "qwen",
     "mcp"
+   ]
+  },
+  {
+   "uid": "f0938675c1ae0dd9",
+   "title": "⭐ 908 · thom-heinrich/piratecontextprotocol (Python)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-24T15:41:25+00:00",
+   "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+   "matched": [
+    "llm"
    ]
   },
   {
@@ -1451,168 +1612,7 @@
    "matched": [
     "*"
    ]
-  },
-  {
-   "uid": "cb3ac631d04fbf9b",
-   "title": "⭐ 847 · huizhi-ai/AI-IAM (Java)",
-   "url": "https://github.com/huizhi-ai/AI-IAM",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T03:15:13+00:00",
-   "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-   "matched": [
-    "mcp"
-   ]
-  },
-  {
-   "uid": "ad3f0c1f4566ce15",
-   "title": "anthropics/claude-code v2.1.357",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-   "source": "GitHub Releases",
-   "category": "release",
-   "published": "2026-12-23T03:05:04+00:00",
-   "summary": "## What's changed - Bug fixes and reliability improvements",
-   "matched": [
-    "*"
-   ]
-  },
-  {
-   "uid": "14b22a21756b5c2a",
-   "title": "⭐ 62 · krivera44/portkey-ai (Rust)",
-   "url": "https://github.com/krivera44/portkey-ai",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:09:26+00:00",
-   "summary": "Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "6bab7716cbbf1ac9",
-   "title": "⭐ 61 · eko-reddy/vectara (Rust)",
-   "url": "https://github.com/eko-reddy/vectara",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:09:19+00:00",
-   "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "2435dc89e5c189e2",
-   "title": "⭐ 155 · OksanaSolutions35/xinference (Rust)",
-   "url": "https://github.com/OksanaSolutions35/xinference",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:09:10+00:00",
-   "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "6d3016d8e5bf0577",
-   "title": "⭐ 158 · Andrea-ellis1991/llamaindex (Rust)",
-   "url": "https://github.com/Andrea-ellis1991/llamaindex",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:09:07+00:00",
-   "summary": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
-   "matched": [
-    "llm",
-    "rag"
-   ]
-  },
-  {
-   "uid": "e5571267ee3eb9c2",
-   "title": "⭐ 154 · repodebughub84/pydantic-ai (Rust)",
-   "url": "https://github.com/repodebughub84/pydantic-ai",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:09:07+00:00",
-   "summary": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
-   "matched": [
-    "llm",
-    "agent framework",
-    "pydantic ai"
-   ]
-  },
-  {
-   "uid": "8a9bf319f02be228",
-   "title": "⭐ 155 · brooks-fedor61/letta-memgpt (Rust)",
-   "url": "https://github.com/brooks-fedor61/letta-memgpt",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:08:00+00:00",
-   "summary": "Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory. Supports tiered memory management, self-editing memory blocks and tool calling, with local deployment on Windows.",
-   "matched": [
-    "llm",
-    "agent framework"
-   ]
-  },
-  {
-   "uid": "3f6763a94c03204d",
-   "title": "⭐ 63 · deshmukhsheng74/koboldcpp (Rust)",
-   "url": "https://github.com/deshmukhsheng74/koboldcpp",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:07:54+00:00",
-   "summary": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "c6c4ad2e91c6503f",
-   "title": "⭐ 66 · catherineverma3159/cerebras-cloud (Rust)",
-   "url": "https://github.com/catherineverma3159/cerebras-cloud",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:07:07+00:00",
-   "summary": "Cerebras Cloud, from Cerebras Systems, provides hosted inference access to Wafer Scale Engine models for Windows developers, with streaming token endpoints and per-request usage tracking.",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "914ef9228d55ba4f",
-   "title": "⭐ 152 · paul-wallac3470/dspy (Rust)",
-   "url": "https://github.com/paul-wallac3470/dspy",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:06:39+00:00",
-   "summary": "For developers building LLM applications, DSPy is a framework that compiles declarative pipelines into optimized prompts and weights.",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b95c1019a0dba9bf",
-   "title": "⭐ 154 · Mehmet-team16/llm-cli-simonw (Rust)",
-   "url": "https://github.com/Mehmet-team16/llm-cli-simonw",
-   "source": "GitHub — nowe repo",
-   "category": "repo",
-   "published": "2026-12-23T00:06:25+00:00",
-   "summary": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "1a4dce01745d9cde",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "source": "OpenAI News",
-   "category": "news",
-   "published": "2026-12-23T00:00:00+00:00",
-   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "matched": [
-    "*"
-   ]
   }
  ],
- "last_run": "2026-12-25T14:10:27.488388+00:00"
+ "last_run": "2026-12-25T22:03:03.782999+00:00"
 }
