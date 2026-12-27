@@ -1,5 +1,14 @@
 {
  "seen": [
+  "91d111f3a78e8918",
+  "2ead22bba181f04c",
+  "b16a4b1906eaa7db",
+  "43c4edd8a27431a0",
+  "e2c50533d18ce888",
+  "5f88a9ba3f7819aa",
+  "756026ae824deb93",
+  "02aaa5108daa5fe5",
+  "9177f6aac15d9465",
   "a12fb45ac8354335",
   "bc53368d6c5f3003",
   "390c9ee720567524",
@@ -22,6 +31,8 @@
   "d85edac65982c3e9",
   "39674233127f0b93",
   "5753520c315ec6c1",
+  "310c4c6c77435ab9",
+  "ea56b247b454a67d",
   "44396258b68f6739",
   "41e4b97b3ef4d855",
   "77819d4b784ef447",
@@ -108,20 +119,117 @@
   "891ac0678bfaf883",
   "6666dfa2ab4d1522",
   "9c8f66dafa3dce69",
-  "e10333ffa59eeebc",
-  "6ba28295d7cb9011",
-  "b074a2e44f93d261",
-  "e6cdc5c68ae017e1",
-  "1e7482ab399ab192",
-  "37f83080ad6c9d20",
-  "726c114a30fccce1",
-  "f962a63d78eba041",
-  "69bf38e4d195663f",
-  "1a23f4533079dc0f",
-  "c13ac25349a53af0",
-  "bfdd1c9238b4fa28"
+  "e10333ffa59eeebc"
  ],
  "items": [
+  {
+   "uid": "91d111f3a78e8918",
+   "title": "⭐ 9161 · saadkamal/opensky (JavaScript)",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T21:31:33+00:00",
+   "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "matched": [
+    "gemini"
+   ]
+  },
+  {
+   "uid": "2ead22bba181f04c",
+   "title": "⭐ 1040 · starixs/StarDive (Python)",
+   "url": "https://github.com/starixs/StarDive",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T21:21:55+00:00",
+   "summary": "Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "b16a4b1906eaa7db",
+   "title": "ggml-org/llama.cpp b13735 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-27T17:59:20+00:00",
+   "summary": "sampling: take top-k candidates straight from the logits when possible (#32458) * sampling: take top-k candidates straight from the logits when possible * sampling: pass k to set_logits at both call sites * sampling: keep tied logits on the top-k fast path gemma-3-270m logits rounded to f16, k = 40: 486 -> 105 us per position, 283 us without the fast path **Website:** - **Attestations:** -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "43c4edd8a27431a0",
+   "title": "ggml-org/llama.cpp b13734 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-27T17:43:45+00:00",
+   "summary": "CUDA: workaround for unroll bug in nvcc **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13734/llama-b13734-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "e2c50533d18ce888",
+   "title": "⭐ 314 · flufy3d/MemKernel (C++)",
+   "url": "https://github.com/flufy3d/MemKernel",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T16:35:01+00:00",
+   "summary": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
+   "matched": [
+    "deepseek"
+   ]
+  },
+  {
+   "uid": "5f88a9ba3f7819aa",
+   "title": "ggml-org/llama.cpp b13733 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-27T14:53:51+00:00",
+   "summary": "llama : opt-in BF16 activations (`--act-type bf16`) (#33975) * llama : build the reserve graph in graph_build_reserve, without the scheduler * llama : add type_act for BF16 activations, used for llama when the devices support it * llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 * common : add --act-type * llama-bench : add -at, --act-type * llama : qwen35 MTP…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "756026ae824deb93",
+   "title": "ultralytics/ultralytics v8.4.263 — v8.4.263 - Ultralytics 8.4.263: Speed up UltralyticsTracker and integrated inference/tracking pipeline (#28010)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.263",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-27T14:51:30+00:00",
+   "summary": "## 🌟 Summary **v8.4.263 makes tracking and inference faster while preserving tracking accuracy, alongside fixes for hardware support, segmentation training, and common data-handling issues.** 🚀 ## 📊 Key Changes - **Faster UltralyticsTracker and inference pipeline:** The release reports the highest HOTA and IDF1 scores across six core tracking benchmarks, while running faster than v8.4.243 across…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "02aaa5108daa5fe5",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind Blog",
+   "category": "news",
+   "published": "2026-12-27T14:50:31+00:00",
+   "summary": "",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "9177f6aac15d9465",
+   "title": "ggml-org/llama.cpp b13732 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-27T14:31:58+00:00",
+   "summary": "CUDA: add mul_mat kernels for skinny matrices at few columns (#36014) * CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than SMs. - gemv16: one src1 column with BF16…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "a12fb45ac8354335",
    "title": "servo/servo",
@@ -393,6 +501,30 @@
    "summary": "SYCL: copy same-device tensors with a plain memcpy (#35865) Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13728/llama-b13728-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "310c4c6c77435ab9",
+   "title": "⭐ 697 · zeeekh35k/deepseek-pojia (Python)",
+   "url": "https://github.com/zeeekh35k/deepseek-pojia",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T03:39:44+00:00",
+   "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+   "matched": [
+    "deepseek"
+   ]
+  },
+  {
+   "uid": "ea56b247b454a67d",
+   "title": "⭐ 375 · casoukmilert/strata (Python)",
+   "url": "https://github.com/casoukmilert/strata",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T03:38:34+00:00",
+   "summary": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.",
+   "matched": [
+    "inference"
    ]
   },
   {
@@ -1465,139 +1597,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "6ba28295d7cb9011",
-   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
-   "url": "https://arxiv.org/abs/2609.35806",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2609.35806v2 Announce Type: replace Abstract: Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information Age (SFIA) captures exactly this dimension,…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "b074a2e44f93d261",
-   "title": "ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery",
-   "url": "https://arxiv.org/abs/2610.11332",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2610.11332v2 Announce Type: replace Abstract: Structured pruning reduces the deployment cost of reasoning language models, but the resulting capability degradation can hinder subsequent on-policy distillation (OPD) recovery. Because OPD relies on student-generated trajectories, pruning damage that persists after…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "e6cdc5c68ae017e1",
-   "title": "OpCredit: Operation-Aware Policy Learning for Agentic Knowledge Graph Question Answering",
-   "url": "https://arxiv.org/abs/2610.21345",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2610.21345v4 Announce Type: replace Abstract: Agentic knowledge graph question answering (KGQA) relies on sequences of executable operations, but trajectory-level rewards obscure their individual contributions. Successful trajectories may contain ineffective operations, while failed trajectories may contain…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "1e7482ab399ab192",
-   "title": "Same Person, Different Advice: A Test-Retest Benchmark for LLM Financial Advisers",
-   "url": "https://arxiv.org/abs/2610.23060",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2610.23060v2 Announce Type: replace Abstract: AI financial advisers set a client's stock allocation largely from one question about risk, yet people do not answer that question the same way twice: in a national US panel, about four in ten chose a different answer two years later. We present a benchmark for what…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "37f83080ad6c9d20",
-   "title": "Recognizing Study Lineage Is Not Enough: Over-Crediting Same-Trial Evidence in LLM-Based Medical Verification",
-   "url": "https://arxiv.org/abs/2610.23721",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2610.23721v3 Announce Type: replace Abstract: A clinical trial can produce several publications, but these reports represent one underlying study. We examine whether language models recognize shared trial lineage and respect it when combining medical evidence. We evaluate 21 source-audited clinical families…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "726c114a30fccce1",
-   "title": "semanticfa: An R Package for Response-Free Semantic Factor Analysis of Psychometric Scales",
-   "url": "https://arxiv.org/abs/2610.37494",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2610.37494v2 Announce Type: replace Abstract: The items of a reflective psychometric scale can be read as a proposal about a construct's structure. Language models make that proposal measurable by converting each item into an embedding, a list of numbers, similar for similar meanings. We introduce semanticfa, an…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "f962a63d78eba041",
-   "title": "Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts",
-   "url": "https://arxiv.org/abs/2611.25191",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2611.25191v3 Announce Type: replace Abstract: LLM judges supply rewards where no answer key exists, on the premise that what they know reaches the model. We find the opposite. What a judge knows about an answer stays with its question; what it doubts about a category travels: the model says \"I don't know\" about…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "69bf38e4d195663f",
-   "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
-   "url": "https://arxiv.org/abs/2612.28080",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.28080v2 Announce Type: replace Abstract: LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly what the judge was meant to replace. Classical crowdsourcing offers a way out: when several judges label the same items,…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "1a23f4533079dc0f",
-   "title": "Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing",
-   "url": "https://arxiv.org/abs/2612.36752",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.36752v2 Announce Type: replace Abstract: Proactive video assistants often decide at each step whether to respond or remain silent. If an event appears imminent but never occurs, an assistant can ignore the changing evidence and still predict every binary label correctly. We introduce Prepare to Commit…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "c13ac25349a53af0",
-   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
-   "url": "https://arxiv.org/abs/2411.00744",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2411.00744v3 Announce Type: replace-cross Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and…",
-   "matched": [
-    "rag"
-   ]
-  },
-  {
-   "uid": "bfdd1c9238b4fa28",
-   "title": "The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems",
-   "url": "https://arxiv.org/abs/2503.03750",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2503.03750v4 Announce Type: replace-cross Abstract: As large language models (LLMs) become more capable and agentic, the requirement for trust in their outputs grows significantly, yet at the same time concerns have been mounting that models may learn to lie in pursuit of their goals. To address these concerns,…",
-   "matched": [
-    "agentic"
-   ]
   }
  ],
- "last_run": "2026-12-27T13:49:06.284191+00:00"
+ "last_run": "2026-12-27T21:31:50.020994+00:00"
 }
