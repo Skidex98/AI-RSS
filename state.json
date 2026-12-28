@@ -1,5 +1,31 @@
 {
  "seen": [
+  "881eab225a3820c5",
+  "f180aeb23e834a8b",
+  "e3fcb80f760cb4c6",
+  "ee974d0077a6cdf7",
+  "d768ce6988c50d73",
+  "f279895da2b3ee50",
+  "14e71bc2a4d94539",
+  "6fd3ea33bb3cc66d",
+  "421830fd77d204ab",
+  "8aa3a8ed0caa7f8b",
+  "8137daeada770d53",
+  "914ef9228d55ba4f",
+  "0f0ac53f85f8c74e",
+  "26b7822950b3b34b",
+  "24720c526eaa2f01",
+  "61562c78e9f21e17",
+  "6bab7716cbbf1ac9",
+  "3f6763a94c03204d",
+  "995be140058f3b1d",
+  "2435dc89e5c189e2",
+  "b95c1019a0dba9bf",
+  "7bdd4b2463bc5a7b",
+  "f10887cf9731f0ac",
+  "6d3016d8e5bf0577",
+  "20c8d15aadcf27c7",
+  "3936290f15dbc631",
   "91d111f3a78e8918",
   "2ead22bba181f04c",
   "b16a4b1906eaa7db",
@@ -93,35 +119,331 @@
   "7350b8d3449dc5ca",
   "ecb85b6785bd40a0",
   "e8aa5b0e5fecb5fd",
-  "08160aa673f81058",
-  "73de2ab4842c6218",
-  "0d9a13012c8c731e",
-  "ac0625fdaa877ad8",
-  "24656728d477862b",
-  "6eb384cc6a98132f",
-  "bd8c3bba03914e49",
-  "48715c1e0cb0f08f",
-  "e4cd848e135926fc",
-  "63b9b3e475afdd29",
-  "edf6ba2773b0413c",
-  "9d968ae78a68dded",
-  "adedd015a6f2d174",
-  "f070b6e9c5b059bf",
-  "33e6765a5d303124",
-  "ecae3a2e36f13955",
-  "42384c6cc54c2bf1",
-  "f5562cd2f244135c",
-  "21fd4b16947d88ed",
-  "37a3c675398dcf55",
-  "4851666130bca0ca",
-  "f9223e1ca2877096",
-  "aa3198075a9317d5",
-  "891ac0678bfaf883",
-  "6666dfa2ab4d1522",
-  "9c8f66dafa3dce69",
-  "e10333ffa59eeebc"
+  "08160aa673f81058"
  ],
  "items": [
+  {
+   "uid": "881eab225a3820c5",
+   "title": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "source": "GitHub Trending — TypeScript",
+   "category": "repo",
+   "published": "2026-12-28T17:05:36.497655+00:00",
+   "summary": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) https://ai-pose-gallery.anhao.app AI 角色参考与合成工作台 · 中文版（4合1）…",
+   "matched": [
+    "gemini",
+    "qwen"
+   ]
+  },
+  {
+   "uid": "f180aeb23e834a8b",
+   "title": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "source": "GitHub Trending — Python",
+   "category": "repo",
+   "published": "2026-12-28T17:05:36.092879+00:00",
+   "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). https://moltskin.org/zh/ Open-Source Anti-Detect Fingerprint Browser for Multi-Account AI Agents English · 简体中文 Website · Tutorials · Features ·…",
+   "matched": [
+    "claude",
+    "mcp"
+   ]
+  },
+  {
+   "uid": "e3fcb80f760cb4c6",
+   "title": "⭐ 631 · oy-ai/konyok (Rust)",
+   "url": "https://github.com/oy-ai/konyok",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T16:12:57+00:00",
+   "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+   "matched": [
+    "llama",
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "ee974d0077a6cdf7",
+   "title": "ggml-org/llama.cpp b13759 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13759",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T16:03:08+00:00",
+   "summary": "app: run llama serve without a model as the service (#35585) * app: run llama serve without a model as the service llama serve without a model, with --models-preset or with -hf naming a preset repo ran a separate foreground router, which llama service and llama serve -hf could not see and which kept the port from them. It now runs the service in the foreground, like llama service run, so llama…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d768ce6988c50d73",
+   "title": "unslothai/unsloth v0.1.943-beta — Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T15:48:55+00:00",
+   "summary": "Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming! ## Highlights - Introducing new [Unsloth Dynamic…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f279895da2b3ee50",
+   "title": "ggml-org/llama.cpp b13758 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T15:04:56+00:00",
+   "summary": "llama_moe_cache: add disk-backed host cache (#33248) * llama: add llama_file::read_at * llama: add infrastructure for file-backed moe cache * llama: add disk-backed host cache for moe * llama: add moe-cache-host-mib parameter and docs * llama: preserve expert placement with disk-backed moe cache * llama: abort on moe host cache read failure * llama: fill moe host cache through direct io * llama:…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "14e71bc2a4d94539",
+   "title": "ggml-org/llama.cpp b13755 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T14:35:56+00:00",
+   "summary": "model : scale the input of ssm_out in plamo2 (#35798) * model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA, and with Q8_0 on the CPU too. The projection is linear, so divide each token by its mean magnitude before it and…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6fd3ea33bb3cc66d",
+   "title": "ggml-org/llama.cpp b13754 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13754",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T14:20:01+00:00",
+   "summary": "CUDA: refactor MMVQ kernel configuration (#36068) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "421830fd77d204ab",
+   "title": "ggml-org/llama.cpp b13753 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T13:41:55+00:00",
+   "summary": "convert : use ReLU for DistilBERT classification (#35946) * convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: OpenAI Codex * tests : drop the DistilBERT conversion test Assisted-by: OpenAI Codex **Website:** - **Attestations:** -…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "8aa3a8ed0caa7f8b",
+   "title": "⭐ 2297 · LiteLoaderCC/LiteloaderCC (JavaScript)",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T13:17:36+00:00",
+   "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+   "matched": [
+    "claude",
+    "claude code"
+   ]
+  },
+  {
+   "uid": "8137daeada770d53",
+   "title": "⭐ 466 · ramonw18/llama-stack (Rust)",
+   "url": "https://github.com/ramonw18/llama-stack",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:11:19+00:00",
+   "summary": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+   "matched": [
+    "llama",
+    "inference"
+   ]
+  },
+  {
+   "uid": "914ef9228d55ba4f",
+   "title": "⭐ 460 · paul-wallac3470/dspy (Rust)",
+   "url": "https://github.com/paul-wallac3470/dspy",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:11:07+00:00",
+   "summary": "For developers building LLM applications, DSPy is a framework that compiles declarative pipelines into optimized prompts and weights.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "0f0ac53f85f8c74e",
+   "title": "⭐ 467 · nugroho-jose/mcp-hub (Rust)",
+   "url": "https://github.com/nugroho-jose/mcp-hub",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:11:00+00:00",
+   "summary": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+   "matched": [
+    "mcp",
+    "model context protocol"
+   ]
+  },
+  {
+   "uid": "26b7822950b3b34b",
+   "title": "⭐ 460 · m4rthavargas4968/litellm (Rust)",
+   "url": "https://github.com/m4rthavargas4968/litellm",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:10:51+00:00",
+   "summary": "Routes LLM requests across providers with unified fallbacks, budgets and cost tracking using LiteLLM.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "24720c526eaa2f01",
+   "title": "⭐ 465 · l0ud-fox03/mastra-ai (Rust)",
+   "url": "https://github.com/l0ud-fox03/mastra-ai",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:10:34+00:00",
+   "summary": "Mastra AI is an open source TypeScript framework developers use to build AI agents, workflows, and RAG pipelines with built-in evaluation and tracing.",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "61562c78e9f21e17",
+   "title": "⭐ 469 · kofingo6701/trulens (Rust)",
+   "url": "https://github.com/kofingo6701/trulens",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:10:28+00:00",
+   "summary": "Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback function scoring and dashboard monitoring across local and Windows environments.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "6bab7716cbbf1ac9",
+   "title": "⭐ 473 · eko-reddy/vectara (Rust)",
+   "url": "https://github.com/eko-reddy/vectara",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:09:47+00:00",
+   "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+   "matched": [
+    "rag"
+   ]
+  },
+  {
+   "uid": "3f6763a94c03204d",
+   "title": "⭐ 465 · deshmukhsheng74/koboldcpp (Rust)",
+   "url": "https://github.com/deshmukhsheng74/koboldcpp",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:09:40+00:00",
+   "summary": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "995be140058f3b1d",
+   "title": "⭐ 465 · crngo/mcp-cli (Rust)",
+   "url": "https://github.com/crngo/mcp-cli",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:09:33+00:00",
+   "summary": "Mcp Cli provides a command-line client for interacting with Model Context Protocol servers on Windows, featuring a built-in server inspector and JSON config editing.",
+   "matched": [
+    "mcp",
+    "model context protocol"
+   ]
+  },
+  {
+   "uid": "2435dc89e5c189e2",
+   "title": "⭐ 464 · OksanaSolutions35/xinference (Rust)",
+   "url": "https://github.com/OksanaSolutions35/xinference",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:08:28+00:00",
+   "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+   "matched": [
+    "inference"
+   ]
+  },
+  {
+   "uid": "b95c1019a0dba9bf",
+   "title": "⭐ 466 · Mehmet-team16/llm-cli-simonw (Rust)",
+   "url": "https://github.com/Mehmet-team16/llm-cli-simonw",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:08:21+00:00",
+   "summary": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "7bdd4b2463bc5a7b",
+   "title": "⭐ 460 · Cli-red/autogen (Rust)",
+   "url": "https://github.com/Cli-red/autogen",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:07:40+00:00",
+   "summary": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "f10887cf9731f0ac",
+   "title": "⭐ 465 · CacheTrueRain02/pinecone-cli (Rust)",
+   "url": "https://github.com/CacheTrueRain02/pinecone-cli",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:07:37+00:00",
+   "summary": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
+   "matched": [
+    "vector database"
+   ]
+  },
+  {
+   "uid": "6d3016d8e5bf0577",
+   "title": "⭐ 465 · Andrea-ellis1991/llamaindex (Rust)",
+   "url": "https://github.com/Andrea-ellis1991/llamaindex",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:07:22+00:00",
+   "summary": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
+   "matched": [
+    "llm",
+    "rag"
+   ]
+  },
+  {
+   "uid": "20c8d15aadcf27c7",
+   "title": "ultralytics/ultralytics v8.4.264 — v8.4.264 - Ultralytics 8.4.264: Improve UltralyticsTracker accuracy and speed across agile motion and camera motion (#28052)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.264",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T04:09:07+00:00",
+   "summary": "## 🌟 Summary **Ultralytics 8.4.264 improves object tracking under fast motion, camera movement, and occlusion, while adding practical export, prediction, and data-handling fixes.** 🚀 ## 📊 Key Changes - **More robust tracking — the release’s main change:** `UltralyticsTracker` adjusts motion estimates and matching so it can better keep identities through agile movement, newly appearing objects,…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "3936290f15dbc631",
+   "title": "daijro/camoufox v159.0-beta.54 (pre)",
+   "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.54",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T03:09:55+00:00",
+   "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Pin camoucore 0.9.2 by @JWriter20 in https://github.com/daijro/camoucat/pull/1286 * Memory growth test: measure the process that runs the page by @JWriter20 in https://github.com/daijro/camoucat/pull/1292 * npm: name the package's MCP Registry server by @JWriter20 in https://github.com/daijro/camoucat/pull/1287 * Record that an identity's core…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "91d111f3a78e8918",
    "title": "⭐ 9161 · saadkamal/opensky (JavaScript)",
@@ -1279,325 +1601,7 @@
    "matched": [
     "inference"
    ]
-  },
-  {
-   "uid": "73de2ab4842c6218",
-   "title": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
-   "url": "https://arxiv.org/abs/2612.39974",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.39974v1 Announce Type: cross Abstract: Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "0d9a13012c8c731e",
-   "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
-   "url": "https://arxiv.org/abs/2612.40067",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40067v1 Announce Type: cross Abstract: Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "ac0625fdaa877ad8",
-   "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
-   "url": "https://arxiv.org/abs/2612.40128",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40128v1 Announce Type: cross Abstract: Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them on many other…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "24656728d477862b",
-   "title": "Godwit: Burning Model Weights for KV Cache During a Single Generation",
-   "url": "https://arxiv.org/abs/2612.40182",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40182v1 Announce Type: cross Abstract: A language model that holds its weights fixed has a hard horizon: once the weights $W$ and the growing key-value (KV) cache fill the device memory $M$, generation stops. We study Godwit Endurance Inference (GEI), in which a model with nested sub-configurations burns…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "6eb384cc6a98132f",
-   "title": "Mining Community Profiles in LLM-Contaminated Social Data",
-   "url": "https://arxiv.org/abs/2612.40361",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40361v1 Announce Type: cross Abstract: Online community profiles summarize what a group's members discuss and support moderation, recommendation, and measurement. When LLM-generated posts are mixed with human content, however, the observed profile no longer represents human members alone. Aggregate topic…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "bd8c3bba03914e49",
-   "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
-   "url": "https://arxiv.org/abs/2612.40372",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40372v1 Announce Type: cross Abstract: Enterprise conversational data is hybrid: unstructured transcripts arrive attached to structured business metadata, and analysts ask questions that need both. We present a framework that answers such questions by extracting structure offline instead of retrieving text…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "48715c1e0cb0f08f",
-   "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
-   "url": "https://arxiv.org/abs/2612.40441",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40441v1 Announce Type: cross Abstract: On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "e4cd848e135926fc",
-   "title": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
-   "url": "https://arxiv.org/abs/2612.40475",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40475v1 Announce Type: cross Abstract: Language-model providers keep the watermark key secret to control detection, yet publish much watermarked text. We ask what the key protects in table-based SynthID-Text. Each watermark score depends on the text only through a public index, so published text carries the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "63b9b3e475afdd29",
-   "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
-   "url": "https://arxiv.org/abs/2612.40477",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40477v1 Announce Type: cross Abstract: Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression. Most existing methods prioritize layers by local reconstruction error or static estimates of layer…",
-   "matched": [
-    "quantization"
-   ]
-  },
-  {
-   "uid": "edf6ba2773b0413c",
-   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "url": "https://arxiv.org/abs/2612.40502",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40502v1 Announce Type: cross Abstract: Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys…",
-   "matched": [
-    "llama",
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "9d968ae78a68dded",
-   "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
-   "url": "https://arxiv.org/abs/2612.40670",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40670v1 Announce Type: cross Abstract: Structural knowledge refers to relational patterns that capture an underlying organization beyond the specific entities and contexts in which those relations occur. While recent studies have examined cognitive biases and reasoning behaviors in large language models…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "adedd015a6f2d174",
-   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
-   "url": "https://arxiv.org/abs/2612.40708",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40708v1 Announce Type: cross Abstract: Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f070b6e9c5b059bf",
-   "title": "Does Sparse Attention Fail the Heads That Copy?",
-   "url": "https://arxiv.org/abs/2612.40731",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40731v1 Announce Type: cross Abstract: Sparse attention makes long inputs cheaper by letting each token read only a small number of earlier tokens. DeepSeek Sparse Attention (DSA), used in recent large open models, chooses these tokens with a small network, the indexer, trained to mimic the model's full…",
-   "matched": [
-    "deepseek"
-   ]
-  },
-  {
-   "uid": "33e6765a5d303124",
-   "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
-   "url": "https://arxiv.org/abs/2612.40776",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40776v1 Announce Type: cross Abstract: Benchmarks for language-model agents on enterprise data are hand-written, saturate quickly, and do not state which errors they can detect. We argue that this capability is fixed by the ontology an evaluation is built from, and formulate the ontology bound: an…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "ecae3a2e36f13955",
-   "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips",
-   "url": "https://arxiv.org/abs/2612.40897",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40897v1 Announce Type: cross Abstract: Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| 0.24). A 1-file CPU…",
-   "matched": [
-    "llm",
-    "quantization"
-   ]
-  },
-  {
-   "uid": "42384c6cc54c2bf1",
-   "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
-   "url": "https://arxiv.org/abs/2612.40938",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40938v1 Announce Type: cross Abstract: DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We…",
-   "matched": [
-    "quantization"
-   ]
-  },
-  {
-   "uid": "f5562cd2f244135c",
-   "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
-   "url": "https://arxiv.org/abs/2612.40980",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40980v1 Announce Type: cross Abstract: State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be reduced considerably while…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "21fd4b16947d88ed",
-   "title": "Nesterov Policy Optimization",
-   "url": "https://arxiv.org/abs/2612.41057",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41057v1 Announce Type: cross Abstract: Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "37a3c675398dcf55",
-   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-   "url": "https://arxiv.org/abs/2612.41397",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41397v1 Announce Type: cross Abstract: A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal…",
-   "matched": [
-    "llm",
-    "mcp"
-   ]
-  },
-  {
-   "uid": "4851666130bca0ca",
-   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-   "url": "https://arxiv.org/abs/2612.41406",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41406v1 Announce Type: cross Abstract: Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f9223e1ca2877096",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "url": "https://arxiv.org/abs/2612.41432",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41432v1 Announce Type: cross Abstract: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "aa3198075a9317d5",
-   "title": "Walk Before You Run! Concise LLM Reasoning via Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2505.21178",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2505.21178v2 Announce Type: replace Abstract: Reinforcement learning has improved the mathematical reasoning of large language models, but gains in accuracy often come with longer responses and higher inference costs. Training models to use fewer tokens risks discouraging the very steps that help them detect and…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "891ac0678bfaf883",
-   "title": "LoKI: Low-damage Knowledge Implanting of Large Language Models",
-   "url": "https://arxiv.org/abs/2505.22120",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2505.22120v3 Announce Type: replace Abstract: Fine-tuning adapts pretrained models for specific tasks but poses the risk of catastrophic forgetting (CF), where critical knowledge from pretraining is overwritten. To address the issue of CF in a general-purpose framework, we propose Low-damage Knowledge Implanting…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "6666dfa2ab4d1522",
-   "title": "Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents",
-   "url": "https://arxiv.org/abs/2604.05549",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2604.05549v3 Announce Type: replace Abstract: With the widespread application of LLM-based agents across various domains, their complexity has introduced new security threats. Existing red-team methods mostly rely on modifying user prompts, which lack adaptability to new data and may impact the agent's…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "9c8f66dafa3dce69",
-   "title": "Adaptive Multi-Resolution Procedural Knowledge Compression for Large Language Models",
-   "url": "https://arxiv.org/abs/2606.12203",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2606.12203v3 Announce Type: replace Abstract: Large language models (LLMs) are widely used to tackle complex tasks with autonomous workflows. Recently, reusable natural language skills have emerged as a popular paradigm to inject procedural knowledge into LLM applications. Since popular skills are often invoked…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "e10333ffa59eeebc",
-   "title": "Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators",
-   "url": "https://arxiv.org/abs/2609.19072",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2609.19072v2 Announce Type: replace Abstract: Large language models are increasingly used for content moderation, but most evaluations still report aggregate accuracy on individual benchmarks. We introduce Safety-Flag, which places seven widely used safety benchmarks (BeaverTails, XSTest, Ethics, WildGuard,…",
-   "matched": [
-    "llm"
-   ]
   }
  ],
- "last_run": "2026-12-27T21:31:50.020994+00:00"
+ "last_run": "2026-12-28T17:05:52.343129+00:00"
 }
