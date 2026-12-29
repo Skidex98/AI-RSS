@@ -1,5 +1,18 @@
 {
  "seen": [
+  "a81d3c7b56592290",
+  "2002df883c0dc2cd",
+  "f56fbb6d5910723f",
+  "ebbc0b4da929c61e",
+  "352a68d6c582f720",
+  "4ebca5a857b22916",
+  "267a9dc5d9ac475f",
+  "66e01a638ab8f52f",
+  "f0938675c1ae0dd9",
+  "ec3c906c311899bc",
+  "d873199d7c9887f6",
+  "11a8a7cdfb4210f8",
+  "d07a7f4a6a3c7014",
   "881eab225a3820c5",
   "f180aeb23e834a8b",
   "e3fcb80f760cb4c6",
@@ -10,22 +23,32 @@
   "6fd3ea33bb3cc66d",
   "421830fd77d204ab",
   "8aa3a8ed0caa7f8b",
+  "fe52bd704cba8647",
   "8137daeada770d53",
   "914ef9228d55ba4f",
   "0f0ac53f85f8c74e",
+  "e58aa90fccd07de8",
   "26b7822950b3b34b",
   "24720c526eaa2f01",
   "61562c78e9f21e17",
   "6bab7716cbbf1ac9",
   "3f6763a94c03204d",
   "995be140058f3b1d",
+  "4506ef348c3b473a",
   "2435dc89e5c189e2",
   "b95c1019a0dba9bf",
   "7bdd4b2463bc5a7b",
   "f10887cf9731f0ac",
   "6d3016d8e5bf0577",
   "20c8d15aadcf27c7",
+  "391a1f27c8c40405",
+  "1c76882370fe9ce5",
   "3936290f15dbc631",
+  "31598523b1b3d24d",
+  "f31da05fb4db6fea",
+  "051885a67c1b466c",
+  "7d560af298e5164d",
+  "b3cee1c5ed990ab9",
   "91d111f3a78e8918",
   "2ead22bba181f04c",
   "b16a4b1906eaa7db",
@@ -58,6 +81,8 @@
   "39674233127f0b93",
   "5753520c315ec6c1",
   "310c4c6c77435ab9",
+  "877acf29252eb7e0",
+  "75674955c62b3012",
   "ea56b247b454a67d",
   "44396258b68f6739",
   "41e4b97b3ef4d855",
@@ -94,34 +119,166 @@
   "5dc8eec91081bc46",
   "7b165ae8cd842c6c",
   "955899f27eee2cbb",
-  "b6cc0ae1bf3ea038",
-  "e4dd91892e0c5ce9",
-  "d9d0b06ee293d5df",
-  "afcb60cdadbe748a",
-  "4bc367f94f873e10",
-  "af4d01dba1db27b8",
-  "44b79dddb9790ec6",
-  "563052f064a31f13",
-  "4cfe53f1d1b48e04",
-  "91d929879b31a22c",
-  "54da051d2672d4e9",
-  "a143a5f5c61e25d8",
-  "af9c5850da7ddbc9",
-  "8816816eafc14cc4",
-  "b9685ea04fb14d5c",
-  "bb2256d5c99f77b2",
-  "5df6e8845d6bcf4b",
-  "658dc1556b58165f",
-  "b8da20380c3341b3",
-  "f4a14ca3498f8d8e",
-  "20a03685967e97bc",
-  "2a253830383a718f",
-  "7350b8d3449dc5ca",
-  "ecb85b6785bd40a0",
-  "e8aa5b0e5fecb5fd",
-  "08160aa673f81058"
+  "b6cc0ae1bf3ea038"
  ],
  "items": [
+  {
+   "uid": "a81d3c7b56592290",
+   "title": "ggml-org/llama.cpp b13792 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-29T00:07:23+00:00",
+   "summary": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more (#36129) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "2002df883c0dc2cd",
+   "title": "ggml-org/llama.cpp b13791 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T23:52:06+00:00",
+   "summary": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "f56fbb6d5910723f",
+   "title": "ggml-org/llama.cpp b13789 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T23:31:17+00:00",
+   "summary": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead. The --kv-shift test now also runs with YaRN…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "ebbc0b4da929c61e",
+   "title": "⭐ 1047 · erfanzar/inferrax (Rust)",
+   "url": "https://github.com/erfanzar/inferrax",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T23:03:57+00:00",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
+  {
+   "uid": "352a68d6c582f720",
+   "title": "ggml-org/llama.cpp b13774 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T22:59:15+00:00",
+   "summary": "hexagon: support permuted src0/dst in binary ops (#35758) * hexagon: support permuted src0/dst in binary ops * opencl : use the general kernel for a non-contiguous src0 in mul/sub/div * tests : derive the in-place op in test_bin_perm0 and add more permuted cases * hex-kparams: fix dim2 contiguity check in binary op solver * hex-fusion: reject permuted and mismatched-layout tensors in op fusion…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "4ebca5a857b22916",
+   "title": "ggml-org/llama.cpp b13773 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T22:36:04+00:00",
+   "summary": "vulkan: run ARGMAX as TOP_K with k = 1 (#35992) * vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test-backend-ops perf -o ARGMAX, us: | size | RTX 5090 | RTX 4070 | |…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "267a9dc5d9ac475f",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T20:39:57+00:00",
+   "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 371 # Comments: 77",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "66e01a638ab8f52f",
+   "title": "Check if Claude's trojan ran on your device",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T20:36:56+00:00",
+   "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 639 # Comments: 205",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "f0938675c1ae0dd9",
+   "title": "⭐ 1276 · thom-heinrich/piratecontextprotocol (Python)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T20:02:13+00:00",
+   "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "ec3c906c311899bc",
+   "title": "ultralytics/ultralytics v8.4.265 — v8.4.265 - Ultralytics 8.4.265: Fix TensorFlow exports with NumPy 2.6 (#28065)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.265",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T19:50:50+00:00",
+   "summary": "## 🌟 Summary Ultralytics 8.4.265 fixes TensorFlow export and inference compatibility with NumPy 2.6, alongside reliability fixes for CUDA batch-size-one workloads and tiled segmentation validation. ## 📊 Key Changes - **TensorFlow + NumPy compatibility:** Wraps NumPy 2.6’s built-in `np.issubdtype` so TensorFlow 2.22.1 can import successfully. This restores TensorFlow SavedModel and GraphDef…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "d873199d7c9887f6",
+   "title": "Claude Desktop ran hidden system checks on users' PCs",
+   "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T18:51:26+00:00",
+   "summary": "Article URL: https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/ Comments URL: https://news.ycombinator.com/item?id=51092266 Points: 58 # Comments: 14",
+   "matched": [
+    "claude"
+   ]
+  },
+  {
+   "uid": "11a8a7cdfb4210f8",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T18:06:20+00:00",
+   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 143 # Comments: 24",
+   "matched": [
+    "mistral"
+   ]
+  },
+  {
+   "uid": "d07a7f4a6a3c7014",
+   "title": "pydantic/pydantic-ai v2.85.0 — v2.85.0 (2026-12-28)",
+   "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-28T17:07:56+00:00",
+   "summary": "## What's Changed ### 🚀 Features * [voice-authority] Add a private `excerpt` hook to `render_relabeled_history_as_data` for term-aware cuts by @DouweM in https://github.com/pydantic/pydantic-ai/pull/19388 * Add `DurableTraits.deferred_replay_patches`, asked as the run starts for a capability loaded on demand, including one in a deferred group by @DouweM in…",
+   "matched": [
+    "*"
+   ]
+  },
   {
    "uid": "881eab225a3820c5",
    "title": "anhao/ai-pose-gallery-zh",
@@ -248,6 +405,18 @@
    ]
   },
   {
+   "uid": "fe52bd704cba8647",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T12:36:17+00:00",
+   "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1805 # Comments: 527",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
    "uid": "8137daeada770d53",
    "title": "⭐ 466 · ramonw18/llama-stack (Rust)",
    "url": "https://github.com/ramonw18/llama-stack",
@@ -283,6 +452,18 @@
    "matched": [
     "mcp",
     "model context protocol"
+   ]
+  },
+  {
+   "uid": "e58aa90fccd07de8",
+   "title": "⭐ 479 · masonzhou848/agno-agents (Rust)",
+   "url": "https://github.com/masonzhou848/agno-agents",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:10:52+00:00",
+   "summary": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
+   "matched": [
+    "agent framework"
    ]
   },
   {
@@ -360,6 +541,18 @@
    ]
   },
   {
+   "uid": "4506ef348c3b473a",
+   "title": "⭐ 479 · OldDat4Bird05/langsmith (Rust)",
+   "url": "https://github.com/OldDat4Bird05/langsmith",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-28T12:08:35+00:00",
+   "summary": "Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
    "uid": "2435dc89e5c189e2",
    "title": "⭐ 464 · OksanaSolutions35/xinference (Rust)",
    "url": "https://github.com/OksanaSolutions35/xinference",
@@ -433,6 +626,30 @@
    ]
   },
   {
+   "uid": "391a1f27c8c40405",
+   "title": "Time for Anthropic to Build the Tower",
+   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T03:57:44+00:00",
+   "summary": "Article URL: https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/ Comments URL: https://news.ycombinator.com/item?id=51081568 Points: 60 # Comments: 59",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "1c76882370fe9ce5",
+   "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+   "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T03:56:36+00:00",
+   "summary": "https://xxcancel.com/mgrczyk/status/2136614860826067238 Comments URL: https://news.ycombinator.com/item?id=51081563 Points: 59 # Comments: 35",
+   "matched": [
+    "anthropic"
+   ]
+  },
+  {
    "uid": "3936290f15dbc631",
    "title": "daijro/camoufox v159.0-beta.54 (pre)",
    "url": "https://github.com/daijro/camoucat/releases/tag/v159.0-beta.54",
@@ -442,6 +659,71 @@
    "summary": "Bundles uBlock Origin 1.75.4. ## What's Changed * Pin camoucore 0.9.2 by @JWriter20 in https://github.com/daijro/camoucat/pull/1286 * Memory growth test: measure the process that runs the page by @JWriter20 in https://github.com/daijro/camoucat/pull/1292 * npm: name the package's MCP Registry server by @JWriter20 in https://github.com/daijro/camoucat/pull/1287 * Record that an identity's core…",
    "matched": [
     "*"
+   ]
+  },
+  {
+   "uid": "31598523b1b3d24d",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T02:37:09+00:00",
+   "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 335 # Comments: 107",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "f31da05fb4db6fea",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T02:32:15+00:00",
+   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2888 # Comments: 758",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "051885a67c1b466c",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T01:04:18+00:00",
+   "summary": "Article URL: https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934 Comments URL: https://news.ycombinator.com/item?id=51080089 Points: 158 # Comments: 9",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "7d560af298e5164d",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-28T00:07:54+00:00",
+   "summary": "Article URL: https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes Comments URL: https://news.ycombinator.com/item?id=51079731 Points: 154 # Comments: 4",
+   "matched": [
+    "claude",
+    "anthropic"
+   ]
+  },
+  {
+   "uid": "b3cee1c5ed990ab9",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "source": "Hacker News (AI)",
+   "category": "news",
+   "published": "2026-12-27T23:05:55+00:00",
+   "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 591 # Comments: 424",
+   "matched": [
+    "claude",
+    "anthropic"
    ]
   },
   {
@@ -835,6 +1117,30 @@
    "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
    "matched": [
     "deepseek"
+   ]
+  },
+  {
+   "uid": "877acf29252eb7e0",
+   "title": "⭐ 1926 · vunokfertoas/codex-jailbreak (Python)",
+   "url": "https://github.com/vunokfertoas/codex-jailbreak",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T03:39:12+00:00",
+   "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+   "matched": [
+    "deepseek"
+   ]
+  },
+  {
+   "uid": "75674955c62b3012",
+   "title": "⭐ 578 · vunokfertoas/artex (Python)",
+   "url": "https://github.com/vunokfertoas/artex",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-27T03:39:09+00:00",
+   "summary": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+   "matched": [
+    "mcp"
    ]
   },
   {
@@ -1299,309 +1605,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "e4dd91892e0c5ce9",
-   "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
-   "url": "https://arxiv.org/abs/2612.40121",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40121v1 Announce Type: new Abstract: Production RAG teams that already operate a text-search engine are reluctant to add a graph database just to get GraphRAG-style gains. We ask whether LLM-extracted (S,R,O) triplets can instead be stored as a second index in the same standard text-search engine and…",
-   "matched": [
-    "llm",
-    "rag"
-   ]
-  },
-  {
-   "uid": "d9d0b06ee293d5df",
-   "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
-   "url": "https://arxiv.org/abs/2612.40183",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40183v1 Announce Type: new Abstract: Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write once: the…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "afcb60cdadbe748a",
-   "title": "Enhancing LLM Factuality for Structured Data",
-   "url": "https://arxiv.org/abs/2612.40200",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40200v1 Announce Type: new Abstract: Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to specialized/proprietary domains,…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "4bc367f94f873e10",
-   "title": "COVER-DDI: A Coverage-Stratified Evaluation of LLM-Based Drug-Drug Interaction Verification",
-   "url": "https://arxiv.org/abs/2612.40359",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40359v1 Announce Type: new Abstract: Knowledge graphs (KGs) increasingly ground LLM-based drug-drug interaction (DDI) verification, yet a missing relation may indicate no interaction or missing evidence. We propose COVER-DDI, a label-audited 931-pair benchmark spanning four DrugBank coverage regimes, to…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "af4d01dba1db27b8",
-   "title": "A Survey on Knowledge Distillation of Vision-Language Models",
-   "url": "https://arxiv.org/abs/2612.40399",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40399v1 Announce Type: new Abstract: Vision-language models (VLMs) achieve strong multimodal performance but remain expensive to deploy. Knowledge distillation (KD) is an effective approach for compressing these models and transferring their capabilities to more efficient student models. While KD for large…",
-   "matched": [
-    "distillation"
-   ]
-  },
-  {
-   "uid": "44b79dddb9790ec6",
-   "title": "Blink's Awakening: A Recipe for Fast Static Embedding Models",
-   "url": "https://arxiv.org/abs/2612.40504",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40504v1 Announce Type: new Abstract: Static embedding models represent a text as the mean of its token vectors. With no attention or feed-forward layers, they are orders of magnitude faster than transformer encoders while retaining strong retrieval and similarity performance. We present three static models:…",
-   "matched": [
-    "embedding"
-   ]
-  },
-  {
-   "uid": "563052f064a31f13",
-   "title": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
-   "url": "https://arxiv.org/abs/2612.40515",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40515v1 Announce Type: new Abstract: When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "4cfe53f1d1b48e04",
-   "title": "Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search",
-   "url": "https://arxiv.org/abs/2612.40519",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40519v1 Announce Type: new Abstract: People increasingly hand fact-finding to LLM agents that search the web and return a cited report. We ask whether the belief a user states when making the request changes the research itself. We give 48 expert-verified health claims to four search-equipped agents under…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "91d929879b31a22c",
-   "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
-   "url": "https://arxiv.org/abs/2612.40575",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40575v1 Announce Type: new Abstract: When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, making their choices sensitive to textual edits. Existing attacks either apply fixed editing rules that ignore the target model or run iterative selection…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "54da051d2672d4e9",
-   "title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
-   "url": "https://arxiv.org/abs/2612.40610",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40610v1 Announce Type: new Abstract: Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective…",
-   "matched": [
-    "llm",
-    "inference"
-   ]
-  },
-  {
-   "uid": "a143a5f5c61e25d8",
-   "title": "FOCAL: Decoupling Conflicting Objectives in LLM Domain Adaptation via Temporal Orthogonalization",
-   "url": "https://arxiv.org/abs/2612.40641",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40641v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized domains remains challenging because existing methods, particularly bi-level meta-learning, couple generalization and adaptation objectives into a single nested optimization. We identify that this coupling induces…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "af9c5850da7ddbc9",
-   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
-   "url": "https://arxiv.org/abs/2612.40754",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40754v1 Announce Type: new Abstract: Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "8816816eafc14cc4",
-   "title": "Proxy-Robust Training-free Detection of LLM-Generated Text via Calibrated Neuron-Level Evidence",
-   "url": "https://arxiv.org/abs/2612.40944",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.40944v1 Announce Type: new Abstract: Reliable detection of LLM-generated text is increasingly important for mitigating misinformation, academic misconduct, and other integrity risks. In black-box settings, training-free detectors typically adopt an accessible LLM as a proxy to score a text with its…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b9685ea04fb14d5c",
-   "title": "ASD: Auditing Source Dependence in LLM Judges For Scientific Benchmarking",
-   "url": "https://arxiv.org/abs/2612.41116",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41116v1 Announce Type: new Abstract: LLM judges are widely used to evaluate AI agents on open-ended scientific benchmarks, where expert grading is prohibitively costly. These benchmarks are often constructed from published papers, which raises the question of whether a verdict reflects the quality of the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "bb2256d5c99f77b2",
-   "title": "Clinical Journey Crew: An Agentic Framework for Evidence-Grounded Longitudinal Summarization of Pediatric ASD Therapy Notes",
-   "url": "https://arxiv.org/abs/2612.41118",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41118v1 Announce Type: new Abstract: Children with autism spectrum disorder (ASD) attend several developmental therapies across their clinical journey, producing hundreds of free-text session notes that record temporal observations. Reconciling them relies on manual chart review over months of text. We…",
-   "matched": [
-    "agentic"
-   ]
-  },
-  {
-   "uid": "5df6e8845d6bcf4b",
-   "title": "Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering",
-   "url": "https://arxiv.org/abs/2612.41120",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41120v1 Announce Type: new Abstract: Fine-tuned language models may answer complete questions accurately while failing to request missing inputs. We examine this distinction in Bengali and English irrigation question answering using a controlled reference calculator. Four open-weight models were fine-tuned…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "658dc1556b58165f",
-   "title": "Deslopper",
-   "url": "https://arxiv.org/abs/2612.41139",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41139v1 Announce Type: new Abstract: It has been widely observed that LLM-generated text, even when semantically equivalent to human writing, often exhibits an uncanny divergence from it. Such generated text could lead to a cognitive overload for an unfamiliar cold reader to decipher and appreciate the…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b8da20380c3341b3",
-   "title": "Evolving Agent Expertise from Conversational Feedback",
-   "url": "https://arxiv.org/abs/2612.41207",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41207v1 Announce Type: new Abstract: Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "f4a14ca3498f8d8e",
-   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-   "url": "https://arxiv.org/abs/2612.41229",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41229v1 Announce Type: new Abstract: LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "20a03685967e97bc",
-   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
-   "url": "https://arxiv.org/abs/2612.41259",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41259v1 Announce Type: new Abstract: Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "2a253830383a718f",
-   "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-   "url": "https://arxiv.org/abs/2612.41344",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41344v1 Announce Type: new Abstract: Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "7350b8d3449dc5ca",
-   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-   "url": "https://arxiv.org/abs/2612.41429",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.41429v1 Announce Type: new Abstract: Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "ecb85b6785bd40a0",
-   "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
-   "url": "https://arxiv.org/abs/2612.39913",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.39913v1 Announce Type: cross Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates…",
-   "matched": [
-    "inference"
-   ]
-  },
-  {
-   "uid": "e8aa5b0e5fecb5fd",
-   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-   "url": "https://arxiv.org/abs/2612.39937",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.39937v1 Announce Type: cross Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF),…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "08160aa673f81058",
-   "title": "Inference-Time Attention Manipulation",
-   "url": "https://arxiv.org/abs/2612.39943",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-26T05:00:00+00:00",
-   "summary": "arXiv:2612.39943v1 Announce Type: cross Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which…",
-   "matched": [
-    "inference"
-   ]
   }
  ],
- "last_run": "2026-12-28T17:05:52.343129+00:00"
+ "last_run": "2026-12-29T01:11:59.496575+00:00"
 }
