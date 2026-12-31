@@ -1,5 +1,14 @@
 {
  "seen": [
+  "670383fe9d0d086d",
+  "7f2cbf37fa94ec93",
+  "e5a532b9a89c560d",
+  "bd31dbbdbc3bb61b",
+  "6abb17c614db532e",
+  "be13f8423fd5e1b6",
+  "77796fd77da01a73",
+  "14e8a70b3d49dc7c",
+  "ebbc0b4da929c61e",
   "f69285900b8f7081",
   "7d5dd8b1f9720c85",
   "d25c8260bdaa68fd",
@@ -110,18 +119,118 @@
   "cace40a2f4866716",
   "5503d7ac51f23f52",
   "f02ce8e7b6f51898",
-  "5770cc2a369736cd",
-  "97588cae940c37da",
-  "a3efd7b4a2314fb6",
-  "9ce8edc6f6a9f35e",
-  "b165bcfdeb6dfe92",
-  "31d30ef3c838f7c6",
-  "1b1bb315b8dbd244",
-  "ccbaa63595abdf1a",
-  "ab3361ed5777cd12",
-  "d7290912b7534380"
+  "5770cc2a369736cd"
  ],
  "items": [
+  {
+   "uid": "670383fe9d0d086d",
+   "title": "ultralytics/ultralytics v8.4.271 — v8.4.271 - ultralytics 8.4.271: recover cross-byte PDF ToUnicode bfranges in OCRPredictor (#28133)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.271",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-31T20:55:11+00:00",
+   "summary": "## 🌟 Summary **v8.4.271 improves OCR text extraction from PDFs by repairing certain broken Unicode mappings and falling back to image-based OCR when extracted text appears corrupted.** ## 📊 Key Changes - 🛠️ **Repairs problematic PDF character maps:** When PDFium reports a Unicode mapping error—or detects characters in RTL script ranges—OCRPredictor can split cross-byte `beginbfrange` entries at…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "7f2cbf37fa94ec93",
+   "title": "⭐ 582 · malhotrawesley/smolagents (Rust)",
+   "url": "https://github.com/malhotrawesley/smolagents",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-31T19:25:13+00:00",
+   "summary": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
+   "matched": [
+    "llm"
+   ]
+  },
+  {
+   "uid": "e5a532b9a89c560d",
+   "title": "ggml-org/llama.cpp b13876 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13876",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-31T18:47:34+00:00",
+   "summary": "sycl: stop the DPAS FA kernel at the end of each grouped K/V row list (#36074) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13876/llama-b13876-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "bd31dbbdbc3bb61b",
+   "title": "ggml-org/llama.cpp b13875 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-31T18:26:55+00:00",
+   "summary": "jinja : support the le test and comparison aliases in filters (#36435) Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13875/llama-b13875-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "6abb17c614db532e",
+   "title": "ultralytics/ultralytics v8.4.270 — v8.4.270 - ultralytics 8.4.270: cached hybrid PDF OCR, form flattening, and opt-out headers/footers (#28129)",
+   "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.270",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-31T18:23:06+00:00",
+   "summary": "## 🌟 Summary **v8.4.270 improves YOLO26-OCR’s handling of PDFs, boosts TensorRT INT8 calibration quality, and expands support for newer Python and export tooling.** ## 📊 Key Changes - 📄 **Smarter PDF OCR:** YOLO26-OCR now extracts text from filled PDF forms and annotations more reliably. On suitable hybrid pages, it can OCR only the embedded image regions instead of processing the whole page;…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "be13f8423fd5e1b6",
+   "title": "ggml-org/llama.cpp b13874 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-31T18:10:31+00:00",
+   "summary": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul shader (#36405) Assisted-by: Claude Opus 5.6 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13874/llama-b13874-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled)…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "77796fd77da01a73",
+   "title": "ggml-org/llama.cpp b13871 (pre)",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871",
+   "source": "GitHub Releases",
+   "category": "release",
+   "published": "2026-12-31T17:36:03+00:00",
+   "summary": "mtmd : bound decoded image dimensions in helper (#35120) * mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity * mtmd : simplify image dimension limit --------- Co-authored-by: liaopinghua Co-authored-by: Xuan Son Nguyen **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…",
+   "matched": [
+    "*"
+   ]
+  },
+  {
+   "uid": "14e8a70b3d49dc7c",
+   "title": "⭐ 521 · lusor-ai/phone-cli (Rust)",
+   "url": "https://github.com/lusor-ai/phone-cli",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-31T16:14:22+00:00",
+   "summary": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+   "matched": [
+    "mcp"
+   ]
+  },
+  {
+   "uid": "ebbc0b4da929c61e",
+   "title": "⭐ 1157 · erfanzar/inferrax (Rust)",
+   "url": "https://github.com/erfanzar/inferrax",
+   "source": "GitHub — nowe repo",
+   "category": "repo",
+   "published": "2026-12-31T15:40:53+00:00",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "matched": [
+    "llm",
+    "inference"
+   ]
+  },
   {
    "uid": "f69285900b8f7081",
    "title": "jub0t/Concat",
@@ -1490,117 +1599,7 @@
    "matched": [
     "llm"
    ]
-  },
-  {
-   "uid": "97588cae940c37da",
-   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-   "url": "https://arxiv.org/abs/2612.38874",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.38874v2 Announce Type: replace Abstract: Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can…",
-   "matched": [
-    "segmentation"
-   ]
-  },
-  {
-   "uid": "a3efd7b4a2314fb6",
-   "title": "Evaluating Multimodal Scientific Reasoning and Error Patterns of Large Language Models: A Case Study on the Korean CSAT Earth Science Exam",
-   "url": "https://arxiv.org/abs/2512.15298",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2512.15298v2 Announce Type: replace-cross Abstract: Evaluating multimodal large language models (LLMs) for educational use requires examining how their explanations connect visual evidence with scientific conclusions. This study evaluated Gemini 2.5 Flash, GPT-4o, and Gemini 2.5 Pro in May 2025 using the 20-item…",
-   "matched": [
-    "gemini"
-   ]
-  },
-  {
-   "uid": "9ce8edc6f6a9f35e",
-   "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI",
-   "url": "https://arxiv.org/abs/2512.16676",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2512.16676v2 Announce Type: replace-cross Abstract: The rapidly growing demand for high-quality data in Large Language Models (LLMs) has intensified the need for scalable, reliable, and semantically rich data preparation pipelines. However, current practices remain dominated by ad-hoc scripts and loosely…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "b165bcfdeb6dfe92",
-   "title": "LLM Iterative Fine-Tuning as Filtered Expectation Maximization",
-   "url": "https://arxiv.org/abs/2512.20169",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2512.20169v3 Announce Type: replace-cross Abstract: Large language models (LLMs) can solve complex problems better by thinking about them first and rationalizing their answers. The rationalization can be viewed as introducing latent variables, and we propose an EM-like algorithm for learning to rationalize…",
-   "matched": [
-    "llm",
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "31d30ef3c838f7c6",
-   "title": "Think-Augmented Function Calling: Improving LLM Parameter Accuracy Through Embedded Reasoning",
-   "url": "https://arxiv.org/abs/2601.18282",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2601.18282v3 Announce Type: replace-cross Abstract: Large language models (LLMs) have demonstrated remarkable capabilities in function calling for autonomous agents, yet current mechanisms lack explicit reasoning transparency during parameter generation, particularly for complex functions with interdependent…",
-   "matched": [
-    "llm",
-    "function calling"
-   ]
-  },
-  {
-   "uid": "1b1bb315b8dbd244",
-   "title": "MMORF: A Multi-agent Framework for Designing Multi-objective Retrosynthesis Planning Systems",
-   "url": "https://arxiv.org/abs/2604.05075",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2604.05075v3 Announce Type: replace-cross Abstract: Multi-objective retrosynthesis planning is a critical chemistry task requiring dynamic balancing of quality, safety, and cost objectives. Language model-based multi-agent systems (MAS) offer a promising approach for this task: leveraging interactions of…",
-   "matched": [
-    "agent framework"
-   ]
-  },
-  {
-   "uid": "ccbaa63595abdf1a",
-   "title": "CONSCIENTIA: Adversarial Dialogue Causally Steers LLM Agents",
-   "url": "https://arxiv.org/abs/2604.09746",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2604.09746v3 Announce Type: replace-cross Abstract: As large language models (LLMs) are increasingly deployed as autonomous agents, understanding how strategic behavior emerges in multi-agent environments has become an important alignment challenge. We take a neutral empirical stance and construct a controlled…",
-   "matched": [
-    "llm"
-   ]
-  },
-  {
-   "uid": "ab3361ed5777cd12",
-   "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
-   "url": "https://arxiv.org/abs/2604.17982",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2604.17982v2 Announce Type: replace-cross Abstract: Large Vision-Language Models (LVLMs) still struggle with vision hallucination, where generated responses are inconsistent with the visual input. Existing methods either rely on large-scale annotated data for fine-tuning, which incurs massive computational…",
-   "matched": [
-    "fine-tuning"
-   ]
-  },
-  {
-   "uid": "d7290912b7534380",
-   "title": "Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR",
-   "url": "https://arxiv.org/abs/2605.10781",
-   "source": "arXiv cs.CL (NLP/LLM)",
-   "category": "paper",
-   "published": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2605.10781v2 Announce Type: replace-cross Abstract: Self-distillation has emerged as a powerful framework for post-training LLMs, where a teacher conditioned on extra information guides a student without it, both from the same model. While this guidance is useful when the student has failed, on successful…",
-   "matched": [
-    "distillation"
-   ]
   }
  ],
- "last_run": "2026-12-31T14:48:37.870337+00:00"
+ "last_run": "2026-12-31T22:46:10.113579+00:00"
 }
