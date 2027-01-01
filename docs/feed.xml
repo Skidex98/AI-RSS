@@ -5,8 +5,62 @@
   <link href="https://Skidex98.github.io/AI-RSS/feed.xml" rel="self"/>
   <link href="https://Skidex98.github.io/AI-RSS/"/>
   <id>https://Skidex98.github.io/AI-RSS/</id>
-  <updated>2027-01-01T15:14:25Z</updated>
+  <updated>2027-01-01T22:51:08Z</updated>
   <author><name>ai-digest</name></author>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13895 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13895"/>
+    <id>urn:uuid:56aa187e76bd80e5</id>
+    <updated>2027-01-01T21:49:14Z</updated>
+    <published>2027-01-01T21:49:14Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;chat : pass add_generation_prompt to Jinja when false (#36520) * chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex * tests : remove --------- Co-authored-by: Alde Rojas **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13895/llama-b13895-bin-macos-arm64.tar.gz) - macOS Apple…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13895"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13894 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13894"/>
+    <id>urn:uuid:15e8740928505302</id>
+    <updated>2027-01-01T21:24:26Z</updated>
+    <published>2027-01-01T21:24:26Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172) * CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon * cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: - restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 - add in-bounds comment in ggml_cuda_load_mxfp4_block - use __ldg for the five aligned 32-bit weight loads Assisted-by: Gemini 4 Neon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13894"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13893 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13893"/>
+    <id>urn:uuid:f5e60b2e575d1a4e</id>
+    <updated>2027-01-01T18:57:03Z</updated>
+    <published>2027-01-01T18:57:03Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;jinja : unify string default filter with default_value (#36493) Replace the duplicate string default handler with default_value so keyword arguments and undefined fallbacks work on strings too, and validate kwargs. Assisted-by: Gemini Hydrogen **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13893"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ultralytics/ultralytics v8.4.272 — v8.4.272 - Keep one in four training images unzoomed (#28139)</title>
+    <link href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.272"/>
+    <id>urn:uuid:57d089d76fb0f015</id>
+    <updated>2027-01-01T18:50:03Z</updated>
+    <published>2027-01-01T18:50:03Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;## 🌟 Summary **Ultralytics 8.4.272 improves training-image sharpness and model accuracy, adds targeted performance optimizations, and clarifies guidance for inference and deployment.** ## 📊 Key Changes - **More training images stay sharp:** The main update keeps one in four images unscaled and unrotated when the configured `scale` range includes `1.0`. These images are shifted by whole pixels,…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ultralytics/ultralytics/releases/tag/v8.4.272"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13888 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13888"/>
+    <id>urn:uuid:ad83d86f4eef9542</id>
+    <updated>2027-01-01T18:38:31Z</updated>
+    <published>2027-01-01T18:38:31Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;jinja : count characters instead of bytes in string length, index, slice and loops (#36396) * jinja : count characters instead of bytes in string length, index, slice and loops Assisted-by: Claude Opus 5.6 * jinja : simplify UTF-8 character helpers Assisted-by: Claude Opus 5.6 * jinja : move the comment on UTF-8 characters to the functions it describes Assisted-by: Claude Opus 5.6 **Website:** -…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13888"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>🚀 ggml-org/llama.cpp b13887 (pre)</title>
+    <link href="https://github.com/ggml-org/llama.cpp/releases/tag/b13887"/>
+    <id>urn:uuid:709b997eec76bc76</id>
+    <updated>2027-01-01T18:00:36Z</updated>
+    <published>2027-01-01T18:00:36Z</published>
+    <category term="RELEASE"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;HIP/CUDA: get_rows with one thread per value for rows of up to 32 values (#36253) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13887/llama-b13887-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13887"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>📦 nexu-io/openmotion</title>
     <link href="https://github.com/nexu-io/openmotion"/>
@@ -204,6 +258,15 @@
     <published>2026-12-31T17:36:03Z</published>
     <category term="RELEASE"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[RELEASE]&lt;/strong&gt; GitHub Releases&lt;/p&gt;&lt;p&gt;mtmd : bound decoded image dimensions in helper (#35120) * mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity * mtmd : simplify image dimension limit --------- Co-authored-by: liaopinghua Co-authored-by: Xuan Son Nguyen **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon…&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13871"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📦 ⭐ 504 · marcohildebrandmh-ops/booca-all-sports (JavaScript)</title>
+    <link href="https://github.com/marcohildebrandmh-ops/booca-all-sports"/>
+    <id>urn:uuid:7866cca0074f7b90</id>
+    <updated>2026-12-31T17:16:46Z</updated>
+    <published>2026-12-31T17:16:46Z</published>
+    <category term="REPO"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[REPO]&lt;/strong&gt; GitHub — nowe repo&lt;/p&gt;&lt;p&gt;Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: mcp&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/marcohildebrandmh-ops/booca-all-sports"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>📦 ⭐ 521 · lusor-ai/phone-cli (Rust)</title>
@@ -600,6 +663,15 @@
     <published>2026-12-31T01:14:32Z</published>
     <category term="NEWS"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hacker News (AI)&lt;/p&gt;&lt;p&gt;Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 565 # Comments: 138&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: anthropic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>📰 Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+    <link href="https://huggingface.co/blog/agentic-resource-discovery"/>
+    <id>urn:uuid:1e65404022f55edd</id>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <published>2026-12-31T00:00:00Z</published>
+    <category term="NEWS"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;[NEWS]&lt;/strong&gt; Hugging Face Blog&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://huggingface.co/blog/agentic-resource-discovery"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>📦 ruvnet/ruflo</title>
@@ -1014,77 +1086,5 @@
     <published>2026-12-30T05:00:00Z</published>
     <category term="PAPER"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2606.17016v3 Announce Type: replace Abstract: As LLM agents are deployed in long-horizon sessions, context accumulation drives up inference costs. Existing approaches utilize text pruning or dynamic memory eviction to minimize token footprints; however, their unconstrained sequence mutations alter layouts,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm, inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.17016"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks</title>
-    <link href="https://arxiv.org/abs/2606.29082"/>
-    <id>urn:uuid:6ed0039b28511bfb</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2606.29082v2 Announce Type: replace Abstract: Would experience designing faster GPU kernels also help close in on a long-standing open mathematical conjecture? Large Language Models (LLMs) integrated into evolutionary search have recently produced state-of-the-art solutions on optimization tasks, including open…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: fine-tuning&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.29082"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 QuantiBias: Benchmarking Quantization-Induced Bias in LLMs</title>
-    <link href="https://arxiv.org/abs/2607.21063"/>
-    <id>urn:uuid:87281e12cb555cdb</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2607.21063v3 Announce Type: replace Abstract: Does compressing a language model change how it responds to a stereotype, and would the checks that screen quantized releases notice? We tested Qwen3.6-27B at eight precision levels, Gemma-4-31B at six, and Bonsai-27B, a 1-bit model trained from Qwen3.6-27B, with…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: quantization&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.21063"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 PIVOT: Efficient Query-Group Indexing for Token-Level Sparse Attention</title>
-    <link href="https://arxiv.org/abs/2607.24593"/>
-    <id>urn:uuid:2d7b113f6b781e0f</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2607.24593v2 Announce Type: replace Abstract: Token-level sparse attention, as implemented by DeepSeek Sparse Attention (DSA) in production systems, makes the downstream attention efficient but shifts the bottleneck to the indexer that feeds it. To select the top-k tokens for each query, the indexer must still…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: deepseek&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.24593"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 VisualPatchWorld: Code LLMs as Hypothesis Generators for Executable World Models</title>
-    <link href="https://arxiv.org/abs/2607.25236"/>
-    <id>urn:uuid:c2473c0b79c9517f</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2607.25236v3 Announce Type: replace Abstract: World models predict how an environment evolves under action so agents can plan. Neural latent models learn this from pixels, leaving dynamics implicit, whereas simulators expose laws written by hand. A single LLM-written program, even after repair, often fits…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.25236"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 TreeGraft: Adaptive Multi-Drafter Grafting for Tree-Based Speculative Decoding</title>
-    <link href="https://arxiv.org/abs/2608.26112"/>
-    <id>urn:uuid:f0c04042fbb06247</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2608.26112v4 Announce Type: replace Abstract: Speculative decoding accelerates large language model inference through a draft-then-verify paradigm. Building on this, tree-structured methods improve inference by organizing proposals into multiple candidate paths, increasing the accepted length. However, existing…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.26112"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Contamination Inflates Scores but Rarely Reorders Large Language Model Leaderboards</title>
-    <link href="https://arxiv.org/abs/2609.02899"/>
-    <id>urn:uuid:624f95be9ea0353a</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2609.02899v2 Announce Type: replace Abstract: Benchmark contamination, the leakage of test items into training data, is widely described as a threat to the reliability of large language model (LLM) leaderboards. We argue that this concern conflates two distinct questions: whether contamination inflates absolute…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: llm&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.02899"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 CiteGuard-RAG: A Validation-Centered AI System for Evidence-Grounded Question Answering</title>
-    <link href="https://arxiv.org/abs/2609.15830"/>
-    <id>urn:uuid:8cb500439f19925c</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2609.15830v3 Announce Type: replace Abstract: Evaluating retrieval-augmented generation (RAG) systems with their own answer-acceptance criteria can alter conclusions about the effectiveness of their components. We investigate this problem using CiteGuard-RAG, which integrates sentence-level citation validation,…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: rag&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.15830"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>📄 Memory That Looks Forward: A Zero-Inference Prospective Term for Personal Memory Retrieval</title>
-    <link href="https://arxiv.org/abs/2609.22091"/>
-    <id>urn:uuid:496e8ed0b53c6046</id>
-    <updated>2026-12-30T05:00:00Z</updated>
-    <published>2026-12-30T05:00:00Z</published>
-    <category term="PAPER"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;[PAPER]&lt;/strong&gt; arXiv cs.CL (NLP/LLM)&lt;/p&gt;&lt;p&gt;arXiv:2609.22091v2 Announce Type: replace Abstract: Retrieval over a personal memory store is retrospective: it surfaces what resembles the query, and it is blind to what the user has committed to do. We describe a prospective term for memory retrieval that adds no model inference at query time beyond embedding the…&lt;/p&gt;&lt;p&gt;&lt;small&gt;tagi: inference, embedding&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.22091"&gt;Otwórz →&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
